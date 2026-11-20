@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Sora:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─────────────────────────────────────────
+   LIGHT THEME (default)
+───────────────────────────────────────── */
+:root {
+  --background:          0 0% 100%;
+  --foreground:          222 47% 11%;
+  --card:                0 0% 100%;
+  --card-foreground:     222 47% 11%;
+  --border:              214 32% 91%;
+  --input:               214 32% 91%;
+  --primary:             221 83% 53%;
+  --primary-foreground:  210 40% 98%;
+  --secondary:           210 40% 96%;
+  --secondary-foreground:222 47% 11%;
+  --muted:               210 40% 96%;
+  --muted-foreground:    215 16% 47%;
+  --accent:              210 40% 96%;
+  --accent-foreground:   222 47% 11%;
+  --destructive:         0 84% 60%;
+  --destructive-foreground: 0 0% 98%;
+  --ring:                221 83% 53%;
+  --radius:              0.5rem;
+}
+
+/* ─────────────────────────────────────────
+   DARK THEME
+───────────────────────────────────────── */
+.dark {
+  --background:          222 47% 6%;
+  --foreground:          210 40% 98%;
+  --card:                222 47% 9%;
+  --card-foreground:     210 40% 98%;
+  --border:              217 33% 18%;
+  --input:               217 33% 18%;
+  --primary:             217 91% 60%;
+  --primary-foreground:  222 47% 11%;
+  --secondary:           217 33% 15%;
+  --secondary-foreground:210 40% 98%;
+  --muted:               217 33% 15%;
+  --muted-foreground:    215 20% 65%;
+  --accent:              217 33% 15%;
+  --accent-foreground:   210 40% 98%;
+  --destructive:         0 63% 31%;
+  --destructive-foreground: 0 0% 98%;
+  --ring:                217 91% 60%;
+}
+
+/* ─────────────────────────────────────────
+   BASE STYLES
+───────────────────────────────────────── */
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  background-color: hsl(var(--background));
+  color:            hsl(var(--foreground));
+  font-family:      'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Sora', sans-serif;
+}
+
+/* ─────────────────────────────────────────
+   SCROLLBAR
+───────────────────────────────────────── */
+::-webkit-scrollbar       { width: 6px; }
+::-webkit-scrollbar-track { background: hsl(var(--muted)); }
+::-webkit-scrollbar-thumb { background: hsl(var(--border)); border-radius: 3px; }
+
+/* ─────────────────────────────────────────
+   UTILITY CLASSES
+───────────────────────────────────────── */
+.gradient-text {
+  background: linear-gradient(135deg, hsl(var(--primary)), #7C3AED);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.score-green { color: #16A34A; background: #DCFCE7; }
+.score-amber { color: #D97706; background: #FEF3C7; }
+.score-red   { color: #DC2626; background: #FEE2E2; }
+
+.dark .score-green { color: #22C55E; background: rgba(34, 197, 94, 0.15); }
+.dark .score-amber { color: #F59E0B; background: rgba(245, 158, 11, 0.15); }
+.dark .score-red   { color: #EF4444; background: rgba(239, 68, 68, 0.15); }
+
+#nprogress .bar { background: hsl(var(--primary)); height: 3px; }
+#nprogress .peg { box-shadow: 0 0 10px hsl(var(--primary)), 0 0 5px hsl(var(--primary)); }

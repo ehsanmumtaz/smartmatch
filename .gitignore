@@ -1,0 +1,52 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+.env
+.env.*
+!.env.example
+
+# Django
+media/
+staticfiles/
+
+# Databases
+*.sqlite3
+db.sqlite3
+
+# ML models
+*.pkl
+*.joblib
+models/
+
+# Node / React
+node_modules/
+dist/
+
+# Vite
+*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Celery runtime files
+celerybeat-schedule*
+
+# Logs
+*.log
+logs/
+
+# Database files
+*.sqlite3
+*.db
+
+# Large datasets
+backend/data/linkedin_jobs.csv
