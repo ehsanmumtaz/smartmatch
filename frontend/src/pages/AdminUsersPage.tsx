@@ -138,12 +138,17 @@ export default function AdminUsersPage() {
   useEffect(() => { loadUsers() }, [loadUsers])
 
   const handleToggleActive = async (userId: number, newActive: boolean) => {
+    if (!newActive && !window.confirm('Deactivate this user? They will not be able to log in until you activate them again.')) {
+      return
+    }
     try {
-      await api.patch(`/auth/admin/users/${userId}/`, { is_active: newActive })
-      setUsers(prev => prev.map(u => u.id === userId ? { ...u, is_active: newActive } : u))
-      toast.success(newActive ? 'User activated.' : 'User deactivated.')
-    } catch {
-      toast.error('Failed to update user status. API endpoint not implemented yet.')
+      const res = await api.patch(`/auth/admin/users/${userId}/`, { is_active: newActive })
+      const saved: boolean = res.data?.user?.is_active ?? newActive
+      setUsers(prev => prev.map(u => u.id === userId ? { ...u, is_active: saved } : u))
+      toast.success(saved ? 'User activated.' : 'User deactivated.')
+    } catch (err: unknown) {
+      const error = err as { response?: { data?: { error?: string } } }
+      toast.error(error?.response?.data?.error || 'Failed to update user status.')
     }
   }
 

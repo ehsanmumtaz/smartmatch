@@ -242,6 +242,14 @@ def login_view(request):
             status=status.HTTP_401_UNAUTHORIZED,
         )
 
+    # Deactivated accounts: Django's authenticate() returns None for them,
+    # so check first and give the clear 403 message instead of a generic 401
+    if not user_obj.is_active and user_obj.check_password(password):
+        return Response(
+            {'error': 'Your account has been deactivated. Please contact support.'},
+            status=status.HTTP_403_FORBIDDEN,
+        )
+
     # Authenticate with Django — checks password hash
     # We pass username because Django's authenticate uses USERNAME_FIELD
     # Our USERNAME_FIELD is 'email', so we pass username=email
@@ -500,3 +508,23 @@ def admin_users_list(request):
         {'users': UserSerializer(users, many=True).data},
         status=status.HTTP_200_OK,
     )
+
+
+@api_view(['PATCH'])
+@permission_classes([IsAuthenticated])
+def admin_set_user_active(request, pk):
+    """PATCH /api/auth/admin/users/<id>/  Body: {"is_active": false}  (admin only)."""
+    if not (request.user.role == 'admin' or request.user.is_staff):
+        return Response({'error': 'Admin only.'}, status=status.HTTP_403_FORBIDDEN)
+    try:
+        target = CustomUser.objects.get(pk=pk)
+    except CustomUser.DoesNotExist:
+        return Response({'error': 'User not found.'}, status=status.HTTP_404_NOT_FOUND)
+    if target.pk == request.user.pk:
+        return Response({'error': 'You cannot deactivate your own account.'}, status=status.HTTP_400_BAD_REQUEST)
+    value = request.data.get('is_active')
+    if not isinstance(value, bool):
+        return Response({'error': 'is_active must be true or false.'}, status=status.HTTP_400_BAD_REQUEST)
+    target.is_active = value
+    target.save(update_fields=['is_active'])
+    return Response({'user': UserSerializer(target).data}, status=status.HTTP_200_OK)

@@ -1,0 +1,31 @@
+resume,truth,extracted,TP,FP,FN,precision,recall,F1,missed,extra
+EVAL-R01,7,8,7,1,0,0.875,1.0,0.933,,rest apis
+EVAL-R02,8,8,8,0,0,1.0,1.0,1.0,,
+EVAL-R03,7,8,7,1,0,0.875,1.0,0.933,,javascript
+EVAL-R04,7,6,4,2,3,0.667,0.571,0.615,hibernate; maven; oracle,oracle db; spring
+EVAL-R05,8,10,7,3,1,0.7,0.875,0.778,maven,microsoft azure; spring; spring boot
+EVAL-R06,7,10,7,3,0,0.7,1.0,0.824,,django; python; spring
+EVAL-R07,7,7,7,0,0,1.0,1.0,1.0,,
+EVAL-R08,8,9,8,1,0,0.889,1.0,0.941,,figma
+EVAL-R09,7,7,7,0,0,1.0,1.0,1.0,,
+EVAL-R10,7,8,7,1,0,0.875,1.0,0.933,,javascript
+EVAL-R11,8,8,8,0,0,1.0,1.0,1.0,,
+EVAL-R12,7,8,7,1,0,0.875,1.0,0.933,,javascript
+EVAL-R13,7,6,6,0,1,1.0,0.857,0.923,statistics,
+EVAL-R14,8,7,7,0,1,1.0,0.875,0.933,statistics,
+EVAL-R15,7,8,4,4,3,0.5,0.571,0.533,data warehousing; etl; statistics,apache; data science; machine learning; microsoft azure
+EVAL-R16,7,7,5,2,2,0.714,0.714,0.714,airflow; etl,apache; apache airflow
+EVAL-R17,8,8,6,2,2,0.75,0.75,0.75,airflow; data warehousing,apache; apache airflow
+EVAL-R18,7,9,7,2,0,0.778,1.0,0.875,,apache; data engineering
+EVAL-R19,7,9,7,2,0,0.778,1.0,0.875,,devops; microsoft azure
+EVAL-R20,8,9,8,1,0,0.889,1.0,0.941,,devops
+EVAL-R21,7,8,6,2,1,0.75,0.857,0.8,firewalls,cybersecurity; devops
+EVAL-R22,7,7,7,0,0,1.0,1.0,1.0,,
+EVAL-R23,8,9,8,1,0,0.889,1.0,0.941,,react
+EVAL-R24,7,7,7,0,0,1.0,1.0,1.0,,
+EVAL-R25,7,3,3,0,4,1.0,0.429,0.6,api testing; jmeter; manual testing; test automation,
+EVAL-R26,8,5,5,0,3,1.0,0.625,0.769,api testing; software testing; test automation,
+EVAL-R27,7,6,5,1,2,0.833,0.714,0.769,api testing; software testing,microsoft azure
+EVAL-R28,7,5,4,1,3,0.8,0.571,0.667,cloud security; firewalls; kali linux,cybersecurity
+EVAL-R29,8,6,5,1,3,0.833,0.625,0.714,cloud security; firewalls; iso 27001,cybersecurity
+EVAL-R30,7,9,7,2,0,0.778,1.0,0.875,,cybersecurity; devops

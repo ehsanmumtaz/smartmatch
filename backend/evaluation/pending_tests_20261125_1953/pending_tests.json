@@ -1,0 +1,65 @@
+[
+ {
+  "test": "TC-06",
+  "name": "Refresh access token",
+  "date": "2026-11-25 19:52:34",
+  "input": "POST /api/auth/token/refresh/ with a valid refresh token; repeat after logout",
+  "expected": "(a) HTTP 200 with new access token; (b) HTTP 401",
+  "actual": "refresh -> HTTP 200 (new access token: True); after logout -> HTTP 401",
+  "result": "Pass"
+ },
+ {
+  "test": "TC-14",
+  "name": "Upload a file larger than 5 MB (negative)",
+  "date": "2026-11-25 19:52:48",
+  "input": "POST /api/resume/upload/ with a 7.6 MB PDF",
+  "expected": "HTTP 400 stating the 5 MB limit; no file stored",
+  "actual": "7.6 MB file -> HTTP 400: {\"errors\":{\"resume\":[\"File size must not exceed 5MB. Please compress your PDF and try again.\"]}}; file stored: False",
+  "result": "Pass"
+ },
+ {
+  "test": "TC-15",
+  "name": "Scanned (image-only) PDF (negative)",
+  "date": "2026-11-25 19:52:48",
+  "input": "Upload an image-only PDF resume and poll the status",
+  "expected": "Status \"failed\" with a message suggesting the CV Builder; no skills stored",
+  "actual": "HTTP 202; status failed; message: Could not extract text from this PDF. Please use a text-based PDF (not a scanned image). Try exporting your resume as PD; skills stored: 0",
+  "result": "Pass"
+ },
+ {
+  "test": "TC-34",
+  "name": "Withdraw an application",
+  "date": "2026-11-25 19:52:50",
+  "input": "POST /api/jobs/{id}/apply/ then DELETE /api/jobs/applications/{id}/withdraw/",
+  "expected": "Status becomes \"withdrawn\"",
+  "actual": "apply -> HTTP 201; withdraw -> HTTP 200; status now \"withdrawn\"",
+  "result": "Pass"
+ },
+ {
+  "test": "TC-39",
+  "name": "Approve and reject scraped jobs",
+  "date": "2026-11-25 19:52:54",
+  "input": "Two pending scraped listings; POST approve on one and reject on the other (admin)",
+  "expected": "Approved listing active with embedding and approver recorded; rejected listing kept as rejected",
+  "actual": "approve -> HTTP 200, status active, embedding pending, approved_by set True; reject -> HTTP 200, status rejected",
+  "result": "Pass"
+ },
+ {
+  "test": "TC-47",
+  "name": "Conversation privacy (negative)",
+  "date": "2026-11-25 19:52:54",
+  "input": "Third user requests GET /api/messaging/conversations/{id}/",
+  "expected": "HTTP 403 or 404; no messages returned",
+  "actual": "third user GET -> [('/api/messaging/conversations/3/', 404), ('/messaging/conversations/3/', 404)]",
+  "result": "Pass"
+ },
+ {
+  "test": "TC-48",
+  "name": "In-app notifications",
+  "date": "2026-11-25 19:52:54",
+  "input": "Employer changes an application to \"shortlisted\"",
+  "expected": "Seeker receives a new unread \"status changed\" notification",
+  "actual": "status change -> HTTP 200; seeker notifications 1 -> 2; latest: \"Application Status Update\" (unread: True)",
+  "result": "Pass"
+ }
+]

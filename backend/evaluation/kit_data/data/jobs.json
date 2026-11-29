@@ -1,0 +1,1971 @@
+[
+ {
+  "code": "EVAL-J001",
+  "family": "python_backend",
+  "title": "Python Django Developer",
+  "company": "Saffron Analytics",
+  "location": "Rawalpindi, Pakistan",
+  "job_type": "internship",
+  "experience_level": "entry",
+  "salary_range": "70,000 - 100,000 PKR",
+  "emphasis": "education",
+  "description": "Saffron Analytics, a banking company, is looking for a Python Django Developer to join its engineering team and work from our Rawalpindi office. In this role you will work with frontend developers to define API contracts, move slow operations to background workers and keep response times low and model relational data and write efficient queries for high-traffic endpoints. Fresh graduates and candidates with up to one year of experience are welcome to apply; internships and final year projects count as experience. A Bachelor's degree in Computer Science, Software Engineering or a related discipline is mandatory, and a Master's degree (MS/MPhil) with a strong academic record (CGPA 3.0 or above) or published research is strongly preferred, as the role works with our university research partners. Required skills: Python, Django, MySQL, Django REST Framework, Git, FastAPI. Nice to have: Flask, Celery. You will get mentorship, paid certifications and a friendly team culture.",
+  "required_skills": [
+   "Python",
+   "Django",
+   "MySQL",
+   "Django REST Framework",
+   "Git",
+   "FastAPI"
+  ]
+ },
+ {
+  "code": "EVAL-J002",
+  "family": "python_backend",
+  "title": "Junior Backend Engineer (Python)",
+  "company": "Taxila Code Works",
+  "location": "Multan, Pakistan",
+  "job_type": "hybrid",
+  "experience_level": "entry",
+  "salary_range": "70,000 - 100,000 PKR",
+  "emphasis": "skills",
+  "description": "Taxila Code Works, an ed-tech company, is looking for a Junior Backend Engineer (Python) to join its engineering team and work from our Multan office (hybrid). In this role you will review pull requests and keep the codebase clean and well tested, move slow operations to background workers and keep response times low, model relational data and write efficient queries for high-traffic endpoints and integrate payment gateways and third-party services into the backend. Fresh graduates and candidates with up to one year of experience are welcome to apply; internships and final year projects count as experience. A degree in Computer Science or a related field is required. Required skills: Python, Django, Git, PostgreSQL, Flask, Docker. Nice to have: Linux, Redis. You will get mentorship, paid certifications and a friendly team culture.",
+  "required_skills": [
+   "Python",
+   "Django",
+   "Git",
+   "PostgreSQL",
+   "Flask",
+   "Docker"
+  ]
+ },
+ {
+  "code": "EVAL-J003",
+  "family": "python_backend",
+  "title": "Django REST API Developer",
+  "company": "Mehran Secure",
+  "location": "Rawalpindi, Pakistan",
+  "job_type": "hybrid",
+  "experience_level": "entry",
+  "salary_range": "70,000 - 100,000 PKR",
+  "emphasis": "skills",
+  "description": "Mehran Secure, a telecom company, is looking for a Django REST API Developer to join its engineering team and work from our Rawalpindi office (hybrid). In this role you will model relational data and write efficient queries for high-traffic endpoints, review pull requests and keep the codebase clean and well tested, integrate payment gateways and third-party services into the backend and move slow operations to background workers and keep response times low. Fresh graduates and candidates with up to one year of experience are welcome to apply; internships and final year projects count as experience. A degree in Computer Science or a related field is required. Required skills: Python, Django, MySQL, REST APIs, PostgreSQL, FastAPI, SQL. Nice to have: Celery, Linux. Benefits include health insurance, provident fund and flexible working hours.",
+  "required_skills": [
+   "Python",
+   "Django",
+   "MySQL",
+   "REST APIs",
+   "PostgreSQL",
+   "FastAPI",
+   "SQL"
+  ]
+ },
+ {
+  "code": "EVAL-J004",
+  "family": "python_backend",
+  "title": "Junior Python Django Developer",
+  "company": "Gulberg Apps",
+  "location": "Islamabad, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "entry",
+  "salary_range": "70,000 - 100,000 PKR",
+  "emphasis": "education",
+  "description": "Gulberg Apps, a software consulting company, is looking for a Junior Python Django Developer to join its engineering team and work from our Islamabad office. In this role you will model relational data and write efficient queries for high-traffic endpoints, move slow operations to background workers and keep response times low and integrate payment gateways and third-party services into the backend. Fresh graduates and candidates with up to one year of experience are welcome to apply; internships and final year projects count as experience. A Bachelor's degree in Computer Science, Software Engineering or a related discipline is mandatory, and a Master's degree (MS/MPhil) with a strong academic record (CGPA 3.0 or above) or published research is strongly preferred, as the role works with our university research partners. Required skills: Python, Django, MySQL, Linux. Nice to have: Unit Testing, Celery. You will get mentorship, paid certifications and a friendly team culture.",
+  "required_skills": [
+   "Python",
+   "Django",
+   "MySQL",
+   "Linux"
+  ]
+ },
+ {
+  "code": "EVAL-J005",
+  "family": "python_backend",
+  "title": "Backend Engineer (Python)",
+  "company": "Bolan Innovations",
+  "location": "Rawalpindi, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "mid",
+  "salary_range": "180,000 - 280,000 PKR",
+  "emphasis": "experience",
+  "description": "Bolan Innovations, an e-commerce company, is looking for a Backend Engineer (Python) to join its engineering team and work from our Rawalpindi office. In this role you will integrate payment gateways and third-party services into the backend, design and build REST APIs that power our web and mobile clients and move slow operations to background workers and keep response times low. We expect two to four years of hands-on professional experience delivering production software in a team. Candidates must show a proven track record of shipping and supporting real systems, handling production incidents and working directly with clients; please describe the projects you led and the results you achieved. Required skills: Python, Django, MySQL, REST APIs, FastAPI. Nice to have: AWS, Redis. We offer medical cover, annual bonuses and a learning budget.",
+  "required_skills": [
+   "Python",
+   "Django",
+   "MySQL",
+   "REST APIs",
+   "FastAPI"
+  ]
+ },
+ {
+  "code": "EVAL-J006",
+  "family": "python_backend",
+  "title": "Django REST API Developer",
+  "company": "Kaghan Labs",
+  "location": "Multan, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "mid",
+  "salary_range": "150,000 - 250,000 PKR",
+  "emphasis": "skills",
+  "description": "Kaghan Labs, an ed-tech company, is looking for a Django REST API Developer to join its engineering team and work from our Multan office. In this role you will design and build REST APIs that power our web and mobile clients, work with frontend developers to define API contracts, move slow operations to background workers and keep response times low and model relational data and write efficient queries for high-traffic endpoints. We expect two to four years of hands-on professional experience delivering production software in a team. A degree in Computer Science or a related field is required. Required skills: Python, Django, MySQL, REST APIs, Docker, ETL. Nice to have: Redis, Flask. We offer medical cover, annual bonuses and a learning budget.",
+  "required_skills": [
+   "Python",
+   "Django",
+   "MySQL",
+   "REST APIs",
+   "Docker",
+   "ETL"
+  ]
+ },
+ {
+  "code": "EVAL-J007",
+  "family": "python_backend",
+  "title": "Python Django Developer",
+  "company": "Kohsar Cloudworks",
+  "location": "Peshawar, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "mid",
+  "salary_range": "200,000 - 300,000 PKR",
+  "emphasis": "experience",
+  "description": "Kohsar Cloudworks, an ed-tech company, is looking for a Python Django Developer to join its engineering team and work from our Peshawar office. In this role you will work with frontend developers to define API contracts, review pull requests and keep the codebase clean and well tested and model relational data and write efficient queries for high-traffic endpoints. We expect two to four years of hands-on professional experience delivering production software in a team. Candidates must show a proven track record of shipping and supporting real systems, handling production incidents and working directly with clients; please describe the projects you led and the results you achieved. Required skills: Python, Django, Django REST Framework, MySQL, Linux. Nice to have: Redis, AWS. You will get mentorship, paid certifications and a friendly team culture.",
+  "required_skills": [
+   "Python",
+   "Django",
+   "Django REST Framework",
+   "MySQL",
+   "Linux"
+  ]
+ },
+ {
+  "code": "EVAL-J008",
+  "family": "python_backend",
+  "title": "Backend Engineer (Python)",
+  "company": "Sialkot Smart Solutions",
+  "location": "Rawalpindi, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "mid",
+  "salary_range": "180,000 - 280,000 PKR",
+  "emphasis": "skills",
+  "description": "Sialkot Smart Solutions, a health-tech company, is looking for a Backend Engineer (Python) to join its engineering team and work from our Rawalpindi office. In this role you will design and build REST APIs that power our web and mobile clients, move slow operations to background workers and keep response times low, model relational data and write efficient queries for high-traffic endpoints and review pull requests and keep the codebase clean and well tested. We expect two to four years of hands-on professional experience delivering production software in a team. A degree in Computer Science or a related field is required. Required skills: Python, Django, Django REST Framework, REST APIs, MySQL, AWS, Flask. Nice to have: Celery, Unit Testing. We offer medical cover, annual bonuses and a learning budget.",
+  "required_skills": [
+   "Python",
+   "Django",
+   "Django REST Framework",
+   "REST APIs",
+   "MySQL",
+   "AWS",
+   "Flask"
+  ]
+ },
+ {
+  "code": "EVAL-J009",
+  "family": "python_backend",
+  "title": "Senior Django REST API Developer",
+  "company": "Margalla Tech Labs",
+  "location": "Rawalpindi, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "senior",
+  "salary_range": "400,000 - 600,000 PKR",
+  "emphasis": "experience",
+  "description": "Margalla Tech Labs, a telecom company, is looking for a Senior Django REST API Developer to join its engineering team and work from our Rawalpindi office. In this role you will review pull requests and keep the codebase clean and well tested, design and build REST APIs that power our web and mobile clients and work with frontend developers to define API contracts. We need at least five years of professional experience, including leading a small team, mentoring junior engineers and owning technical decisions. Candidates must show a proven track record of shipping and supporting real systems, handling production incidents and working directly with clients; please describe the projects you led and the results you achieved. Required skills: Python, Django, Git, FastAPI, MongoDB. Nice to have: Unit Testing, Flask. You will get mentorship, paid certifications and a friendly team culture.",
+  "required_skills": [
+   "Python",
+   "Django",
+   "Git",
+   "FastAPI",
+   "MongoDB"
+  ]
+ },
+ {
+  "code": "EVAL-J010",
+  "family": "python_backend",
+  "title": "Senior Python Django Developer",
+  "company": "Chenab Data Systems",
+  "location": "Lahore, Pakistan",
+  "job_type": "hybrid",
+  "experience_level": "senior",
+  "salary_range": "350,000 - 500,000 PKR",
+  "emphasis": "skills",
+  "description": "Chenab Data Systems, an ed-tech company, is looking for a Senior Python Django Developer to join its engineering team and work from our Lahore office (hybrid). In this role you will integrate payment gateways and third-party services into the backend, move slow operations to background workers and keep response times low, review pull requests and keep the codebase clean and well tested and design and build REST APIs that power our web and mobile clients. We need at least five years of professional experience, including leading a small team, mentoring junior engineers and owning technical decisions. A degree in Computer Science or a related field is required. Required skills: Python, Django, MySQL, Redis. Nice to have: Celery, Docker. We offer medical cover, annual bonuses and a learning budget.",
+  "required_skills": [
+   "Python",
+   "Django",
+   "MySQL",
+   "Redis"
+  ]
+ },
+ {
+  "code": "EVAL-J011",
+  "family": "java_backend",
+  "title": "Java Developer",
+  "company": "Shalimar Commerce",
+  "location": "Lahore, Pakistan",
+  "job_type": "internship",
+  "experience_level": "entry",
+  "salary_range": "60,000 - 90,000 PKR",
+  "emphasis": "education",
+  "description": "Shalimar Commerce, an ed-tech company, is looking for a Java Developer to join its engineering team and work from our Lahore office. In this role you will tune database access layers and fix performance bottlenecks, write integration tests and keep build pipelines green and support production releases and resolve incidents quickly. Fresh graduates and candidates with up to one year of experience are welcome to apply; internships and final year projects count as experience. A Bachelor's degree in Computer Science, Software Engineering or a related discipline is mandatory, and a Master's degree (MS/MPhil) with a strong academic record (CGPA 3.0 or above) or published research is strongly preferred, as the role works with our university research partners. Required skills: Java, Spring Boot, Maven, MySQL, Microservices, Kafka, Oracle. Nice to have: Git, Jenkins. We offer medical cover, annual bonuses and a learning budget.",
+  "required_skills": [
+   "Java",
+   "Spring Boot",
+   "Maven",
+   "MySQL",
+   "Microservices",
+   "Kafka",
+   "Oracle"
+  ]
+ },
+ {
+  "code": "EVAL-J012",
+  "family": "java_backend",
+  "title": "Junior Spring Boot Engineer",
+  "company": "Gulberg Apps",
+  "location": "Karachi, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "entry",
+  "salary_range": "70,000 - 100,000 PKR",
+  "emphasis": "skills",
+  "description": "Gulberg Apps, an e-commerce company, is looking for a Junior Spring Boot Engineer to join its engineering team and work from our Karachi office. In this role you will develop and maintain microservices for our core banking platform, design transactional workflows that stay consistent under heavy load, support production releases and resolve incidents quickly and take part in design reviews and estimate new features. Fresh graduates and candidates with up to one year of experience are welcome to apply; internships and final year projects count as experience. A degree in Computer Science or a related field is required. Required skills: Java, Spring Boot, Microservices, REST APIs, Oracle. Nice to have: Git, Kafka. You will get mentorship, paid certifications and a friendly team culture.",
+  "required_skills": [
+   "Java",
+   "Spring Boot",
+   "Microservices",
+   "REST APIs",
+   "Oracle"
+  ]
+ },
+ {
+  "code": "EVAL-J013",
+  "family": "java_backend",
+  "title": "Backend Developer (Java)",
+  "company": "Hunza AI",
+  "location": "Islamabad, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "entry",
+  "salary_range": "70,000 - 100,000 PKR",
+  "emphasis": "skills",
+  "description": "Hunza AI, a banking company, is looking for a Backend Developer (Java) to join its engineering team and work from our Islamabad office. In this role you will develop and maintain microservices for our core banking platform, write integration tests and keep build pipelines green, support production releases and resolve incidents quickly and tune database access layers and fix performance bottlenecks. Fresh graduates and candidates with up to one year of experience are welcome to apply; internships and final year projects count as experience. A degree in Computer Science or a related field is required. Required skills: Java, Spring Boot, Microservices, MySQL, REST APIs, Git, Jenkins, Linux. Nice to have: Oracle, JUnit. Benefits include health insurance, provident fund and flexible working hours.",
+  "required_skills": [
+   "Java",
+   "Spring Boot",
+   "Microservices",
+   "MySQL",
+   "REST APIs",
+   "Git",
+   "Jenkins",
+   "Linux"
+  ]
+ },
+ {
+  "code": "EVAL-J014",
+  "family": "java_backend",
+  "title": "Junior Java Developer",
+  "company": "Hunza AI",
+  "location": "Rawalpindi, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "entry",
+  "salary_range": "50,000 - 80,000 PKR",
+  "emphasis": "education",
+  "description": "Hunza AI, a logistics company, is looking for a Junior Java Developer to join its engineering team and work from our Rawalpindi office. In this role you will take part in design reviews and estimate new features, design transactional workflows that stay consistent under heavy load and tune database access layers and fix performance bottlenecks. Fresh graduates and candidates with up to one year of experience are welcome to apply; internships and final year projects count as experience. A Bachelor's degree in Computer Science, Software Engineering or a related discipline is mandatory, and a Master's degree (MS/MPhil) with a strong academic record (CGPA 3.0 or above) or published research is strongly preferred, as the role works with our university research partners. Required skills: Java, Spring Boot, REST APIs, Hibernate, MySQL, Kubernetes. Nice to have: Kafka, Git. You will get mentorship, paid certifications and a friendly team culture.",
+  "required_skills": [
+   "Java",
+   "Spring Boot",
+   "REST APIs",
+   "Hibernate",
+   "MySQL",
+   "Kubernetes"
+  ]
+ },
+ {
+  "code": "EVAL-J015",
+  "family": "java_backend",
+  "title": "Spring Boot Engineer",
+  "company": "Karakoram Digital",
+  "location": "Karachi, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "mid",
+  "salary_range": "200,000 - 300,000 PKR",
+  "emphasis": "experience",
+  "description": "Karakoram Digital, an ed-tech company, is looking for a Spring Boot Engineer to join its engineering team and work from our Karachi office. In this role you will develop and maintain microservices for our core banking platform, design transactional workflows that stay consistent under heavy load and take part in design reviews and estimate new features. We expect two to four years of hands-on professional experience delivering production software in a team. Candidates must show a proven track record of shipping and supporting real systems, handling production incidents and working directly with clients; please describe the projects you led and the results you achieved. Required skills: Java, Spring Boot, Hibernate, Maven, REST APIs, Git, Kafka. Nice to have: Docker, Jenkins. Benefits include health insurance, provident fund and flexible working hours.",
+  "required_skills": [
+   "Java",
+   "Spring Boot",
+   "Hibernate",
+   "Maven",
+   "REST APIs",
+   "Git",
+   "Kafka"
+  ]
+ },
+ {
+  "code": "EVAL-J016",
+  "family": "java_backend",
+  "title": "Backend Developer (Java)",
+  "company": "Mehran Secure",
+  "location": "Multan, Pakistan",
+  "job_type": "hybrid",
+  "experience_level": "mid",
+  "salary_range": "150,000 - 250,000 PKR",
+  "emphasis": "skills",
+  "description": "Mehran Secure, a banking company, is looking for a Backend Developer (Java) to join its engineering team and work from our Multan office (hybrid). In this role you will develop and maintain microservices for our core banking platform, take part in design reviews and estimate new features, design transactional workflows that stay consistent under heavy load and support production releases and resolve incidents quickly. We expect two to four years of hands-on professional experience delivering production software in a team. A degree in Computer Science or a related field is required. Required skills: Java, Spring Boot, Microservices, REST APIs, JUnit, Docker, Python. Nice to have: Git, Kafka. Benefits include health insurance, provident fund and flexible working hours.",
+  "required_skills": [
+   "Java",
+   "Spring Boot",
+   "Microservices",
+   "REST APIs",
+   "JUnit",
+   "Docker",
+   "Python"
+  ]
+ },
+ {
+  "code": "EVAL-J017",
+  "family": "java_backend",
+  "title": "Java Developer",
+  "company": "Margalla Tech Labs",
+  "location": "Karachi, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "mid",
+  "salary_range": "200,000 - 300,000 PKR",
+  "emphasis": "experience",
+  "description": "Margalla Tech Labs, a logistics company, is looking for a Java Developer to join its engineering team and work from our Karachi office. In this role you will develop and maintain microservices for our core banking platform, tune database access layers and fix performance bottlenecks and take part in design reviews and estimate new features. We expect two to four years of hands-on professional experience delivering production software in a team. Candidates must show a proven track record of shipping and supporting real systems, handling production incidents and working directly with clients; please describe the projects you led and the results you achieved. Required skills: Java, Spring Boot, Maven, JUnit, Oracle. Nice to have: Kubernetes, Kafka. Benefits include health insurance, provident fund and flexible working hours.",
+  "required_skills": [
+   "Java",
+   "Spring Boot",
+   "Maven",
+   "JUnit",
+   "Oracle"
+  ]
+ },
+ {
+  "code": "EVAL-J018",
+  "family": "java_backend",
+  "title": "Spring Boot Engineer",
+  "company": "Shalimar Commerce",
+  "location": "Islamabad, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "mid",
+  "salary_range": "150,000 - 250,000 PKR",
+  "emphasis": "skills",
+  "description": "Shalimar Commerce, a fintech company, is looking for a Spring Boot Engineer to join its engineering team and work from our Islamabad office. In this role you will write integration tests and keep build pipelines green, support production releases and resolve incidents quickly, take part in design reviews and estimate new features and design transactional workflows that stay consistent under heavy load. We expect two to four years of hands-on professional experience delivering production software in a team. A degree in Computer Science or a related field is required. Required skills: Java, Spring Boot, Maven, REST APIs, Oracle. Nice to have: Kubernetes, Docker. We offer medical cover, annual bonuses and a learning budget.",
+  "required_skills": [
+   "Java",
+   "Spring Boot",
+   "Maven",
+   "REST APIs",
+   "Oracle"
+  ]
+ },
+ {
+  "code": "EVAL-J019",
+  "family": "java_backend",
+  "title": "Senior Backend Developer (Java)",
+  "company": "Chenab Data Systems",
+  "location": "Rawalpindi, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "senior",
+  "salary_range": "350,000 - 500,000 PKR",
+  "emphasis": "experience",
+  "description": "Chenab Data Systems, a health-tech company, is looking for a Senior Backend Developer (Java) to join its engineering team and work from our Rawalpindi office. In this role you will develop and maintain microservices for our core banking platform, design transactional workflows that stay consistent under heavy load and write integration tests and keep build pipelines green. We need at least five years of professional experience, including leading a small team, mentoring junior engineers and owning technical decisions. Candidates must show a proven track record of shipping and supporting real systems, handling production incidents and working directly with clients; please describe the projects you led and the results you achieved. Required skills: Java, Spring Boot, REST APIs, Git, PostgreSQL. Nice to have: Oracle, JUnit. Benefits include health insurance, provident fund and flexible working hours.",
+  "required_skills": [
+   "Java",
+   "Spring Boot",
+   "REST APIs",
+   "Git",
+   "PostgreSQL"
+  ]
+ },
+ {
+  "code": "EVAL-J020",
+  "family": "java_backend",
+  "title": "Senior Java Developer",
+  "company": "Swat Valley Software",
+  "location": "Rawalpindi, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "senior",
+  "salary_range": "400,000 - 600,000 PKR",
+  "emphasis": "skills",
+  "description": "Swat Valley Software, a software consulting company, is looking for a Senior Java Developer to join its engineering team and work from our Rawalpindi office. In this role you will design transactional workflows that stay consistent under heavy load, develop and maintain microservices for our core banking platform, take part in design reviews and estimate new features and tune database access layers and fix performance bottlenecks. We need at least five years of professional experience, including leading a small team, mentoring junior engineers and owning technical decisions. A degree in Computer Science or a related field is required. Required skills: Java, Spring Boot, REST APIs, Kubernetes, Kafka. Nice to have: Git, Oracle. You will get mentorship, paid certifications and a friendly team culture.",
+  "required_skills": [
+   "Java",
+   "Spring Boot",
+   "REST APIs",
+   "Kubernetes",
+   "Kafka"
+  ]
+ },
+ {
+  "code": "EVAL-J021",
+  "family": "frontend",
+  "title": "Frontend Developer (React)",
+  "company": "Mehran Secure",
+  "location": "Karachi, Pakistan",
+  "job_type": "internship",
+  "experience_level": "entry",
+  "salary_range": "60,000 - 90,000 PKR",
+  "emphasis": "education",
+  "description": "Mehran Secure, an ed-tech company, is looking for a Frontend Developer (React) to join its engineering team and work from our Karachi office. In this role you will build reusable component libraries shared across products, improve page load times and Lighthouse scores and write component tests and fix cross-browser issues. Fresh graduates and candidates with up to one year of experience are welcome to apply; internships and final year projects count as experience. A Bachelor's degree in Computer Science, Software Engineering or a related discipline is mandatory, and a Master's degree (MS/MPhil) with a strong academic record (CGPA 3.0 or above) or published research is strongly preferred, as the role works with our university research partners. Required skills: React, JavaScript, CSS, Git, Figma. Nice to have: Tailwind CSS, Next.js. Benefits include health insurance, provident fund and flexible working hours.",
+  "required_skills": [
+   "React",
+   "JavaScript",
+   "CSS",
+   "Git",
+   "Figma"
+  ]
+ },
+ {
+  "code": "EVAL-J022",
+  "family": "frontend",
+  "title": "Junior React Engineer",
+  "company": "Indus Byte Solutions",
+  "location": "Lahore, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "entry",
+  "salary_range": "70,000 - 100,000 PKR",
+  "emphasis": "skills",
+  "description": "Indus Byte Solutions, a banking company, is looking for a Junior React Engineer to join its engineering team and work from our Lahore office. In this role you will write component tests and fix cross-browser issues, turn Figma designs into responsive, accessible web pages, work closely with designers and backend engineers in short sprints and build reusable component libraries shared across products. Fresh graduates and candidates with up to one year of experience are welcome to apply; internships and final year projects count as experience. A degree in Computer Science or a related field is required. Required skills: React, JavaScript, CSS, TypeScript, Git, Webpack. Nice to have: Jest, Next.js. We offer medical cover, annual bonuses and a learning budget.",
+  "required_skills": [
+   "React",
+   "JavaScript",
+   "CSS",
+   "TypeScript",
+   "Git",
+   "Webpack"
+  ]
+ },
+ {
+  "code": "EVAL-J023",
+  "family": "frontend",
+  "title": "UI Developer",
+  "company": "Kaghan Labs",
+  "location": "Lahore, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "entry",
+  "salary_range": "70,000 - 100,000 PKR",
+  "emphasis": "skills",
+  "description": "Kaghan Labs, a logistics company, is looking for a UI Developer to join its engineering team and work from our Lahore office. In this role you will improve page load times and Lighthouse scores, write component tests and fix cross-browser issues, work closely with designers and backend engineers in short sprints and turn Figma designs into responsive, accessible web pages. Fresh graduates and candidates with up to one year of experience are welcome to apply; internships and final year projects count as experience. A degree in Computer Science or a related field is required. Required skills: React, JavaScript, Redux, Webpack, Firebase. Nice to have: Next.js, REST APIs. You will get mentorship, paid certifications and a friendly team culture.",
+  "required_skills": [
+   "React",
+   "JavaScript",
+   "Redux",
+   "Webpack",
+   "Firebase"
+  ]
+ },
+ {
+  "code": "EVAL-J024",
+  "family": "frontend",
+  "title": "Junior Frontend Developer (React)",
+  "company": "Shalimar Commerce",
+  "location": "Peshawar, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "entry",
+  "salary_range": "70,000 - 100,000 PKR",
+  "emphasis": "education",
+  "description": "Shalimar Commerce, an e-commerce company, is looking for a Junior Frontend Developer (React) to join its engineering team and work from our Peshawar office. In this role you will manage application state and data fetching for complex dashboards, turn Figma designs into responsive, accessible web pages and write component tests and fix cross-browser issues. Fresh graduates and candidates with up to one year of experience are welcome to apply; internships and final year projects count as experience. A Bachelor's degree in Computer Science, Software Engineering or a related discipline is mandatory, and a Master's degree (MS/MPhil) with a strong academic record (CGPA 3.0 or above) or published research is strongly preferred, as the role works with our university research partners. Required skills: React, JavaScript, Redux, Jest. Nice to have: REST APIs, Git. Benefits include health insurance, provident fund and flexible working hours.",
+  "required_skills": [
+   "React",
+   "JavaScript",
+   "Redux",
+   "Jest"
+  ]
+ },
+ {
+  "code": "EVAL-J025",
+  "family": "frontend",
+  "title": "React Engineer",
+  "company": "Karakoram Digital",
+  "location": "Karachi, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "mid",
+  "salary_range": "150,000 - 250,000 PKR",
+  "emphasis": "experience",
+  "description": "Karakoram Digital, a fintech company, is looking for a React Engineer to join its engineering team and work from our Karachi office. In this role you will turn Figma designs into responsive, accessible web pages, work closely with designers and backend engineers in short sprints and manage application state and data fetching for complex dashboards. We expect two to four years of hands-on professional experience delivering production software in a team. Candidates must show a proven track record of shipping and supporting real systems, handling production incidents and working directly with clients; please describe the projects you led and the results you achieved. Required skills: React, JavaScript, CSS, REST APIs, Git. Nice to have: Tailwind CSS, Next.js. Benefits include health insurance, provident fund and flexible working hours.",
+  "required_skills": [
+   "React",
+   "JavaScript",
+   "CSS",
+   "REST APIs",
+   "Git"
+  ]
+ },
+ {
+  "code": "EVAL-J026",
+  "family": "frontend",
+  "title": "UI Developer",
+  "company": "Saffron Analytics",
+  "location": "Peshawar, Pakistan",
+  "job_type": "hybrid",
+  "experience_level": "mid",
+  "salary_range": "150,000 - 250,000 PKR",
+  "emphasis": "skills",
+  "description": "Saffron Analytics, a software consulting company, is looking for a UI Developer to join its engineering team and work from our Peshawar office (hybrid). In this role you will build reusable component libraries shared across products, manage application state and data fetching for complex dashboards, write component tests and fix cross-browser issues and work closely with designers and backend engineers in short sprints. We expect two to four years of hands-on professional experience delivering production software in a team. A degree in Computer Science or a related field is required. Required skills: React, JavaScript, HTML, Next.js, Node.js. Nice to have: Tailwind CSS, Jest. We offer medical cover, annual bonuses and a learning budget.",
+  "required_skills": [
+   "React",
+   "JavaScript",
+   "HTML",
+   "Next.js",
+   "Node.js"
+  ]
+ },
+ {
+  "code": "EVAL-J027",
+  "family": "frontend",
+  "title": "Frontend Developer (React)",
+  "company": "Hunza AI",
+  "location": "Karachi, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "mid",
+  "salary_range": "200,000 - 300,000 PKR",
+  "emphasis": "experience",
+  "description": "Hunza AI, a software consulting company, is looking for a Frontend Developer (React) to join its engineering team and work from our Karachi office. In this role you will build reusable component libraries shared across products, manage application state and data fetching for complex dashboards and improve page load times and Lighthouse scores. We expect two to four years of hands-on professional experience delivering production software in a team. Candidates must show a proven track record of shipping and supporting real systems, handling production incidents and working directly with clients; please describe the projects you led and the results you achieved. Required skills: React, JavaScript, HTML, REST APIs, Tailwind CSS. Nice to have: Figma, Jest. We offer medical cover, annual bonuses and a learning budget.",
+  "required_skills": [
+   "React",
+   "JavaScript",
+   "HTML",
+   "REST APIs",
+   "Tailwind CSS"
+  ]
+ },
+ {
+  "code": "EVAL-J028",
+  "family": "frontend",
+  "title": "React Engineer",
+  "company": "Bolan Innovations",
+  "location": "Lahore, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "mid",
+  "salary_range": "150,000 - 250,000 PKR",
+  "emphasis": "skills",
+  "description": "Bolan Innovations, an e-commerce company, is looking for a React Engineer to join its engineering team and work from our Lahore office. In this role you will turn Figma designs into responsive, accessible web pages, work closely with designers and backend engineers in short sprints, manage application state and data fetching for complex dashboards and build reusable component libraries shared across products. We expect two to four years of hands-on professional experience delivering production software in a team. A degree in Computer Science or a related field is required. Required skills: React, JavaScript, TypeScript, HTML, CSS, Webpack. Nice to have: Jest, REST APIs. Benefits include health insurance, provident fund and flexible working hours.",
+  "required_skills": [
+   "React",
+   "JavaScript",
+   "TypeScript",
+   "HTML",
+   "CSS",
+   "Webpack"
+  ]
+ },
+ {
+  "code": "EVAL-J029",
+  "family": "frontend",
+  "title": "Senior UI Developer",
+  "company": "Chenab Data Systems",
+  "location": "Peshawar, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "senior",
+  "salary_range": "400,000 - 600,000 PKR",
+  "emphasis": "experience",
+  "description": "Chenab Data Systems, a telecom company, is looking for a Senior UI Developer to join its engineering team and work from our Peshawar office. In this role you will write component tests and fix cross-browser issues, work closely with designers and backend engineers in short sprints and improve page load times and Lighthouse scores. We need at least five years of professional experience, including leading a small team, mentoring junior engineers and owning technical decisions. Candidates must show a proven track record of shipping and supporting real systems, handling production incidents and working directly with clients; please describe the projects you led and the results you achieved. Required skills: React, JavaScript, CSS, Jest, Next.js, Kotlin. Nice to have: Figma, Tailwind CSS. You will get mentorship, paid certifications and a friendly team culture.",
+  "required_skills": [
+   "React",
+   "JavaScript",
+   "CSS",
+   "Jest",
+   "Next.js",
+   "Kotlin"
+  ]
+ },
+ {
+  "code": "EVAL-J030",
+  "family": "frontend",
+  "title": "Senior Frontend Developer (React)",
+  "company": "Indus Byte Solutions",
+  "location": "Multan, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "senior",
+  "salary_range": "350,000 - 500,000 PKR",
+  "emphasis": "skills",
+  "description": "Indus Byte Solutions, an ed-tech company, is looking for a Senior Frontend Developer (React) to join its engineering team and work from our Multan office. In this role you will manage application state and data fetching for complex dashboards, build reusable component libraries shared across products, write component tests and fix cross-browser issues and improve page load times and Lighthouse scores. We need at least five years of professional experience, including leading a small team, mentoring junior engineers and owning technical decisions. A degree in Computer Science or a related field is required. Required skills: React, JavaScript, CSS, HTML, REST APIs, Tailwind CSS. Nice to have: Git, Next.js. You will get mentorship, paid certifications and a friendly team culture.",
+  "required_skills": [
+   "React",
+   "JavaScript",
+   "CSS",
+   "HTML",
+   "REST APIs",
+   "Tailwind CSS"
+  ]
+ },
+ {
+  "code": "EVAL-J031",
+  "family": "fullstack_js",
+  "title": "Full Stack Developer (MERN)",
+  "company": "Thar Analytics",
+  "location": "Karachi, Pakistan",
+  "job_type": "internship",
+  "experience_level": "entry",
+  "salary_range": "60,000 - 90,000 PKR",
+  "emphasis": "education",
+  "description": "Thar Analytics, a health-tech company, is looking for a Full Stack Developer (MERN) to join its engineering team and work from our Karachi office. In this role you will build Node.js services and connect them to React front ends, deploy and monitor services in the cloud and design document schemas and indexes for fast queries. Fresh graduates and candidates with up to one year of experience are welcome to apply; internships and final year projects count as experience. A Bachelor's degree in Computer Science, Software Engineering or a related discipline is mandatory, and a Master's degree (MS/MPhil) with a strong academic record (CGPA 3.0 or above) or published research is strongly preferred, as the role works with our university research partners. Required skills: Node.js, Express.js, JavaScript, MongoDB, REST APIs, Git. Nice to have: Docker, Jest. You will get mentorship, paid certifications and a friendly team culture.",
+  "required_skills": [
+   "Node.js",
+   "Express.js",
+   "JavaScript",
+   "MongoDB",
+   "REST APIs",
+   "Git"
+  ]
+ },
+ {
+  "code": "EVAL-J032",
+  "family": "fullstack_js",
+  "title": "Junior Node.js Full Stack Engineer",
+  "company": "Indus Byte Solutions",
+  "location": "Multan, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "entry",
+  "salary_range": "70,000 - 100,000 PKR",
+  "emphasis": "skills",
+  "description": "Indus Byte Solutions, a banking company, is looking for a Junior Node.js Full Stack Engineer to join its engineering team and work from our Multan office. In this role you will deploy and monitor services in the cloud, own features end to end, from database schema to user interface, write automated tests for both client and server code and build Node.js services and connect them to React front ends. Fresh graduates and candidates with up to one year of experience are welcome to apply; internships and final year projects count as experience. A degree in Computer Science or a related field is required. Required skills: Node.js, Express.js, REST APIs, MongoDB, JavaScript, GraphQL. Nice to have: Jest, AWS. You will get mentorship, paid certifications and a friendly team culture.",
+  "required_skills": [
+   "Node.js",
+   "Express.js",
+   "REST APIs",
+   "MongoDB",
+   "JavaScript",
+   "GraphQL"
+  ]
+ },
+ {
+  "code": "EVAL-J033",
+  "family": "fullstack_js",
+  "title": "Full Stack JavaScript Developer",
+  "company": "Clifton Software House",
+  "location": "Multan, Pakistan",
+  "job_type": "hybrid",
+  "experience_level": "entry",
+  "salary_range": "60,000 - 90,000 PKR",
+  "emphasis": "skills",
+  "description": "Clifton Software House, a health-tech company, is looking for a Full Stack JavaScript Developer to join its engineering team and work from our Multan office (hybrid). In this role you will build Node.js services and connect them to React front ends, help the team choose libraries and keep dependencies up to date, write automated tests for both client and server code and deploy and monitor services in the cloud. Fresh graduates and candidates with up to one year of experience are welcome to apply; internships and final year projects count as experience. A degree in Computer Science or a related field is required. Required skills: Node.js, Express.js, MongoDB, REST APIs, Git, Django REST Framework. Nice to have: GraphQL, Redis. We offer medical cover, annual bonuses and a learning budget.",
+  "required_skills": [
+   "Node.js",
+   "Express.js",
+   "MongoDB",
+   "REST APIs",
+   "Git",
+   "Django REST Framework"
+  ]
+ },
+ {
+  "code": "EVAL-J034",
+  "family": "fullstack_js",
+  "title": "Junior Full Stack Developer (MERN)",
+  "company": "Hunza AI",
+  "location": "Remote (Pakistan)",
+  "job_type": "remote",
+  "experience_level": "entry",
+  "salary_range": "60,000 - 90,000 PKR",
+  "emphasis": "education",
+  "description": "Hunza AI, a telecom company, is looking for a Junior Full Stack Developer (MERN) to join its engineering team and work remotely from anywhere in Pakistan. In this role you will deploy and monitor services in the cloud, own features end to end, from database schema to user interface and design document schemas and indexes for fast queries. Fresh graduates and candidates with up to one year of experience are welcome to apply; internships and final year projects count as experience. A Bachelor's degree in Computer Science, Software Engineering or a related discipline is mandatory, and a Master's degree (MS/MPhil) with a strong academic record (CGPA 3.0 or above) or published research is strongly preferred, as the role works with our university research partners. Required skills: Node.js, Express.js, React, JavaScript, Docker. Nice to have: TypeScript, Git. You will get mentorship, paid certifications and a friendly team culture.",
+  "required_skills": [
+   "Node.js",
+   "Express.js",
+   "React",
+   "JavaScript",
+   "Docker"
+  ]
+ },
+ {
+  "code": "EVAL-J035",
+  "family": "fullstack_js",
+  "title": "Node.js Full Stack Engineer",
+  "company": "Indus Byte Solutions",
+  "location": "Remote (Pakistan)",
+  "job_type": "remote",
+  "experience_level": "mid",
+  "salary_range": "180,000 - 280,000 PKR",
+  "emphasis": "experience",
+  "description": "Indus Byte Solutions, a logistics company, is looking for a Node.js Full Stack Engineer to join its engineering team and work remotely from anywhere in Pakistan. In this role you will build Node.js services and connect them to React front ends, own features end to end, from database schema to user interface and write automated tests for both client and server code. We expect two to four years of hands-on professional experience delivering production software in a team. Candidates must show a proven track record of shipping and supporting real systems, handling production incidents and working directly with clients; please describe the projects you led and the results you achieved. Required skills: Node.js, Express.js, MongoDB, AWS. Nice to have: TypeScript, Jest. Benefits include health insurance, provident fund and flexible working hours.",
+  "required_skills": [
+   "Node.js",
+   "Express.js",
+   "MongoDB",
+   "AWS"
+  ]
+ },
+ {
+  "code": "EVAL-J036",
+  "family": "fullstack_js",
+  "title": "Full Stack JavaScript Developer",
+  "company": "Margalla Tech Labs",
+  "location": "Karachi, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "mid",
+  "salary_range": "200,000 - 300,000 PKR",
+  "emphasis": "skills",
+  "description": "Margalla Tech Labs, an e-commerce company, is looking for a Full Stack JavaScript Developer to join its engineering team and work from our Karachi office. In this role you will design document schemas and indexes for fast queries, write automated tests for both client and server code, help the team choose libraries and keep dependencies up to date and deploy and monitor services in the cloud. We expect two to four years of hands-on professional experience delivering production software in a team. A degree in Computer Science or a related field is required. Required skills: Node.js, Express.js, MongoDB, JavaScript, GraphQL, HTML. Nice to have: AWS, Docker. You will get mentorship, paid certifications and a friendly team culture.",
+  "required_skills": [
+   "Node.js",
+   "Express.js",
+   "MongoDB",
+   "JavaScript",
+   "GraphQL",
+   "HTML"
+  ]
+ },
+ {
+  "code": "EVAL-J037",
+  "family": "fullstack_js",
+  "title": "Full Stack Developer (MERN)",
+  "company": "Neelum Fintech",
+  "location": "Remote (Pakistan)",
+  "job_type": "remote",
+  "experience_level": "mid",
+  "salary_range": "200,000 - 300,000 PKR",
+  "emphasis": "experience",
+  "description": "Neelum Fintech, a logistics company, is looking for a Full Stack Developer (MERN) to join its engineering team and work remotely from anywhere in Pakistan. In this role you will write automated tests for both client and server code, build Node.js services and connect them to React front ends and design document schemas and indexes for fast queries. We expect two to four years of hands-on professional experience delivering production software in a team. Candidates must show a proven track record of shipping and supporting real systems, handling production incidents and working directly with clients; please describe the projects you led and the results you achieved. Required skills: Node.js, Express.js, React, MongoDB, Git, GraphQL. Nice to have: Redis, Docker. You will get mentorship, paid certifications and a friendly team culture.",
+  "required_skills": [
+   "Node.js",
+   "Express.js",
+   "React",
+   "MongoDB",
+   "Git",
+   "GraphQL"
+  ]
+ },
+ {
+  "code": "EVAL-J038",
+  "family": "fullstack_js",
+  "title": "Node.js Full Stack Engineer",
+  "company": "Shalimar Commerce",
+  "location": "Remote (Pakistan)",
+  "job_type": "remote",
+  "experience_level": "mid",
+  "salary_range": "150,000 - 250,000 PKR",
+  "emphasis": "skills",
+  "description": "Shalimar Commerce, a banking company, is looking for a Node.js Full Stack Engineer to join its engineering team and work remotely from anywhere in Pakistan. In this role you will design document schemas and indexes for fast queries, write automated tests for both client and server code, own features end to end, from database schema to user interface and build Node.js services and connect them to React front ends. We expect two to four years of hands-on professional experience delivering production software in a team. A degree in Computer Science or a related field is required. Required skills: Node.js, Express.js, JavaScript, TypeScript. Nice to have: AWS, Redis. We offer medical cover, annual bonuses and a learning budget.",
+  "required_skills": [
+   "Node.js",
+   "Express.js",
+   "JavaScript",
+   "TypeScript"
+  ]
+ },
+ {
+  "code": "EVAL-J039",
+  "family": "fullstack_js",
+  "title": "Senior Full Stack JavaScript Developer",
+  "company": "Clifton Software House",
+  "location": "Multan, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "senior",
+  "salary_range": "350,000 - 500,000 PKR",
+  "emphasis": "experience",
+  "description": "Clifton Software House, an e-commerce company, is looking for a Senior Full Stack JavaScript Developer to join its engineering team and work from our Multan office. In this role you will design document schemas and indexes for fast queries, build Node.js services and connect them to React front ends and write automated tests for both client and server code. We need at least five years of professional experience, including leading a small team, mentoring junior engineers and owning technical decisions. Candidates must show a proven track record of shipping and supporting real systems, handling production incidents and working directly with clients; please describe the projects you led and the results you achieved. Required skills: Node.js, Express.js, MongoDB, Git, JavaScript. Nice to have: Redis, Jest. You will get mentorship, paid certifications and a friendly team culture.",
+  "required_skills": [
+   "Node.js",
+   "Express.js",
+   "MongoDB",
+   "Git",
+   "JavaScript"
+  ]
+ },
+ {
+  "code": "EVAL-J040",
+  "family": "fullstack_js",
+  "title": "Senior Full Stack Developer (MERN)",
+  "company": "Saffron Analytics",
+  "location": "Rawalpindi, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "senior",
+  "salary_range": "350,000 - 500,000 PKR",
+  "emphasis": "skills",
+  "description": "Saffron Analytics, a telecom company, is looking for a Senior Full Stack Developer (MERN) to join its engineering team and work from our Rawalpindi office. In this role you will write automated tests for both client and server code, design document schemas and indexes for fast queries, help the team choose libraries and keep dependencies up to date and own features end to end, from database schema to user interface. We need at least five years of professional experience, including leading a small team, mentoring junior engineers and owning technical decisions. A degree in Computer Science or a related field is required. Required skills: Node.js, Express.js, REST APIs, MongoDB, React, TypeScript, Git. Nice to have: GraphQL, Jest. You will get mentorship, paid certifications and a friendly team culture.",
+  "required_skills": [
+   "Node.js",
+   "Express.js",
+   "REST APIs",
+   "MongoDB",
+   "React",
+   "TypeScript",
+   "Git"
+  ]
+ },
+ {
+  "code": "EVAL-J041",
+  "family": "data_science",
+  "title": "Data Scientist",
+  "company": "Hunza AI",
+  "location": "Faisalabad, Pakistan",
+  "job_type": "internship",
+  "experience_level": "entry",
+  "salary_range": "60,000 - 90,000 PKR",
+  "emphasis": "education",
+  "description": "Hunza AI, a logistics company, is looking for a Data Scientist to join its engineering team and work from our Faisalabad office. In this role you will clean, explore and visualise large datasets to find useful signals, deploy models as services and monitor their accuracy over time and explain findings to business stakeholders in plain language. Fresh graduates and candidates with up to one year of experience are welcome to apply; internships and final year projects count as experience. A Bachelor's degree in Computer Science, Software Engineering or a related discipline is mandatory, and a Master's degree (MS/MPhil) with a strong academic record (CGPA 3.0 or above) or published research is strongly preferred, as the role works with our university research partners. Required skills: Python, Machine Learning, NumPy, Statistics, NLP. Nice to have: Computer Vision, Deep Learning. Benefits include health insurance, provident fund and flexible working hours.",
+  "required_skills": [
+   "Python",
+   "Machine Learning",
+   "NumPy",
+   "Statistics",
+   "NLP"
+  ]
+ },
+ {
+  "code": "EVAL-J042",
+  "family": "data_science",
+  "title": "Junior Machine Learning Engineer",
+  "company": "Karakoram Digital",
+  "location": "Multan, Pakistan",
+  "job_type": "hybrid",
+  "experience_level": "entry",
+  "salary_range": "60,000 - 90,000 PKR",
+  "emphasis": "skills",
+  "description": "Karakoram Digital, an e-commerce company, is looking for a Junior Machine Learning Engineer to join its engineering team and work from our Multan office (hybrid). In this role you will clean, explore and visualise large datasets to find useful signals, read recent research and prototype promising methods, build and evaluate predictive models on customer and transaction data and explain findings to business stakeholders in plain language. Fresh graduates and candidates with up to one year of experience are welcome to apply; internships and final year projects count as experience. A degree in Computer Science or a related field is required. Required skills: Python, Machine Learning, Pandas, Scikit-learn, NumPy, Deep Learning, NLP. Nice to have: SQL, PyTorch. We offer medical cover, annual bonuses and a learning budget.",
+  "required_skills": [
+   "Python",
+   "Machine Learning",
+   "Pandas",
+   "Scikit-learn",
+   "NumPy",
+   "Deep Learning",
+   "NLP"
+  ]
+ },
+ {
+  "code": "EVAL-J043",
+  "family": "data_science",
+  "title": "AI Engineer",
+  "company": "Sialkot Smart Solutions",
+  "location": "Islamabad, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "entry",
+  "salary_range": "60,000 - 90,000 PKR",
+  "emphasis": "skills",
+  "description": "Sialkot Smart Solutions, a software consulting company, is looking for a AI Engineer to join its engineering team and work from our Islamabad office. In this role you will read recent research and prototype promising methods, design experiments and measure model impact with sound statistics, clean, explore and visualise large datasets to find useful signals and build and evaluate predictive models on customer and transaction data. Fresh graduates and candidates with up to one year of experience are welcome to apply; internships and final year projects count as experience. A degree in Computer Science or a related field is required. Required skills: Python, Machine Learning, Scikit-learn, Pandas, SQL, ETL. Nice to have: MLOps, PyTorch. You will get mentorship, paid certifications and a friendly team culture.",
+  "required_skills": [
+   "Python",
+   "Machine Learning",
+   "Scikit-learn",
+   "Pandas",
+   "SQL",
+   "ETL"
+  ]
+ },
+ {
+  "code": "EVAL-J044",
+  "family": "data_science",
+  "title": "Junior Data Scientist",
+  "company": "Karakoram Digital",
+  "location": "Peshawar, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "entry",
+  "salary_range": "60,000 - 90,000 PKR",
+  "emphasis": "education",
+  "description": "Karakoram Digital, a health-tech company, is looking for a Junior Data Scientist to join its engineering team and work from our Peshawar office. In this role you will read recent research and prototype promising methods, build and evaluate predictive models on customer and transaction data and design experiments and measure model impact with sound statistics. Fresh graduates and candidates with up to one year of experience are welcome to apply; internships and final year projects count as experience. A Bachelor's degree in Computer Science, Software Engineering or a related discipline is mandatory, and a Master's degree (MS/MPhil) with a strong academic record (CGPA 3.0 or above) or published research is strongly preferred, as the role works with our university research partners. Required skills: Python, Machine Learning, Pandas, Scikit-learn, MLOps. Nice to have: Deep Learning, PyTorch. Benefits include health insurance, provident fund and flexible working hours.",
+  "required_skills": [
+   "Python",
+   "Machine Learning",
+   "Pandas",
+   "Scikit-learn",
+   "MLOps"
+  ]
+ },
+ {
+  "code": "EVAL-J045",
+  "family": "data_science",
+  "title": "Machine Learning Engineer",
+  "company": "Jhelum Telecom Services",
+  "location": "Rawalpindi, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "mid",
+  "salary_range": "180,000 - 280,000 PKR",
+  "emphasis": "experience",
+  "description": "Jhelum Telecom Services, a health-tech company, is looking for a Machine Learning Engineer to join its engineering team and work from our Rawalpindi office. In this role you will deploy models as services and monitor their accuracy over time, explain findings to business stakeholders in plain language and clean, explore and visualise large datasets to find useful signals. We expect two to four years of hands-on professional experience delivering production software in a team. Candidates must show a proven track record of shipping and supporting real systems, handling production incidents and working directly with clients; please describe the projects you led and the results you achieved. Required skills: Python, Machine Learning, NumPy, Scikit-learn, Pandas, SQL. Nice to have: Deep Learning, NLP. We offer medical cover, annual bonuses and a learning budget.",
+  "required_skills": [
+   "Python",
+   "Machine Learning",
+   "NumPy",
+   "Scikit-learn",
+   "Pandas",
+   "SQL"
+  ]
+ },
+ {
+  "code": "EVAL-J046",
+  "family": "data_science",
+  "title": "AI Engineer",
+  "company": "Kaghan Labs",
+  "location": "Islamabad, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "mid",
+  "salary_range": "200,000 - 300,000 PKR",
+  "emphasis": "skills",
+  "description": "Kaghan Labs, a banking company, is looking for a AI Engineer to join its engineering team and work from our Islamabad office. In this role you will build and evaluate predictive models on customer and transaction data, design experiments and measure model impact with sound statistics, deploy models as services and monitor their accuracy over time and clean, explore and visualise large datasets to find useful signals. We expect two to four years of hands-on professional experience delivering production software in a team. A degree in Computer Science or a related field is required. Required skills: Python, Machine Learning, Scikit-learn, MLOps, Deep Learning, PostgreSQL. Nice to have: SQL, PyTorch. We offer medical cover, annual bonuses and a learning budget.",
+  "required_skills": [
+   "Python",
+   "Machine Learning",
+   "Scikit-learn",
+   "MLOps",
+   "Deep Learning",
+   "PostgreSQL"
+  ]
+ },
+ {
+  "code": "EVAL-J047",
+  "family": "data_science",
+  "title": "Data Scientist",
+  "company": "Indus Byte Solutions",
+  "location": "Faisalabad, Pakistan",
+  "job_type": "hybrid",
+  "experience_level": "mid",
+  "salary_range": "200,000 - 300,000 PKR",
+  "emphasis": "experience",
+  "description": "Indus Byte Solutions, an e-commerce company, is looking for a Data Scientist to join its engineering team and work from our Faisalabad office (hybrid). In this role you will build and evaluate predictive models on customer and transaction data, clean, explore and visualise large datasets to find useful signals and read recent research and prototype promising methods. We expect two to four years of hands-on professional experience delivering production software in a team. Candidates must show a proven track record of shipping and supporting real systems, handling production incidents and working directly with clients; please describe the projects you led and the results you achieved. Required skills: Python, Machine Learning, Scikit-learn, NumPy, Pandas, Deep Learning, PyTorch. Nice to have: SQL, TensorFlow. We offer medical cover, annual bonuses and a learning budget.",
+  "required_skills": [
+   "Python",
+   "Machine Learning",
+   "Scikit-learn",
+   "NumPy",
+   "Pandas",
+   "Deep Learning",
+   "PyTorch"
+  ]
+ },
+ {
+  "code": "EVAL-J048",
+  "family": "data_science",
+  "title": "Machine Learning Engineer",
+  "company": "Kaghan Labs",
+  "location": "Remote (Pakistan)",
+  "job_type": "remote",
+  "experience_level": "mid",
+  "salary_range": "200,000 - 300,000 PKR",
+  "emphasis": "skills",
+  "description": "Kaghan Labs, a software consulting company, is looking for a Machine Learning Engineer to join its engineering team and work remotely from anywhere in Pakistan. In this role you will explain findings to business stakeholders in plain language, design experiments and measure model impact with sound statistics, read recent research and prototype promising methods and clean, explore and visualise large datasets to find useful signals. We expect two to four years of hands-on professional experience delivering production software in a team. A degree in Computer Science or a related field is required. Required skills: Python, Machine Learning, NumPy, Scikit-learn, PyTorch. Nice to have: TensorFlow, Deep Learning. You will get mentorship, paid certifications and a friendly team culture.",
+  "required_skills": [
+   "Python",
+   "Machine Learning",
+   "NumPy",
+   "Scikit-learn",
+   "PyTorch"
+  ]
+ },
+ {
+  "code": "EVAL-J049",
+  "family": "data_science",
+  "title": "Senior AI Engineer",
+  "company": "Zarai Tech",
+  "location": "Multan, Pakistan",
+  "job_type": "hybrid",
+  "experience_level": "senior",
+  "salary_range": "350,000 - 500,000 PKR",
+  "emphasis": "experience",
+  "description": "Zarai Tech, a fintech company, is looking for a Senior AI Engineer to join its engineering team and work from our Multan office (hybrid). In this role you will build and evaluate predictive models on customer and transaction data, explain findings to business stakeholders in plain language and deploy models as services and monitor their accuracy over time. We need at least five years of professional experience, including leading a small team, mentoring junior engineers and owning technical decisions. Candidates must show a proven track record of shipping and supporting real systems, handling production incidents and working directly with clients; please describe the projects you led and the results you achieved. Required skills: Python, Machine Learning, Scikit-learn, Pandas, SQL, PyTorch, REST APIs. Nice to have: Computer Vision, MLOps. We offer medical cover, annual bonuses and a learning budget.",
+  "required_skills": [
+   "Python",
+   "Machine Learning",
+   "Scikit-learn",
+   "Pandas",
+   "SQL",
+   "PyTorch",
+   "REST APIs"
+  ]
+ },
+ {
+  "code": "EVAL-J050",
+  "family": "data_science",
+  "title": "Senior Data Scientist",
+  "company": "Makran Payments",
+  "location": "Remote (Pakistan)",
+  "job_type": "remote",
+  "experience_level": "senior",
+  "salary_range": "350,000 - 500,000 PKR",
+  "emphasis": "skills",
+  "description": "Makran Payments, an e-commerce company, is looking for a Senior Data Scientist to join its engineering team and work remotely from anywhere in Pakistan. In this role you will deploy models as services and monitor their accuracy over time, build and evaluate predictive models on customer and transaction data, clean, explore and visualise large datasets to find useful signals and explain findings to business stakeholders in plain language. We need at least five years of professional experience, including leading a small team, mentoring junior engineers and owning technical decisions. A degree in Computer Science or a related field is required. Required skills: Python, Machine Learning, Pandas, Scikit-learn, NumPy, MLOps, Computer Vision. Nice to have: Deep Learning, NLP. We offer medical cover, annual bonuses and a learning budget.",
+  "required_skills": [
+   "Python",
+   "Machine Learning",
+   "Pandas",
+   "Scikit-learn",
+   "NumPy",
+   "MLOps",
+   "Computer Vision"
+  ]
+ },
+ {
+  "code": "EVAL-J051",
+  "family": "data_engineering",
+  "title": "Data Engineer",
+  "company": "Saffron Analytics",
+  "location": "Multan, Pakistan",
+  "job_type": "internship",
+  "experience_level": "entry",
+  "salary_range": "70,000 - 100,000 PKR",
+  "emphasis": "education",
+  "description": "Saffron Analytics, a telecom company, is looking for a Data Engineer to join its engineering team and work from our Multan office. In this role you will enforce data quality checks and document data lineage, build reliable batch and streaming pipelines that feed our warehouse and build dashboards that management uses every day. Fresh graduates and candidates with up to one year of experience are welcome to apply; internships and final year projects count as experience. A Bachelor's degree in Computer Science, Software Engineering or a related discipline is mandatory, and a Master's degree (MS/MPhil) with a strong academic record (CGPA 3.0 or above) or published research is strongly preferred, as the role works with our university research partners. Required skills: SQL, Python, Apache Spark, Data Warehousing, Airflow, Snowflake. Nice to have: AWS, Hadoop. We offer medical cover, annual bonuses and a learning budget.",
+  "required_skills": [
+   "SQL",
+   "Python",
+   "Apache Spark",
+   "Data Warehousing",
+   "Airflow",
+   "Snowflake"
+  ]
+ },
+ {
+  "code": "EVAL-J052",
+  "family": "data_engineering",
+  "title": "Junior BI Developer",
+  "company": "Hunza AI",
+  "location": "Lahore, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "entry",
+  "salary_range": "60,000 - 90,000 PKR",
+  "emphasis": "skills",
+  "description": "Hunza AI, a fintech company, is looking for a Junior BI Developer to join its engineering team and work from our Lahore office. In this role you will build reliable batch and streaming pipelines that feed our warehouse, build dashboards that management uses every day, enforce data quality checks and document data lineage and schedule, monitor and backfill data workflows. Fresh graduates and candidates with up to one year of experience are welcome to apply; internships and final year projects count as experience. A degree in Computer Science or a related field is required. Required skills: SQL, Python, ETL, Snowflake, dbt. Nice to have: AWS, Hadoop. You will get mentorship, paid certifications and a friendly team culture.",
+  "required_skills": [
+   "SQL",
+   "Python",
+   "ETL",
+   "Snowflake",
+   "dbt"
+  ]
+ },
+ {
+  "code": "EVAL-J053",
+  "family": "data_engineering",
+  "title": "ETL Developer",
+  "company": "Gulberg Apps",
+  "location": "Faisalabad, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "entry",
+  "salary_range": "70,000 - 100,000 PKR",
+  "emphasis": "skills",
+  "description": "Gulberg Apps, a logistics company, is looking for a ETL Developer to join its engineering team and work from our Faisalabad office. In this role you will schedule, monitor and backfill data workflows, optimise slow queries and control storage costs, build dashboards that management uses every day and build reliable batch and streaming pipelines that feed our warehouse. Fresh graduates and candidates with up to one year of experience are welcome to apply; internships and final year projects count as experience. A degree in Computer Science or a related field is required. Required skills: SQL, Python, ETL, Airflow, Data Warehousing, Snowflake, AWS. Nice to have: dbt, Power BI. We offer medical cover, annual bonuses and a learning budget.",
+  "required_skills": [
+   "SQL",
+   "Python",
+   "ETL",
+   "Airflow",
+   "Data Warehousing",
+   "Snowflake",
+   "AWS"
+  ]
+ },
+ {
+  "code": "EVAL-J054",
+  "family": "data_engineering",
+  "title": "Junior Data Engineer",
+  "company": "Thar Analytics",
+  "location": "Lahore, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "entry",
+  "salary_range": "50,000 - 80,000 PKR",
+  "emphasis": "education",
+  "description": "Thar Analytics, a banking company, is looking for a Junior Data Engineer to join its engineering team and work from our Lahore office. In this role you will build reliable batch and streaming pipelines that feed our warehouse, enforce data quality checks and document data lineage and model data marts for finance, sales and operations reporting. Fresh graduates and candidates with up to one year of experience are welcome to apply; internships and final year projects count as experience. A Bachelor's degree in Computer Science, Software Engineering or a related discipline is mandatory, and a Master's degree (MS/MPhil) with a strong academic record (CGPA 3.0 or above) or published research is strongly preferred, as the role works with our university research partners. Required skills: SQL, Python, ETL, Data Warehousing, Hadoop. Nice to have: Power BI, Kafka. Benefits include health insurance, provident fund and flexible working hours.",
+  "required_skills": [
+   "SQL",
+   "Python",
+   "ETL",
+   "Data Warehousing",
+   "Hadoop"
+  ]
+ },
+ {
+  "code": "EVAL-J055",
+  "family": "data_engineering",
+  "title": "BI Developer",
+  "company": "Bolan Innovations",
+  "location": "Peshawar, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "mid",
+  "salary_range": "150,000 - 250,000 PKR",
+  "emphasis": "experience",
+  "description": "Bolan Innovations, a banking company, is looking for a BI Developer to join its engineering team and work from our Peshawar office. In this role you will model data marts for finance, sales and operations reporting, optimise slow queries and control storage costs and enforce data quality checks and document data lineage. We expect two to four years of hands-on professional experience delivering production software in a team. Candidates must show a proven track record of shipping and supporting real systems, handling production incidents and working directly with clients; please describe the projects you led and the results you achieved. Required skills: SQL, Python, Apache Spark, Airflow, Snowflake. Nice to have: Tableau, dbt. We offer medical cover, annual bonuses and a learning budget.",
+  "required_skills": [
+   "SQL",
+   "Python",
+   "Apache Spark",
+   "Airflow",
+   "Snowflake"
+  ]
+ },
+ {
+  "code": "EVAL-J056",
+  "family": "data_engineering",
+  "title": "ETL Developer",
+  "company": "Margalla Tech Labs",
+  "location": "Karachi, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "mid",
+  "salary_range": "200,000 - 300,000 PKR",
+  "emphasis": "skills",
+  "description": "Margalla Tech Labs, a fintech company, is looking for a ETL Developer to join its engineering team and work from our Karachi office. In this role you will model data marts for finance, sales and operations reporting, enforce data quality checks and document data lineage, build reliable batch and streaming pipelines that feed our warehouse and build dashboards that management uses every day. We expect two to four years of hands-on professional experience delivering production software in a team. A degree in Computer Science or a related field is required. Required skills: SQL, Python, Apache Spark, Data Warehousing, Airflow, Snowflake, Terraform. Nice to have: dbt, AWS. You will get mentorship, paid certifications and a friendly team culture.",
+  "required_skills": [
+   "SQL",
+   "Python",
+   "Apache Spark",
+   "Data Warehousing",
+   "Airflow",
+   "Snowflake",
+   "Terraform"
+  ]
+ },
+ {
+  "code": "EVAL-J057",
+  "family": "data_engineering",
+  "title": "Data Engineer",
+  "company": "Clifton Software House",
+  "location": "Lahore, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "mid",
+  "salary_range": "200,000 - 300,000 PKR",
+  "emphasis": "experience",
+  "description": "Clifton Software House, a telecom company, is looking for a Data Engineer to join its engineering team and work from our Lahore office. In this role you will schedule, monitor and backfill data workflows, optimise slow queries and control storage costs and build reliable batch and streaming pipelines that feed our warehouse. We expect two to four years of hands-on professional experience delivering production software in a team. Candidates must show a proven track record of shipping and supporting real systems, handling production incidents and working directly with clients; please describe the projects you led and the results you achieved. Required skills: SQL, Python, Airflow, AWS. Nice to have: Hadoop, Kafka. You will get mentorship, paid certifications and a friendly team culture.",
+  "required_skills": [
+   "SQL",
+   "Python",
+   "Airflow",
+   "AWS"
+  ]
+ },
+ {
+  "code": "EVAL-J058",
+  "family": "data_engineering",
+  "title": "BI Developer",
+  "company": "Taxila Code Works",
+  "location": "Peshawar, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "mid",
+  "salary_range": "180,000 - 280,000 PKR",
+  "emphasis": "skills",
+  "description": "Taxila Code Works, a health-tech company, is looking for a BI Developer to join its engineering team and work from our Peshawar office. In this role you will build reliable batch and streaming pipelines that feed our warehouse, enforce data quality checks and document data lineage, optimise slow queries and control storage costs and model data marts for finance, sales and operations reporting. We expect two to four years of hands-on professional experience delivering production software in a team. A degree in Computer Science or a related field is required. Required skills: SQL, Python, Apache Spark, Data Warehousing, dbt. Nice to have: Snowflake, AWS. We offer medical cover, annual bonuses and a learning budget.",
+  "required_skills": [
+   "SQL",
+   "Python",
+   "Apache Spark",
+   "Data Warehousing",
+   "dbt"
+  ]
+ },
+ {
+  "code": "EVAL-J059",
+  "family": "data_engineering",
+  "title": "Senior ETL Developer",
+  "company": "Saffron Analytics",
+  "location": "Remote (Pakistan)",
+  "job_type": "remote",
+  "experience_level": "senior",
+  "salary_range": "400,000 - 600,000 PKR",
+  "emphasis": "experience",
+  "description": "Saffron Analytics, an e-commerce company, is looking for a Senior ETL Developer to join its engineering team and work remotely from anywhere in Pakistan. In this role you will schedule, monitor and backfill data workflows, optimise slow queries and control storage costs and enforce data quality checks and document data lineage. We need at least five years of professional experience, including leading a small team, mentoring junior engineers and owning technical decisions. Candidates must show a proven track record of shipping and supporting real systems, handling production incidents and working directly with clients; please describe the projects you led and the results you achieved. Required skills: SQL, Python, ETL, Airflow, Data Warehousing, Snowflake, NumPy. Nice to have: dbt, Kafka. Benefits include health insurance, provident fund and flexible working hours.",
+  "required_skills": [
+   "SQL",
+   "Python",
+   "ETL",
+   "Airflow",
+   "Data Warehousing",
+   "Snowflake",
+   "NumPy"
+  ]
+ },
+ {
+  "code": "EVAL-J060",
+  "family": "data_engineering",
+  "title": "Senior Data Engineer",
+  "company": "Potohar Health Tech",
+  "location": "Islamabad, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "senior",
+  "salary_range": "400,000 - 600,000 PKR",
+  "emphasis": "skills",
+  "description": "Potohar Health Tech, an ed-tech company, is looking for a Senior Data Engineer to join its engineering team and work from our Islamabad office. In this role you will enforce data quality checks and document data lineage, build dashboards that management uses every day, optimise slow queries and control storage costs and schedule, monitor and backfill data workflows. We need at least five years of professional experience, including leading a small team, mentoring junior engineers and owning technical decisions. A degree in Computer Science or a related field is required. Required skills: SQL, Python, Data Warehousing, Kafka, dbt. Nice to have: AWS, Tableau. Benefits include health insurance, provident fund and flexible working hours.",
+  "required_skills": [
+   "SQL",
+   "Python",
+   "Data Warehousing",
+   "Kafka",
+   "dbt"
+  ]
+ },
+ {
+  "code": "EVAL-J061",
+  "family": "devops_cloud",
+  "title": "DevOps Engineer",
+  "company": "Karakoram Digital",
+  "location": "Islamabad, Pakistan",
+  "job_type": "internship",
+  "experience_level": "entry",
+  "salary_range": "70,000 - 100,000 PKR",
+  "emphasis": "education",
+  "description": "Karakoram Digital, a fintech company, is looking for a DevOps Engineer to join its engineering team and work from our Islamabad office. In this role you will reduce cloud costs without hurting reliability, set up monitoring, alerting and on-call runbooks and define cloud infrastructure as code and review changes. Fresh graduates and candidates with up to one year of experience are welcome to apply; internships and final year projects count as experience. A Bachelor's degree in Computer Science, Software Engineering or a related discipline is mandatory, and a Master's degree (MS/MPhil) with a strong academic record (CGPA 3.0 or above) or published research is strongly preferred, as the role works with our university research partners. Required skills: Docker, Kubernetes, Linux, CI/CD, Terraform, Bash. Nice to have: Git, Azure. We offer medical cover, annual bonuses and a learning budget.",
+  "required_skills": [
+   "Docker",
+   "Kubernetes",
+   "Linux",
+   "CI/CD",
+   "Terraform",
+   "Bash"
+  ]
+ },
+ {
+  "code": "EVAL-J062",
+  "family": "devops_cloud",
+  "title": "Junior Cloud Engineer (AWS)",
+  "company": "Sialkot Smart Solutions",
+  "location": "Karachi, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "entry",
+  "salary_range": "70,000 - 100,000 PKR",
+  "emphasis": "skills",
+  "description": "Sialkot Smart Solutions, a health-tech company, is looking for a Junior Cloud Engineer (AWS) to join its engineering team and work from our Karachi office. In this role you will define cloud infrastructure as code and review changes, set up monitoring, alerting and on-call runbooks, reduce cloud costs without hurting reliability and automate build, test and deployment pipelines for dozens of services. Fresh graduates and candidates with up to one year of experience are welcome to apply; internships and final year projects count as experience. A degree in Computer Science or a related field is required. Required skills: Docker, Kubernetes, AWS, Linux, CI/CD, Grafana, Jenkins. Nice to have: Prometheus, Bash. Benefits include health insurance, provident fund and flexible working hours.",
+  "required_skills": [
+   "Docker",
+   "Kubernetes",
+   "AWS",
+   "Linux",
+   "CI/CD",
+   "Grafana",
+   "Jenkins"
+  ]
+ },
+ {
+  "code": "EVAL-J063",
+  "family": "devops_cloud",
+  "title": "Site Reliability Engineer",
+  "company": "Indus Byte Solutions",
+  "location": "Multan, Pakistan",
+  "job_type": "hybrid",
+  "experience_level": "entry",
+  "salary_range": "60,000 - 90,000 PKR",
+  "emphasis": "skills",
+  "description": "Indus Byte Solutions, a telecom company, is looking for a Site Reliability Engineer to join its engineering team and work from our Multan office (hybrid). In this role you will automate build, test and deployment pipelines for dozens of services, support developers with environments and release tooling, manage container clusters and keep them secure and up to date and define cloud infrastructure as code and review changes. Fresh graduates and candidates with up to one year of experience are welcome to apply; internships and final year projects count as experience. A degree in Computer Science or a related field is required. Required skills: Docker, Kubernetes, Linux, Prometheus, Vulnerability Assessment. Nice to have: Bash, Git. You will get mentorship, paid certifications and a friendly team culture.",
+  "required_skills": [
+   "Docker",
+   "Kubernetes",
+   "Linux",
+   "Prometheus",
+   "Vulnerability Assessment"
+  ]
+ },
+ {
+  "code": "EVAL-J064",
+  "family": "devops_cloud",
+  "title": "Junior DevOps Engineer",
+  "company": "Neelum Fintech",
+  "location": "Remote (Pakistan)",
+  "job_type": "remote",
+  "experience_level": "entry",
+  "salary_range": "70,000 - 100,000 PKR",
+  "emphasis": "education",
+  "description": "Neelum Fintech, a software consulting company, is looking for a Junior DevOps Engineer to join its engineering team and work remotely from anywhere in Pakistan. In this role you will support developers with environments and release tooling, define cloud infrastructure as code and review changes and set up monitoring, alerting and on-call runbooks. Fresh graduates and candidates with up to one year of experience are welcome to apply; internships and final year projects count as experience. A Bachelor's degree in Computer Science, Software Engineering or a related discipline is mandatory, and a Master's degree (MS/MPhil) with a strong academic record (CGPA 3.0 or above) or published research is strongly preferred, as the role works with our university research partners. Required skills: Docker, Kubernetes, Terraform, Ansible, Prometheus. Nice to have: Grafana, Git. You will get mentorship, paid certifications and a friendly team culture.",
+  "required_skills": [
+   "Docker",
+   "Kubernetes",
+   "Terraform",
+   "Ansible",
+   "Prometheus"
+  ]
+ },
+ {
+  "code": "EVAL-J065",
+  "family": "devops_cloud",
+  "title": "Cloud Engineer (AWS)",
+  "company": "Kohsar Cloudworks",
+  "location": "Peshawar, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "mid",
+  "salary_range": "180,000 - 280,000 PKR",
+  "emphasis": "experience",
+  "description": "Kohsar Cloudworks, a telecom company, is looking for a Cloud Engineer (AWS) to join its engineering team and work from our Peshawar office. In this role you will reduce cloud costs without hurting reliability, set up monitoring, alerting and on-call runbooks and manage container clusters and keep them secure and up to date. We expect two to four years of hands-on professional experience delivering production software in a team. Candidates must show a proven track record of shipping and supporting real systems, handling production incidents and working directly with clients; please describe the projects you led and the results you achieved. Required skills: Docker, Kubernetes, CI/CD, AWS, Linux, Grafana, Azure. Nice to have: Bash, Jenkins. Benefits include health insurance, provident fund and flexible working hours.",
+  "required_skills": [
+   "Docker",
+   "Kubernetes",
+   "CI/CD",
+   "AWS",
+   "Linux",
+   "Grafana",
+   "Azure"
+  ]
+ },
+ {
+  "code": "EVAL-J066",
+  "family": "devops_cloud",
+  "title": "Site Reliability Engineer",
+  "company": "Mehran Secure",
+  "location": "Lahore, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "mid",
+  "salary_range": "200,000 - 300,000 PKR",
+  "emphasis": "skills",
+  "description": "Mehran Secure, a software consulting company, is looking for a Site Reliability Engineer to join its engineering team and work from our Lahore office. In this role you will manage container clusters and keep them secure and up to date, reduce cloud costs without hurting reliability, support developers with environments and release tooling and define cloud infrastructure as code and review changes. We expect two to four years of hands-on professional experience delivering production software in a team. A degree in Computer Science or a related field is required. Required skills: Docker, Kubernetes, AWS, Terraform, Bash, Prometheus, ETL. Nice to have: Ansible, Grafana. We offer medical cover, annual bonuses and a learning budget.",
+  "required_skills": [
+   "Docker",
+   "Kubernetes",
+   "AWS",
+   "Terraform",
+   "Bash",
+   "Prometheus",
+   "ETL"
+  ]
+ },
+ {
+  "code": "EVAL-J067",
+  "family": "devops_cloud",
+  "title": "DevOps Engineer",
+  "company": "Makran Payments",
+  "location": "Rawalpindi, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "mid",
+  "salary_range": "150,000 - 250,000 PKR",
+  "emphasis": "experience",
+  "description": "Makran Payments, a banking company, is looking for a DevOps Engineer to join its engineering team and work from our Rawalpindi office. In this role you will set up monitoring, alerting and on-call runbooks, support developers with environments and release tooling and define cloud infrastructure as code and review changes. We expect two to four years of hands-on professional experience delivering production software in a team. Candidates must show a proven track record of shipping and supporting real systems, handling production incidents and working directly with clients; please describe the projects you led and the results you achieved. Required skills: Docker, Kubernetes, CI/CD, Prometheus, Azure. Nice to have: Grafana, Git. Benefits include health insurance, provident fund and flexible working hours.",
+  "required_skills": [
+   "Docker",
+   "Kubernetes",
+   "CI/CD",
+   "Prometheus",
+   "Azure"
+  ]
+ },
+ {
+  "code": "EVAL-J068",
+  "family": "devops_cloud",
+  "title": "Cloud Engineer (AWS)",
+  "company": "Gulberg Apps",
+  "location": "Islamabad, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "mid",
+  "salary_range": "200,000 - 300,000 PKR",
+  "emphasis": "skills",
+  "description": "Gulberg Apps, a logistics company, is looking for a Cloud Engineer (AWS) to join its engineering team and work from our Islamabad office. In this role you will automate build, test and deployment pipelines for dozens of services, define cloud infrastructure as code and review changes, reduce cloud costs without hurting reliability and manage container clusters and keep them secure and up to date. We expect two to four years of hands-on professional experience delivering production software in a team. A degree in Computer Science or a related field is required. Required skills: Docker, Kubernetes, Linux, Azure. Nice to have: Grafana, Ansible. Benefits include health insurance, provident fund and flexible working hours.",
+  "required_skills": [
+   "Docker",
+   "Kubernetes",
+   "Linux",
+   "Azure"
+  ]
+ },
+ {
+  "code": "EVAL-J069",
+  "family": "devops_cloud",
+  "title": "Senior Site Reliability Engineer",
+  "company": "Thar Analytics",
+  "location": "Karachi, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "senior",
+  "salary_range": "400,000 - 600,000 PKR",
+  "emphasis": "experience",
+  "description": "Thar Analytics, an ed-tech company, is looking for a Senior Site Reliability Engineer to join its engineering team and work from our Karachi office. In this role you will automate build, test and deployment pipelines for dozens of services, define cloud infrastructure as code and review changes and manage container clusters and keep them secure and up to date. We need at least five years of professional experience, including leading a small team, mentoring junior engineers and owning technical decisions. Candidates must show a proven track record of shipping and supporting real systems, handling production incidents and working directly with clients; please describe the projects you led and the results you achieved. Required skills: Docker, Kubernetes, AWS, Bash, Data Warehousing. Nice to have: Prometheus, Grafana. We offer medical cover, annual bonuses and a learning budget.",
+  "required_skills": [
+   "Docker",
+   "Kubernetes",
+   "AWS",
+   "Bash",
+   "Data Warehousing"
+  ]
+ },
+ {
+  "code": "EVAL-J070",
+  "family": "devops_cloud",
+  "title": "Senior DevOps Engineer",
+  "company": "Saffron Analytics",
+  "location": "Peshawar, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "senior",
+  "salary_range": "350,000 - 500,000 PKR",
+  "emphasis": "skills",
+  "description": "Saffron Analytics, an e-commerce company, is looking for a Senior DevOps Engineer to join its engineering team and work from our Peshawar office. In this role you will set up monitoring, alerting and on-call runbooks, reduce cloud costs without hurting reliability, define cloud infrastructure as code and review changes and automate build, test and deployment pipelines for dozens of services. We need at least five years of professional experience, including leading a small team, mentoring junior engineers and owning technical decisions. A degree in Computer Science or a related field is required. Required skills: Docker, Kubernetes, Terraform, Linux, Azure, Grafana. Nice to have: Git, Bash. You will get mentorship, paid certifications and a friendly team culture.",
+  "required_skills": [
+   "Docker",
+   "Kubernetes",
+   "Terraform",
+   "Linux",
+   "Azure",
+   "Grafana"
+  ]
+ },
+ {
+  "code": "EVAL-J071",
+  "family": "mobile",
+  "title": "Flutter Developer",
+  "company": "Kohsar Cloudworks",
+  "location": "Karachi, Pakistan",
+  "job_type": "internship",
+  "experience_level": "entry",
+  "salary_range": "50,000 - 80,000 PKR",
+  "emphasis": "education",
+  "description": "Kohsar Cloudworks, a fintech company, is looking for a Flutter Developer to join its engineering team and work from our Karachi office. In this role you will follow store guidelines and manage release builds, integrate mobile clients with backend services and profile apps and fix crashes reported from the field. Fresh graduates and candidates with up to one year of experience are welcome to apply; internships and final year projects count as experience. A Bachelor's degree in Computer Science, Software Engineering or a related discipline is mandatory, and a Master's degree (MS/MPhil) with a strong academic record (CGPA 3.0 or above) or published research is strongly preferred, as the role works with our university research partners. Required skills: Flutter, Dart, Kotlin, iOS. Nice to have: SQLite, Java. We offer medical cover, annual bonuses and a learning budget.",
+  "required_skills": [
+   "Flutter",
+   "Dart",
+   "Kotlin",
+   "iOS"
+  ]
+ },
+ {
+  "code": "EVAL-J072",
+  "family": "mobile",
+  "title": "Junior Flutter Mobile Engineer",
+  "company": "Sialkot Smart Solutions",
+  "location": "Peshawar, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "entry",
+  "salary_range": "50,000 - 80,000 PKR",
+  "emphasis": "skills",
+  "description": "Sialkot Smart Solutions, a fintech company, is looking for a Junior Flutter Mobile Engineer to join its engineering team and work from our Peshawar office. In this role you will implement offline storage, push notifications and in-app payments, collaborate with designers on smooth, consistent screens, build and publish mobile apps used by thousands of customers and follow store guidelines and manage release builds. Fresh graduates and candidates with up to one year of experience are welcome to apply; internships and final year projects count as experience. A degree in Computer Science or a related field is required. Required skills: Flutter, Dart, REST APIs, Firebase, SQLite, Swift. Nice to have: Git, iOS. You will get mentorship, paid certifications and a friendly team culture.",
+  "required_skills": [
+   "Flutter",
+   "Dart",
+   "REST APIs",
+   "Firebase",
+   "SQLite",
+   "Swift"
+  ]
+ },
+ {
+  "code": "EVAL-J073",
+  "family": "mobile",
+  "title": "Mobile App Developer (Flutter)",
+  "company": "Makran Payments",
+  "location": "Peshawar, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "entry",
+  "salary_range": "70,000 - 100,000 PKR",
+  "emphasis": "skills",
+  "description": "Makran Payments, a software consulting company, is looking for a Mobile App Developer (Flutter) to join its engineering team and work from our Peshawar office. In this role you will implement offline storage, push notifications and in-app payments, collaborate with designers on smooth, consistent screens, integrate mobile clients with backend services and follow store guidelines and manage release builds. Fresh graduates and candidates with up to one year of experience are welcome to apply; internships and final year projects count as experience. A degree in Computer Science or a related field is required. Required skills: Flutter, Dart, Kotlin, Git, SQLite, Redux. Nice to have: Java, React Native. Benefits include health insurance, provident fund and flexible working hours.",
+  "required_skills": [
+   "Flutter",
+   "Dart",
+   "Kotlin",
+   "Git",
+   "SQLite",
+   "Redux"
+  ]
+ },
+ {
+  "code": "EVAL-J074",
+  "family": "mobile",
+  "title": "Junior Flutter Developer",
+  "company": "Neelum Fintech",
+  "location": "Peshawar, Pakistan",
+  "job_type": "hybrid",
+  "experience_level": "entry",
+  "salary_range": "70,000 - 100,000 PKR",
+  "emphasis": "education",
+  "description": "Neelum Fintech, a logistics company, is looking for a Junior Flutter Developer to join its engineering team and work from our Peshawar office (hybrid). In this role you will follow store guidelines and manage release builds, implement offline storage, push notifications and in-app payments and collaborate with designers on smooth, consistent screens. Fresh graduates and candidates with up to one year of experience are welcome to apply; internships and final year projects count as experience. A Bachelor's degree in Computer Science, Software Engineering or a related discipline is mandatory, and a Master's degree (MS/MPhil) with a strong academic record (CGPA 3.0 or above) or published research is strongly preferred, as the role works with our university research partners. Required skills: Flutter, Dart, REST APIs, Java. Nice to have: React Native, SQLite. We offer medical cover, annual bonuses and a learning budget.",
+  "required_skills": [
+   "Flutter",
+   "Dart",
+   "REST APIs",
+   "Java"
+  ]
+ },
+ {
+  "code": "EVAL-J075",
+  "family": "mobile",
+  "title": "Flutter Mobile Engineer",
+  "company": "Chenab Data Systems",
+  "location": "Remote (Pakistan)",
+  "job_type": "remote",
+  "experience_level": "mid",
+  "salary_range": "180,000 - 280,000 PKR",
+  "emphasis": "experience",
+  "description": "Chenab Data Systems, a banking company, is looking for a Flutter Mobile Engineer to join its engineering team and work remotely from anywhere in Pakistan. In this role you will integrate mobile clients with backend services, build and publish mobile apps used by thousands of customers and collaborate with designers on smooth, consistent screens. We expect two to four years of hands-on professional experience delivering production software in a team. Candidates must show a proven track record of shipping and supporting real systems, handling production incidents and working directly with clients; please describe the projects you led and the results you achieved. Required skills: Flutter, Dart, REST APIs, Kotlin, SQLite, Java. Nice to have: React Native, Git. We offer medical cover, annual bonuses and a learning budget.",
+  "required_skills": [
+   "Flutter",
+   "Dart",
+   "REST APIs",
+   "Kotlin",
+   "SQLite",
+   "Java"
+  ]
+ },
+ {
+  "code": "EVAL-J076",
+  "family": "mobile",
+  "title": "Mobile App Developer (Flutter)",
+  "company": "Hunza AI",
+  "location": "Islamabad, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "mid",
+  "salary_range": "200,000 - 300,000 PKR",
+  "emphasis": "skills",
+  "description": "Hunza AI, a banking company, is looking for a Mobile App Developer (Flutter) to join its engineering team and work from our Islamabad office. In this role you will profile apps and fix crashes reported from the field, follow store guidelines and manage release builds, implement offline storage, push notifications and in-app payments and integrate mobile clients with backend services. We expect two to four years of hands-on professional experience delivering production software in a team. A degree in Computer Science or a related field is required. Required skills: Flutter, Dart, Kotlin, REST APIs, iOS, React Native, Express.js. Nice to have: Java, Swift. You will get mentorship, paid certifications and a friendly team culture.",
+  "required_skills": [
+   "Flutter",
+   "Dart",
+   "Kotlin",
+   "REST APIs",
+   "iOS",
+   "React Native",
+   "Express.js"
+  ]
+ },
+ {
+  "code": "EVAL-J077",
+  "family": "mobile",
+  "title": "Flutter Developer",
+  "company": "Deosai Logistics Tech",
+  "location": "Faisalabad, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "mid",
+  "salary_range": "150,000 - 250,000 PKR",
+  "emphasis": "experience",
+  "description": "Deosai Logistics Tech, a banking company, is looking for a Flutter Developer to join its engineering team and work from our Faisalabad office. In this role you will implement offline storage, push notifications and in-app payments, integrate mobile clients with backend services and build and publish mobile apps used by thousands of customers. We expect two to four years of hands-on professional experience delivering production software in a team. Candidates must show a proven track record of shipping and supporting real systems, handling production incidents and working directly with clients; please describe the projects you led and the results you achieved. Required skills: Flutter, Dart, REST APIs, Java, React Native. Nice to have: Git, Swift. Benefits include health insurance, provident fund and flexible working hours.",
+  "required_skills": [
+   "Flutter",
+   "Dart",
+   "REST APIs",
+   "Java",
+   "React Native"
+  ]
+ },
+ {
+  "code": "EVAL-J078",
+  "family": "mobile",
+  "title": "Flutter Mobile Engineer",
+  "company": "Mehran Secure",
+  "location": "Peshawar, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "mid",
+  "salary_range": "200,000 - 300,000 PKR",
+  "emphasis": "skills",
+  "description": "Mehran Secure, a health-tech company, is looking for a Flutter Mobile Engineer to join its engineering team and work from our Peshawar office. In this role you will collaborate with designers on smooth, consistent screens, profile apps and fix crashes reported from the field, build and publish mobile apps used by thousands of customers and implement offline storage, push notifications and in-app payments. We expect two to four years of hands-on professional experience delivering production software in a team. A degree in Computer Science or a related field is required. Required skills: Flutter, Dart, Firebase, Git. Nice to have: SQLite, Swift. You will get mentorship, paid certifications and a friendly team culture.",
+  "required_skills": [
+   "Flutter",
+   "Dart",
+   "Firebase",
+   "Git"
+  ]
+ },
+ {
+  "code": "EVAL-J079",
+  "family": "mobile",
+  "title": "Senior Mobile App Developer (Flutter)",
+  "company": "Ravi Systems",
+  "location": "Multan, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "senior",
+  "salary_range": "350,000 - 500,000 PKR",
+  "emphasis": "experience",
+  "description": "Ravi Systems, an ed-tech company, is looking for a Senior Mobile App Developer (Flutter) to join its engineering team and work from our Multan office. In this role you will profile apps and fix crashes reported from the field, build and publish mobile apps used by thousands of customers and collaborate with designers on smooth, consistent screens. We need at least five years of professional experience, including leading a small team, mentoring junior engineers and owning technical decisions. Candidates must show a proven track record of shipping and supporting real systems, handling production incidents and working directly with clients; please describe the projects you led and the results you achieved. Required skills: Flutter, Dart, Kotlin, REST APIs, Firebase, Git, Node.js. Nice to have: Java, iOS. We offer medical cover, annual bonuses and a learning budget.",
+  "required_skills": [
+   "Flutter",
+   "Dart",
+   "Kotlin",
+   "REST APIs",
+   "Firebase",
+   "Git",
+   "Node.js"
+  ]
+ },
+ {
+  "code": "EVAL-J080",
+  "family": "mobile",
+  "title": "Senior Flutter Developer",
+  "company": "Clifton Software House",
+  "location": "Remote (Pakistan)",
+  "job_type": "remote",
+  "experience_level": "senior",
+  "salary_range": "400,000 - 600,000 PKR",
+  "emphasis": "skills",
+  "description": "Clifton Software House, an ed-tech company, is looking for a Senior Flutter Developer to join its engineering team and work remotely from anywhere in Pakistan. In this role you will implement offline storage, push notifications and in-app payments, build and publish mobile apps used by thousands of customers, collaborate with designers on smooth, consistent screens and integrate mobile clients with backend services. We need at least five years of professional experience, including leading a small team, mentoring junior engineers and owning technical decisions. A degree in Computer Science or a related field is required. Required skills: Flutter, Dart, Kotlin, Firebase, REST APIs, Git. Nice to have: React Native, iOS. We offer medical cover, annual bonuses and a learning budget.",
+  "required_skills": [
+   "Flutter",
+   "Dart",
+   "Kotlin",
+   "Firebase",
+   "REST APIs",
+   "Git"
+  ]
+ },
+ {
+  "code": "EVAL-J081",
+  "family": "qa",
+  "title": "QA Engineer",
+  "company": "Karakoram Digital",
+  "location": "Faisalabad, Pakistan",
+  "job_type": "internship",
+  "experience_level": "entry",
+  "salary_range": "70,000 - 100,000 PKR",
+  "emphasis": "education",
+  "description": "Karakoram Digital, a logistics company, is looking for a QA Engineer to join its engineering team and work from our Faisalabad office. In this role you will work with developers to improve testability and quality, test web services and validate responses and error handling and write test plans and test cases from user stories. Fresh graduates and candidates with up to one year of experience are welcome to apply; internships and final year projects count as experience. A Bachelor's degree in Computer Science, Software Engineering or a related discipline is mandatory, and a Master's degree (MS/MPhil) with a strong academic record (CGPA 3.0 or above) or published research is strongly preferred, as the role works with our university research partners. Required skills: Software Testing, Selenium, Manual Testing, Postman, Python. Nice to have: Java, JMeter. You will get mentorship, paid certifications and a friendly team culture.",
+  "required_skills": [
+   "Software Testing",
+   "Selenium",
+   "Manual Testing",
+   "Postman",
+   "Python"
+  ]
+ },
+ {
+  "code": "EVAL-J082",
+  "family": "qa",
+  "title": "Junior Test Automation Engineer",
+  "company": "Karakoram Digital",
+  "location": "Peshawar, Pakistan",
+  "job_type": "hybrid",
+  "experience_level": "entry",
+  "salary_range": "70,000 - 100,000 PKR",
+  "emphasis": "skills",
+  "description": "Karakoram Digital, an ed-tech company, is looking for a Junior Test Automation Engineer to join its engineering team and work from our Peshawar office (hybrid). In this role you will run performance tests before major releases, build and maintain automated regression suites, test web services and validate responses and error handling and write test plans and test cases from user stories. Fresh graduates and candidates with up to one year of experience are welcome to apply; internships and final year projects count as experience. A degree in Computer Science or a related field is required. Required skills: Software Testing, Selenium, JIRA, API Testing, Manual Testing, Python, SQL. Nice to have: Postman, Cypress. Benefits include health insurance, provident fund and flexible working hours.",
+  "required_skills": [
+   "Software Testing",
+   "Selenium",
+   "JIRA",
+   "API Testing",
+   "Manual Testing",
+   "Python",
+   "SQL"
+  ]
+ },
+ {
+  "code": "EVAL-J083",
+  "family": "qa",
+  "title": "SQA Engineer",
+  "company": "Karakoram Digital",
+  "location": "Peshawar, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "entry",
+  "salary_range": "50,000 - 80,000 PKR",
+  "emphasis": "skills",
+  "description": "Karakoram Digital, a telecom company, is looking for a SQA Engineer to join its engineering team and work from our Peshawar office. In this role you will build and maintain automated regression suites, test web services and validate responses and error handling, write test plans and test cases from user stories and log, track and verify defects until release. Fresh graduates and candidates with up to one year of experience are welcome to apply; internships and final year projects count as experience. A degree in Computer Science or a related field is required. Required skills: Software Testing, Selenium, Manual Testing, API Testing, Test Automation, JMeter, Python, CSS. Nice to have: Cypress, Java. Benefits include health insurance, provident fund and flexible working hours.",
+  "required_skills": [
+   "Software Testing",
+   "Selenium",
+   "Manual Testing",
+   "API Testing",
+   "Test Automation",
+   "JMeter",
+   "Python",
+   "CSS"
+  ]
+ },
+ {
+  "code": "EVAL-J084",
+  "family": "qa",
+  "title": "Junior QA Engineer",
+  "company": "Clifton Software House",
+  "location": "Multan, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "entry",
+  "salary_range": "70,000 - 100,000 PKR",
+  "emphasis": "education",
+  "description": "Clifton Software House, a fintech company, is looking for a Junior QA Engineer to join its engineering team and work from our Multan office. In this role you will work with developers to improve testability and quality, run performance tests before major releases and log, track and verify defects until release. Fresh graduates and candidates with up to one year of experience are welcome to apply; internships and final year projects count as experience. A Bachelor's degree in Computer Science, Software Engineering or a related discipline is mandatory, and a Master's degree (MS/MPhil) with a strong academic record (CGPA 3.0 or above) or published research is strongly preferred, as the role works with our university research partners. Required skills: Software Testing, Selenium, JIRA, Cypress. Nice to have: SQL, JMeter. You will get mentorship, paid certifications and a friendly team culture.",
+  "required_skills": [
+   "Software Testing",
+   "Selenium",
+   "JIRA",
+   "Cypress"
+  ]
+ },
+ {
+  "code": "EVAL-J085",
+  "family": "qa",
+  "title": "Test Automation Engineer",
+  "company": "Neelum Fintech",
+  "location": "Karachi, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "mid",
+  "salary_range": "150,000 - 250,000 PKR",
+  "emphasis": "experience",
+  "description": "Neelum Fintech, a health-tech company, is looking for a Test Automation Engineer to join its engineering team and work from our Karachi office. In this role you will build and maintain automated regression suites, work with developers to improve testability and quality and log, track and verify defects until release. We expect two to four years of hands-on professional experience delivering production software in a team. Candidates must show a proven track record of shipping and supporting real systems, handling production incidents and working directly with clients; please describe the projects you led and the results you achieved. Required skills: Software Testing, Selenium, Manual Testing, API Testing, Cypress, Postman. Nice to have: Python, JMeter. You will get mentorship, paid certifications and a friendly team culture.",
+  "required_skills": [
+   "Software Testing",
+   "Selenium",
+   "Manual Testing",
+   "API Testing",
+   "Cypress",
+   "Postman"
+  ]
+ },
+ {
+  "code": "EVAL-J086",
+  "family": "qa",
+  "title": "SQA Engineer",
+  "company": "Clifton Software House",
+  "location": "Karachi, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "mid",
+  "salary_range": "180,000 - 280,000 PKR",
+  "emphasis": "skills",
+  "description": "Clifton Software House, a health-tech company, is looking for a SQA Engineer to join its engineering team and work from our Karachi office. In this role you will work with developers to improve testability and quality, log, track and verify defects until release, test web services and validate responses and error handling and run performance tests before major releases. We expect two to four years of hands-on professional experience delivering production software in a team. A degree in Computer Science or a related field is required. Required skills: Software Testing, Selenium, API Testing, JIRA, Postman, Python, Java. Nice to have: Cypress, SQL. We offer medical cover, annual bonuses and a learning budget.",
+  "required_skills": [
+   "Software Testing",
+   "Selenium",
+   "API Testing",
+   "JIRA",
+   "Postman",
+   "Python",
+   "Java"
+  ]
+ },
+ {
+  "code": "EVAL-J087",
+  "family": "qa",
+  "title": "QA Engineer",
+  "company": "Shalimar Commerce",
+  "location": "Karachi, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "mid",
+  "salary_range": "150,000 - 250,000 PKR",
+  "emphasis": "experience",
+  "description": "Shalimar Commerce, a telecom company, is looking for a QA Engineer to join its engineering team and work from our Karachi office. In this role you will test web services and validate responses and error handling, run performance tests before major releases and work with developers to improve testability and quality. We expect two to four years of hands-on professional experience delivering production software in a team. Candidates must show a proven track record of shipping and supporting real systems, handling production incidents and working directly with clients; please describe the projects you led and the results you achieved. Required skills: Software Testing, Selenium, API Testing, JMeter. Nice to have: Java, Python. Benefits include health insurance, provident fund and flexible working hours.",
+  "required_skills": [
+   "Software Testing",
+   "Selenium",
+   "API Testing",
+   "JMeter"
+  ]
+ },
+ {
+  "code": "EVAL-J088",
+  "family": "qa",
+  "title": "Test Automation Engineer",
+  "company": "Indus Byte Solutions",
+  "location": "Multan, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "mid",
+  "salary_range": "180,000 - 280,000 PKR",
+  "emphasis": "skills",
+  "description": "Indus Byte Solutions, a banking company, is looking for a Test Automation Engineer to join its engineering team and work from our Multan office. In this role you will log, track and verify defects until release, work with developers to improve testability and quality, write test plans and test cases from user stories and run performance tests before major releases. We expect two to four years of hands-on professional experience delivering production software in a team. A degree in Computer Science or a related field is required. Required skills: Software Testing, Selenium, JIRA, Manual Testing, API Testing, JMeter. Nice to have: Python, SQL. We offer medical cover, annual bonuses and a learning budget.",
+  "required_skills": [
+   "Software Testing",
+   "Selenium",
+   "JIRA",
+   "Manual Testing",
+   "API Testing",
+   "JMeter"
+  ]
+ },
+ {
+  "code": "EVAL-J089",
+  "family": "qa",
+  "title": "Senior SQA Engineer",
+  "company": "Karakoram Digital",
+  "location": "Islamabad, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "senior",
+  "salary_range": "400,000 - 600,000 PKR",
+  "emphasis": "experience",
+  "description": "Karakoram Digital, a telecom company, is looking for a Senior SQA Engineer to join its engineering team and work from our Islamabad office. In this role you will run performance tests before major releases, write test plans and test cases from user stories and build and maintain automated regression suites. We need at least five years of professional experience, including leading a small team, mentoring junior engineers and owning technical decisions. Candidates must show a proven track record of shipping and supporting real systems, handling production incidents and working directly with clients; please describe the projects you led and the results you achieved. Required skills: Software Testing, Selenium, JIRA, Cypress, JMeter, REST APIs. Nice to have: Java, Python. You will get mentorship, paid certifications and a friendly team culture.",
+  "required_skills": [
+   "Software Testing",
+   "Selenium",
+   "JIRA",
+   "Cypress",
+   "JMeter",
+   "REST APIs"
+  ]
+ },
+ {
+  "code": "EVAL-J090",
+  "family": "qa",
+  "title": "Senior QA Engineer",
+  "company": "Hunza AI",
+  "location": "Peshawar, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "senior",
+  "salary_range": "400,000 - 600,000 PKR",
+  "emphasis": "skills",
+  "description": "Hunza AI, a health-tech company, is looking for a Senior QA Engineer to join its engineering team and work from our Peshawar office. In this role you will log, track and verify defects until release, work with developers to improve testability and quality, build and maintain automated regression suites and test web services and validate responses and error handling. We need at least five years of professional experience, including leading a small team, mentoring junior engineers and owning technical decisions. A degree in Computer Science or a related field is required. Required skills: Software Testing, Selenium, JIRA, Test Automation, JMeter, Cypress. Nice to have: SQL, Postman. We offer medical cover, annual bonuses and a learning budget.",
+  "required_skills": [
+   "Software Testing",
+   "Selenium",
+   "JIRA",
+   "Test Automation",
+   "JMeter",
+   "Cypress"
+  ]
+ },
+ {
+  "code": "EVAL-J091",
+  "family": "security",
+  "title": "Cybersecurity Analyst",
+  "company": "Taxila Code Works",
+  "location": "Faisalabad, Pakistan",
+  "job_type": "internship",
+  "experience_level": "entry",
+  "salary_range": "60,000 - 90,000 PKR",
+  "emphasis": "education",
+  "description": "Taxila Code Works, a fintech company, is looking for a Cybersecurity Analyst to join its engineering team and work from our Faisalabad office. In this role you will write incident reports and improve response playbooks, perform penetration tests on web applications and internal networks and monitor security alerts and investigate suspicious activity. Fresh graduates and candidates with up to one year of experience are welcome to apply; internships and final year projects count as experience. A Bachelor's degree in Computer Science, Software Engineering or a related discipline is mandatory, and a Master's degree (MS/MPhil) with a strong academic record (CGPA 3.0 or above) or published research is strongly preferred, as the role works with our university research partners. Required skills: Network Security, Penetration Testing, Vulnerability Assessment, Incident Response. Nice to have: ISO 27001, Cloud Security. We offer medical cover, annual bonuses and a learning budget.",
+  "required_skills": [
+   "Network Security",
+   "Penetration Testing",
+   "Vulnerability Assessment",
+   "Incident Response"
+  ]
+ },
+ {
+  "code": "EVAL-J092",
+  "family": "security",
+  "title": "Junior Security Engineer",
+  "company": "Shalimar Commerce",
+  "location": "Faisalabad, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "entry",
+  "salary_range": "70,000 - 100,000 PKR",
+  "emphasis": "skills",
+  "description": "Shalimar Commerce, an ed-tech company, is looking for a Junior Security Engineer to join its engineering team and work from our Faisalabad office. In this role you will harden servers, firewalls and network devices, write incident reports and improve response playbooks, perform penetration tests on web applications and internal networks and monitor security alerts and investigate suspicious activity. Fresh graduates and candidates with up to one year of experience are welcome to apply; internships and final year projects count as experience. A degree in Computer Science or a related field is required. Required skills: Network Security, Penetration Testing, Firewalls, SIEM, Linux, Python. Nice to have: Cloud Security, ISO 27001. We offer medical cover, annual bonuses and a learning budget.",
+  "required_skills": [
+   "Network Security",
+   "Penetration Testing",
+   "Firewalls",
+   "SIEM",
+   "Linux",
+   "Python"
+  ]
+ },
+ {
+  "code": "EVAL-J093",
+  "family": "security",
+  "title": "SOC Analyst",
+  "company": "Mehran Secure",
+  "location": "Remote (Pakistan)",
+  "job_type": "remote",
+  "experience_level": "entry",
+  "salary_range": "50,000 - 80,000 PKR",
+  "emphasis": "skills",
+  "description": "Mehran Secure, a logistics company, is looking for a SOC Analyst to join its engineering team and work remotely from anywhere in Pakistan. In this role you will write incident reports and improve response playbooks, run vulnerability scans and track remediation with system owners, perform penetration tests on web applications and internal networks and monitor security alerts and investigate suspicious activity. Fresh graduates and candidates with up to one year of experience are welcome to apply; internships and final year projects count as experience. A degree in Computer Science or a related field is required. Required skills: Network Security, Penetration Testing, Firewalls, Cloud Security, ISO 27001, Manual Testing. Nice to have: Python, OWASP. We offer medical cover, annual bonuses and a learning budget.",
+  "required_skills": [
+   "Network Security",
+   "Penetration Testing",
+   "Firewalls",
+   "Cloud Security",
+   "ISO 27001",
+   "Manual Testing"
+  ]
+ },
+ {
+  "code": "EVAL-J094",
+  "family": "security",
+  "title": "Junior Cybersecurity Analyst",
+  "company": "Karakoram Digital",
+  "location": "Karachi, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "entry",
+  "salary_range": "60,000 - 90,000 PKR",
+  "emphasis": "education",
+  "description": "Karakoram Digital, a health-tech company, is looking for a Junior Cybersecurity Analyst to join its engineering team and work from our Karachi office. In this role you will perform penetration tests on web applications and internal networks, monitor security alerts and investigate suspicious activity and run vulnerability scans and track remediation with system owners. Fresh graduates and candidates with up to one year of experience are welcome to apply; internships and final year projects count as experience. A Bachelor's degree in Computer Science, Software Engineering or a related discipline is mandatory, and a Master's degree (MS/MPhil) with a strong academic record (CGPA 3.0 or above) or published research is strongly preferred, as the role works with our university research partners. Required skills: Network Security, Penetration Testing, Linux, SIEM, Vulnerability Assessment, Kali Linux. Nice to have: Incident Response, Cloud Security. Benefits include health insurance, provident fund and flexible working hours.",
+  "required_skills": [
+   "Network Security",
+   "Penetration Testing",
+   "Linux",
+   "SIEM",
+   "Vulnerability Assessment",
+   "Kali Linux"
+  ]
+ },
+ {
+  "code": "EVAL-J095",
+  "family": "security",
+  "title": "Security Engineer",
+  "company": "Swat Valley Software",
+  "location": "Peshawar, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "mid",
+  "salary_range": "200,000 - 300,000 PKR",
+  "emphasis": "experience",
+  "description": "Swat Valley Software, an ed-tech company, is looking for a Security Engineer to join its engineering team and work from our Peshawar office. In this role you will monitor security alerts and investigate suspicious activity, perform penetration tests on web applications and internal networks and support audits and security awareness sessions. We expect two to four years of hands-on professional experience delivering production software in a team. Candidates must show a proven track record of shipping and supporting real systems, handling production incidents and working directly with clients; please describe the projects you led and the results you achieved. Required skills: Network Security, Penetration Testing, SIEM, OWASP, ISO 27001. Nice to have: Wireshark, Kali Linux. You will get mentorship, paid certifications and a friendly team culture.",
+  "required_skills": [
+   "Network Security",
+   "Penetration Testing",
+   "SIEM",
+   "OWASP",
+   "ISO 27001"
+  ]
+ },
+ {
+  "code": "EVAL-J096",
+  "family": "security",
+  "title": "SOC Analyst",
+  "company": "Clifton Software House",
+  "location": "Peshawar, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "mid",
+  "salary_range": "180,000 - 280,000 PKR",
+  "emphasis": "skills",
+  "description": "Clifton Software House, an ed-tech company, is looking for a SOC Analyst to join its engineering team and work from our Peshawar office. In this role you will monitor security alerts and investigate suspicious activity, run vulnerability scans and track remediation with system owners, harden servers, firewalls and network devices and support audits and security awareness sessions. We expect two to four years of hands-on professional experience delivering production software in a team. A degree in Computer Science or a related field is required. Required skills: Network Security, Penetration Testing, SIEM, Incident Response, Kubernetes. Nice to have: ISO 27001, Cloud Security. You will get mentorship, paid certifications and a friendly team culture.",
+  "required_skills": [
+   "Network Security",
+   "Penetration Testing",
+   "SIEM",
+   "Incident Response",
+   "Kubernetes"
+  ]
+ },
+ {
+  "code": "EVAL-J097",
+  "family": "security",
+  "title": "Cybersecurity Analyst",
+  "company": "Kohsar Cloudworks",
+  "location": "Faisalabad, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "mid",
+  "salary_range": "150,000 - 250,000 PKR",
+  "emphasis": "experience",
+  "description": "Kohsar Cloudworks, a telecom company, is looking for a Cybersecurity Analyst to join its engineering team and work from our Faisalabad office. In this role you will support audits and security awareness sessions, run vulnerability scans and track remediation with system owners and perform penetration tests on web applications and internal networks. We expect two to four years of hands-on professional experience delivering production software in a team. Candidates must show a proven track record of shipping and supporting real systems, handling production incidents and working directly with clients; please describe the projects you led and the results you achieved. Required skills: Network Security, Penetration Testing, Vulnerability Assessment, Firewalls, SIEM, OWASP. Nice to have: ISO 27001, Wireshark. You will get mentorship, paid certifications and a friendly team culture.",
+  "required_skills": [
+   "Network Security",
+   "Penetration Testing",
+   "Vulnerability Assessment",
+   "Firewalls",
+   "SIEM",
+   "OWASP"
+  ]
+ },
+ {
+  "code": "EVAL-J098",
+  "family": "security",
+  "title": "Security Engineer",
+  "company": "Jhelum Telecom Services",
+  "location": "Faisalabad, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "mid",
+  "salary_range": "200,000 - 300,000 PKR",
+  "emphasis": "skills",
+  "description": "Jhelum Telecom Services, an ed-tech company, is looking for a Security Engineer to join its engineering team and work from our Faisalabad office. In this role you will run vulnerability scans and track remediation with system owners, write incident reports and improve response playbooks, support audits and security awareness sessions and perform penetration tests on web applications and internal networks. We expect two to four years of hands-on professional experience delivering production software in a team. A degree in Computer Science or a related field is required. Required skills: Network Security, Penetration Testing, Linux, Vulnerability Assessment, OWASP, Cloud Security. Nice to have: Kali Linux, Python. You will get mentorship, paid certifications and a friendly team culture.",
+  "required_skills": [
+   "Network Security",
+   "Penetration Testing",
+   "Linux",
+   "Vulnerability Assessment",
+   "OWASP",
+   "Cloud Security"
+  ]
+ },
+ {
+  "code": "EVAL-J099",
+  "family": "security",
+  "title": "Senior SOC Analyst",
+  "company": "Sialkot Smart Solutions",
+  "location": "Peshawar, Pakistan",
+  "job_type": "full_time",
+  "experience_level": "senior",
+  "salary_range": "400,000 - 600,000 PKR",
+  "emphasis": "experience",
+  "description": "Sialkot Smart Solutions, an ed-tech company, is looking for a Senior SOC Analyst to join its engineering team and work from our Peshawar office. In this role you will monitor security alerts and investigate suspicious activity, perform penetration tests on web applications and internal networks and run vulnerability scans and track remediation with system owners. We need at least five years of professional experience, including leading a small team, mentoring junior engineers and owning technical decisions. Candidates must show a proven track record of shipping and supporting real systems, handling production incidents and working directly with clients; please describe the projects you led and the results you achieved. Required skills: Network Security, Penetration Testing, Linux, Firewalls, Cloud Security, Wireshark, API Testing. Nice to have: Kali Linux, OWASP. We offer medical cover, annual bonuses and a learning budget.",
+  "required_skills": [
+   "Network Security",
+   "Penetration Testing",
+   "Linux",
+   "Firewalls",
+   "Cloud Security",
+   "Wireshark",
+   "API Testing"
+  ]
+ },
+ {
+  "code": "EVAL-J100",
+  "family": "security",
+  "title": "Senior Cybersecurity Analyst",
+  "company": "Mehran Secure",
+  "location": "Remote (Pakistan)",
+  "job_type": "remote",
+  "experience_level": "senior",
+  "salary_range": "350,000 - 500,000 PKR",
+  "emphasis": "skills",
+  "description": "Mehran Secure, an ed-tech company, is looking for a Senior Cybersecurity Analyst to join its engineering team and work remotely from anywhere in Pakistan. In this role you will run vulnerability scans and track remediation with system owners, write incident reports and improve response playbooks, perform penetration tests on web applications and internal networks and support audits and security awareness sessions. We need at least five years of professional experience, including leading a small team, mentoring junior engineers and owning technical decisions. A degree in Computer Science or a related field is required. Required skills: Network Security, Penetration Testing, Linux, Vulnerability Assessment, Firewalls, Incident Response, ISO 27001. Nice to have: Python, Wireshark. We offer medical cover, annual bonuses and a learning budget.",
+  "required_skills": [
+   "Network Security",
+   "Penetration Testing",
+   "Linux",
+   "Vulnerability Assessment",
+   "Firewalls",
+   "Incident Response",
+   "ISO 27001"
+  ]
+ }
+]

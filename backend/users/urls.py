@@ -31,4 +31,5 @@ urlpatterns = [
     path('password-reset-confirm/', views.password_reset_confirm_view, name='auth-password-reset-confirm'),
     
     path('admin/users/', views.admin_users_list, name='admin-users-list'),
+    path('admin/users/<int:pk>/', views.admin_set_user_active, name='admin-user-active'),
 ]

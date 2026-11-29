@@ -194,6 +194,10 @@ def job_detail(request, pk):
         job.embedding_status = 'pending'
         job.save(update_fields=['embedding', 'embedding_status'])
 
+        # Old match scores for this job are no longer valid
+        from matching.models import MatchResult
+        MatchResult.objects.filter(job=job).delete()
+
         return Response(
             JobListingSerializer(job, context={'request': request}).data,
             status=status.HTTP_200_OK,

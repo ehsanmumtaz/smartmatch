@@ -1,0 +1,282 @@
+{
+ "EVAL-R01": [
+  "Celery",
+  "Django",
+  "FastAPI",
+  "Git",
+  "MySQL",
+  "PostgreSQL",
+  "Python"
+ ],
+ "EVAL-R02": [
+  "AWS",
+  "Celery",
+  "Django",
+  "Django REST Framework",
+  "Flask",
+  "PostgreSQL",
+  "Python",
+  "REST APIs"
+ ],
+ "EVAL-R03": [
+  "Django",
+  "Git",
+  "MongoDB",
+  "Node.js",
+  "Python",
+  "REST APIs",
+  "React"
+ ],
+ "EVAL-R04": [
+  "Hibernate",
+  "Java",
+  "Jenkins",
+  "Maven",
+  "Oracle",
+  "REST APIs",
+  "Spring Boot"
+ ],
+ "EVAL-R05": [
+  "Docker",
+  "Git",
+  "Java",
+  "Kubernetes",
+  "Maven",
+  "Microservices",
+  "MySQL",
+  "REST APIs"
+ ],
+ "EVAL-R06": [
+  "Django REST Framework",
+  "Git",
+  "Java",
+  "MySQL",
+  "PostgreSQL",
+  "REST APIs",
+  "Spring Boot"
+ ],
+ "EVAL-R07": [
+  "CSS",
+  "Figma",
+  "HTML",
+  "JavaScript",
+  "Jest",
+  "React",
+  "Redux"
+ ],
+ "EVAL-R08": [
+  "CSS",
+  "Git",
+  "HTML",
+  "Jest",
+  "REST APIs",
+  "React",
+  "Redux",
+  "TypeScript"
+ ],
+ "EVAL-R09": [
+  "CSS",
+  "Express.js",
+  "JavaScript",
+  "MongoDB",
+  "Node.js",
+  "REST APIs",
+  "React"
+ ],
+ "EVAL-R10": [
+  "AWS",
+  "Express.js",
+  "MongoDB",
+  "Node.js",
+  "REST APIs",
+  "React",
+  "TypeScript"
+ ],
+ "EVAL-R11": [
+  "AWS",
+  "Git",
+  "JavaScript",
+  "MongoDB",
+  "Node.js",
+  "REST APIs",
+  "React",
+  "TypeScript"
+ ],
+ "EVAL-R12": [
+  "CSS",
+  "Express.js",
+  "MongoDB",
+  "Node.js",
+  "React",
+  "Redux",
+  "TypeScript"
+ ],
+ "EVAL-R13": [
+  "Computer Vision",
+  "MLOps",
+  "NumPy",
+  "Pandas",
+  "Python",
+  "Scikit-learn",
+  "Statistics"
+ ],
+ "EVAL-R14": [
+  "MLOps",
+  "Machine Learning",
+  "Pandas",
+  "PyTorch",
+  "Python",
+  "Scikit-learn",
+  "Statistics",
+  "TensorFlow"
+ ],
+ "EVAL-R15": [
+  "Apache Spark",
+  "Data Warehousing",
+  "ETL",
+  "Pandas",
+  "Python",
+  "SQL",
+  "Statistics"
+ ],
+ "EVAL-R16": [
+  "Airflow",
+  "Apache Spark",
+  "ETL",
+  "Hadoop",
+  "Python",
+  "SQL",
+  "Tableau"
+ ],
+ "EVAL-R17": [
+  "AWS",
+  "Airflow",
+  "Apache Spark",
+  "Data Warehousing",
+  "Power BI",
+  "Python",
+  "SQL",
+  "Tableau"
+ ],
+ "EVAL-R18": [
+  "Apache Spark",
+  "Machine Learning",
+  "NumPy",
+  "Pandas",
+  "Python",
+  "SQL",
+  "Scikit-learn"
+ ],
+ "EVAL-R19": [
+  "AWS",
+  "CI/CD",
+  "Git",
+  "Jenkins",
+  "Kubernetes",
+  "Linux",
+  "Terraform"
+ ],
+ "EVAL-R20": [
+  "AWS",
+  "Ansible",
+  "Bash",
+  "CI/CD",
+  "Docker",
+  "Grafana",
+  "Kubernetes",
+  "Linux"
+ ],
+ "EVAL-R21": [
+  "AWS",
+  "CI/CD",
+  "Docker",
+  "Firewalls",
+  "Linux",
+  "Penetration Testing",
+  "Vulnerability Assessment"
+ ],
+ "EVAL-R22": [
+  "Android",
+  "Dart",
+  "Firebase",
+  "Flutter",
+  "Java",
+  "Kotlin",
+  "SQLite"
+ ],
+ "EVAL-R23": [
+  "Android",
+  "Dart",
+  "Firebase",
+  "Flutter",
+  "Java",
+  "REST APIs",
+  "React Native",
+  "SQLite"
+ ],
+ "EVAL-R24": [
+  "Dart",
+  "Flutter",
+  "JavaScript",
+  "Kotlin",
+  "React",
+  "Redux",
+  "TypeScript"
+ ],
+ "EVAL-R25": [
+  "API Testing",
+  "Cypress",
+  "JIRA",
+  "JMeter",
+  "Manual Testing",
+  "Selenium",
+  "Test Automation"
+ ],
+ "EVAL-R26": [
+  "API Testing",
+  "JIRA",
+  "Java",
+  "Postman",
+  "Python",
+  "Selenium",
+  "Software Testing",
+  "Test Automation"
+ ],
+ "EVAL-R27": [
+  "API Testing",
+  "CSS",
+  "React",
+  "Redux",
+  "Selenium",
+  "Software Testing",
+  "TypeScript"
+ ],
+ "EVAL-R28": [
+  "Cloud Security",
+  "Firewalls",
+  "Kali Linux",
+  "Linux",
+  "Network Security",
+  "Penetration Testing",
+  "SIEM"
+ ],
+ "EVAL-R29": [
+  "Cloud Security",
+  "Firewalls",
+  "ISO 27001",
+  "Network Security",
+  "Penetration Testing",
+  "Python",
+  "SIEM",
+  "Vulnerability Assessment"
+ ],
+ "EVAL-R30": [
+  "CI/CD",
+  "Docker",
+  "Kubernetes",
+  "Linux",
+  "Network Security",
+  "SIEM",
+  "Vulnerability Assessment"
+ ]
+}

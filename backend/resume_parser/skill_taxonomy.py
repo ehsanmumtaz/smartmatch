@@ -308,6 +308,14 @@ SKILL_TAXONOMY = {
     "tdd":              "TDD",
     "bdd":              "BDD",
     "test driven development": "TDD",
+    "software testing": "Software Testing",
+    "manual testing":   "Manual Testing",
+    "test automation":  "Test Automation",
+    "automation testing": "Test Automation",
+    "automated testing": "Test Automation",
+    "api testing":      "API Testing",
+    "jmeter":           "JMeter",
+    "apache jmeter":    "JMeter",
 
     # ── Mobile Development ─────────────────────────────────────
     "android":          "Android",
@@ -334,6 +342,23 @@ SKILL_TAXONOMY = {
     "pki":              "PKI",
     "iam":              "IAM",
     "soc":              "SOC",
+    "firewall":         "Firewalls",
+    "firewalls":        "Firewalls",
+    "cloud security":   "Cloud Security",
+    "incident response": "Incident Response",
+    "wireshark":        "Wireshark",
+    "kali linux":       "Kali Linux",
+    "iso 27001":        "ISO 27001",
+    "iso/iec 27001":    "ISO 27001",
+
+    # ── Data, Java build tools (added after the extended evaluation) ──
+    "statistics":       "Statistics",
+    "statistical analysis": "Statistics",
+    "etl":              "ETL",
+    "data warehousing": "Data Warehousing",
+    "data warehouse":   "Data Warehousing",
+    "maven":            "Maven",
+    "hibernate":        "Hibernate",
 
     # ── Project Management & Tools ────────────────────────────
     "jira":             "Jira",

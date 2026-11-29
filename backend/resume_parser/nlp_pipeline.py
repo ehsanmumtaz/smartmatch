@@ -243,6 +243,9 @@ def extract_skills_from_text(text: str, section: str = 'general') -> list:
     for keyword, canonical in sorted_taxonomy:
         pattern = r'\b' + re.escape(keyword) + r'\b'
         if re.search(pattern, text_lower):
+            # Blank out the matched words so a shorter keyword inside them
+            # ("spring" in "spring boot", "js" in "node.js") is not counted again
+            text_lower = re.sub(pattern, lambda m: ' ' * len(m.group()), text_lower)
             if canonical not in found_skills:
                 found_skills[canonical] = {
                     'skill_name':     keyword,
@@ -276,12 +279,12 @@ def infer_experience_level(experience_text: str, full_text: str) -> str:
     combined = (experience_text + ' ' + full_text).lower()
 
     year_patterns = re.findall(
-        r'(\d+)\+?\s*years?\s*(?:of\s*)?(?:experience|exp)',
+        r'(?<![\d.])(\d+(?:\.\d+)?)\+?\s*years?\s*(?:of\s*)?(?:experience|exp)',
         combined,
     )
 
     if year_patterns:
-        max_years = max(int(y) for y in year_patterns)
+        max_years = max(float(y) for y in year_patterns)
         if max_years >= 5:
             return 'senior'
         elif max_years >= 2:

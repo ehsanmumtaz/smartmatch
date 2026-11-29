@@ -1,0 +1,141 @@
+method,seeker,P@3,P@5,NDCG@5,NDCG@10,MRR
+TF-IDF,EVAL-R01,0.6667,0.4,0.6455,0.8316,0.5
+TF-IDF,EVAL-R03,0.0,0.0,1.0,1.0,0.0
+TF-IDF,EVAL-R05,1.0,1.0,1.0,0.9856,1.0
+TF-IDF,EVAL-R06,0.0,0.2,0.4208,0.6251,0.2
+TF-IDF,EVAL-R07,0.6667,0.6,0.8328,0.9257,1.0
+TF-IDF,EVAL-R09,0.0,0.0,0.5958,0.7827,0.1
+TF-IDF,EVAL-R10,0.3333,0.4,0.7089,0.8959,1.0
+TF-IDF,EVAL-R11,1.0,0.6,0.8152,0.9635,1.0
+TF-IDF,EVAL-R14,0.6667,0.6,0.7699,0.9291,1.0
+TF-IDF,EVAL-R15,0.0,0.0,1.0,1.0,0.0
+TF-IDF,EVAL-R17,1.0,0.6,0.8152,0.9577,1.0
+TF-IDF,EVAL-R18,0.0,0.0,1.0,1.0,0.0
+TF-IDF,EVAL-R19,0.6667,0.4,1.0,1.0,1.0
+TF-IDF,EVAL-R20,0.6667,0.6,0.7995,0.9515,1.0
+TF-IDF,EVAL-R23,0.6667,0.4,0.589,0.8444,0.5
+TF-IDF,EVAL-R24,0.6667,0.4,0.589,0.7095,0.5
+TF-IDF,EVAL-R25,0.3333,0.2,0.6863,0.8997,1.0
+TF-IDF,EVAL-R27,0.0,0.2,0.6135,0.6925,0.25
+TF-IDF,EVAL-R28,0.6667,0.4,0.7694,0.9325,1.0
+TF-IDF,EVAL-R29,0.6667,0.6,0.7995,0.9395,1.0
+Plain SBERT,EVAL-R01,0.3333,0.4,0.585,0.7786,0.3333
+Plain SBERT,EVAL-R03,0.0,0.0,1.0,1.0,0.0
+Plain SBERT,EVAL-R05,0.6667,0.8,0.8573,0.8839,1.0
+Plain SBERT,EVAL-R06,0.0,0.0,0.3333,0.4746,0.1667
+Plain SBERT,EVAL-R07,0.3333,0.4,0.585,0.7877,0.3333
+Plain SBERT,EVAL-R09,0.0,0.0,0.5958,0.6944,0.0833
+Plain SBERT,EVAL-R10,0.3333,0.4,0.585,0.7823,0.3333
+Plain SBERT,EVAL-R11,1.0,0.8,0.9125,0.9355,1.0
+Plain SBERT,EVAL-R14,1.0,0.8,0.9125,0.9561,1.0
+Plain SBERT,EVAL-R15,0.0,0.0,1.0,0.9266,0.0
+Plain SBERT,EVAL-R17,0.6667,0.8,0.8869,0.9622,1.0
+Plain SBERT,EVAL-R18,0.0,0.0,1.0,1.0,0.0
+Plain SBERT,EVAL-R19,0.3333,0.2,0.7968,0.9237,1.0
+Plain SBERT,EVAL-R20,1.0,0.8,0.9125,0.9904,1.0
+Plain SBERT,EVAL-R23,0.6667,0.8,0.8573,0.9346,1.0
+Plain SBERT,EVAL-R24,0.3333,0.6,0.7443,0.841,1.0
+Plain SBERT,EVAL-R25,0.0,0.2,0.5284,0.7552,0.25
+Plain SBERT,EVAL-R27,0.0,0.0,0.4748,0.5394,0.0667
+Plain SBERT,EVAL-R28,0.3333,0.2,0.6131,0.8782,1.0
+Plain SBERT,EVAL-R29,1.0,0.6,0.8152,0.9672,1.0
+Fixed equal weights (rest as SmartMatch),EVAL-R01,1.0,0.8,1.0,1.0,1.0
+Fixed equal weights (rest as SmartMatch),EVAL-R03,0.0,0.0,1.0,1.0,0.0
+Fixed equal weights (rest as SmartMatch),EVAL-R05,1.0,1.0,1.0,0.963,1.0
+Fixed equal weights (rest as SmartMatch),EVAL-R06,0.3333,0.6,0.6312,0.6876,0.3333
+Fixed equal weights (rest as SmartMatch),EVAL-R07,1.0,0.8,1.0,1.0,1.0
+Fixed equal weights (rest as SmartMatch),EVAL-R09,0.3333,0.2,0.7979,0.8472,0.3333
+Fixed equal weights (rest as SmartMatch),EVAL-R10,1.0,0.8,0.9891,0.9909,1.0
+Fixed equal weights (rest as SmartMatch),EVAL-R11,0.6667,0.8,0.8869,0.9145,1.0
+Fixed equal weights (rest as SmartMatch),EVAL-R14,1.0,1.0,1.0,1.0,1.0
+Fixed equal weights (rest as SmartMatch),EVAL-R15,0.0,0.0,1.0,0.9337,0.0
+Fixed equal weights (rest as SmartMatch),EVAL-R17,1.0,1.0,1.0,0.9717,1.0
+Fixed equal weights (rest as SmartMatch),EVAL-R18,0.0,0.0,1.0,1.0,0.0
+Fixed equal weights (rest as SmartMatch),EVAL-R19,0.6667,0.4,1.0,1.0,1.0
+Fixed equal weights (rest as SmartMatch),EVAL-R20,1.0,1.0,1.0,1.0,1.0
+Fixed equal weights (rest as SmartMatch),EVAL-R23,1.0,1.0,1.0,0.973,1.0
+Fixed equal weights (rest as SmartMatch),EVAL-R24,0.6667,0.6,0.6765,0.839,0.5
+Fixed equal weights (rest as SmartMatch),EVAL-R25,1.0,0.6,1.0,1.0,1.0
+Fixed equal weights (rest as SmartMatch),EVAL-R27,0.3333,0.4,0.8167,0.8541,0.5
+Fixed equal weights (rest as SmartMatch),EVAL-R28,1.0,0.8,1.0,1.0,1.0
+Fixed equal weights (rest as SmartMatch),EVAL-R29,1.0,1.0,1.0,1.0,1.0
+No skill coverage (rest as SmartMatch),EVAL-R01,1.0,0.8,0.9521,0.8929,1.0
+No skill coverage (rest as SmartMatch),EVAL-R03,0.0,0.0,1.0,0.863,0.0
+No skill coverage (rest as SmartMatch),EVAL-R05,1.0,0.8,0.9125,0.9343,1.0
+No skill coverage (rest as SmartMatch),EVAL-R06,0.3333,0.6,0.6312,0.6599,0.3333
+No skill coverage (rest as SmartMatch),EVAL-R07,1.0,0.8,0.9521,0.96,1.0
+No skill coverage (rest as SmartMatch),EVAL-R09,0.3333,0.2,0.7979,0.8472,0.3333
+No skill coverage (rest as SmartMatch),EVAL-R10,1.0,0.8,1.0,1.0,1.0
+No skill coverage (rest as SmartMatch),EVAL-R11,1.0,1.0,1.0,0.9906,1.0
+No skill coverage (rest as SmartMatch),EVAL-R14,1.0,1.0,1.0,0.9172,1.0
+No skill coverage (rest as SmartMatch),EVAL-R15,0.0,0.0,1.0,0.8007,0.0
+No skill coverage (rest as SmartMatch),EVAL-R17,1.0,1.0,1.0,0.9147,1.0
+No skill coverage (rest as SmartMatch),EVAL-R18,0.0,0.0,1.0,1.0,0.0
+No skill coverage (rest as SmartMatch),EVAL-R19,0.6667,0.4,0.9377,0.7865,1.0
+No skill coverage (rest as SmartMatch),EVAL-R20,1.0,1.0,1.0,0.9148,1.0
+No skill coverage (rest as SmartMatch),EVAL-R23,1.0,1.0,1.0,0.9148,1.0
+No skill coverage (rest as SmartMatch),EVAL-R24,0.6667,0.6,0.6864,0.6764,0.5
+No skill coverage (rest as SmartMatch),EVAL-R25,1.0,0.6,1.0,0.9658,1.0
+No skill coverage (rest as SmartMatch),EVAL-R27,0.0,0.2,0.533,0.6651,0.25
+No skill coverage (rest as SmartMatch),EVAL-R28,1.0,0.8,1.0,0.8661,1.0
+No skill coverage (rest as SmartMatch),EVAL-R29,1.0,1.0,1.0,0.9159,1.0
+No seniority factor (rest as SmartMatch),EVAL-R01,0.6667,0.6,0.7414,0.853,0.5
+No seniority factor (rest as SmartMatch),EVAL-R03,0.0,0.0,1.0,1.0,0.0
+No seniority factor (rest as SmartMatch),EVAL-R05,0.6667,0.6,0.76,0.9002,1.0
+No seniority factor (rest as SmartMatch),EVAL-R06,0.0,0.0,0.3333,0.6148,0.1429
+No seniority factor (rest as SmartMatch),EVAL-R07,0.6667,0.4,0.7694,0.9295,1.0
+No seniority factor (rest as SmartMatch),EVAL-R09,0.0,0.0,0.5958,0.7827,0.1
+No seniority factor (rest as SmartMatch),EVAL-R10,0.0,0.2,0.4611,0.755,0.2
+No seniority factor (rest as SmartMatch),EVAL-R11,0.3333,0.6,0.6608,0.7502,0.5
+No seniority factor (rest as SmartMatch),EVAL-R14,0.6667,0.8,0.7739,0.8772,0.5
+No seniority factor (rest as SmartMatch),EVAL-R15,0.0,0.0,1.0,1.0,0.0
+No seniority factor (rest as SmartMatch),EVAL-R17,0.6667,0.8,0.8573,0.9335,1.0
+No seniority factor (rest as SmartMatch),EVAL-R18,0.0,0.0,1.0,1.0,0.0
+No seniority factor (rest as SmartMatch),EVAL-R19,0.6667,0.4,0.9578,0.9665,1.0
+No seniority factor (rest as SmartMatch),EVAL-R20,0.3333,0.6,0.7443,0.9077,1.0
+No seniority factor (rest as SmartMatch),EVAL-R23,0.6667,0.6,0.76,0.926,1.0
+No seniority factor (rest as SmartMatch),EVAL-R24,0.6667,0.4,0.589,0.8287,0.5
+No seniority factor (rest as SmartMatch),EVAL-R25,0.3333,0.2,0.5476,0.7769,0.3333
+No seniority factor (rest as SmartMatch),EVAL-R27,0.3333,0.2,0.6358,0.7956,0.3333
+No seniority factor (rest as SmartMatch),EVAL-R28,0.6667,0.6,0.8653,0.9473,1.0
+No seniority factor (rest as SmartMatch),EVAL-R29,0.6667,0.4,0.589,0.8365,0.5
+SmartMatch (full),EVAL-R01,1.0,0.8,1.0,1.0,1.0
+SmartMatch (full),EVAL-R03,0.0,0.0,1.0,1.0,0.0
+SmartMatch (full),EVAL-R05,1.0,1.0,1.0,0.963,1.0
+SmartMatch (full),EVAL-R06,0.3333,0.6,0.6312,0.6876,0.3333
+SmartMatch (full),EVAL-R07,1.0,0.8,1.0,1.0,1.0
+SmartMatch (full),EVAL-R09,0.3333,0.2,0.7979,0.8472,0.3333
+SmartMatch (full),EVAL-R10,1.0,0.8,0.9891,0.9909,1.0
+SmartMatch (full),EVAL-R11,0.6667,0.8,0.8869,0.9145,1.0
+SmartMatch (full),EVAL-R14,1.0,1.0,1.0,1.0,1.0
+SmartMatch (full),EVAL-R15,0.0,0.0,1.0,0.9337,0.0
+SmartMatch (full),EVAL-R17,1.0,1.0,1.0,0.9717,1.0
+SmartMatch (full),EVAL-R18,0.0,0.0,1.0,1.0,0.0
+SmartMatch (full),EVAL-R19,0.6667,0.4,1.0,1.0,1.0
+SmartMatch (full),EVAL-R20,1.0,1.0,1.0,1.0,1.0
+SmartMatch (full),EVAL-R23,1.0,1.0,1.0,0.973,1.0
+SmartMatch (full),EVAL-R24,0.6667,0.6,0.6765,0.839,0.5
+SmartMatch (full),EVAL-R25,1.0,0.6,1.0,1.0,1.0
+SmartMatch (full),EVAL-R27,0.3333,0.4,0.8167,0.8541,0.5
+SmartMatch (full),EVAL-R28,1.0,0.8,1.0,1.0,1.0
+SmartMatch (full),EVAL-R29,1.0,1.0,1.0,1.0,1.0
+"SmartMatch, tuned temperature T=0.02",EVAL-R01,1.0,0.8,1.0,1.0,1.0
+"SmartMatch, tuned temperature T=0.02",EVAL-R03,0.0,0.0,1.0,1.0,0.0
+"SmartMatch, tuned temperature T=0.02",EVAL-R05,1.0,0.8,0.8688,0.9527,1.0
+"SmartMatch, tuned temperature T=0.02",EVAL-R06,0.3333,0.6,0.6312,0.6876,0.3333
+"SmartMatch, tuned temperature T=0.02",EVAL-R07,1.0,0.8,1.0,1.0,1.0
+"SmartMatch, tuned temperature T=0.02",EVAL-R09,0.0,0.2,0.7522,0.8126,0.2
+"SmartMatch, tuned temperature T=0.02",EVAL-R10,0.6667,0.8,0.972,0.9766,1.0
+"SmartMatch, tuned temperature T=0.02",EVAL-R11,0.6667,0.8,0.8573,0.8935,1.0
+"SmartMatch, tuned temperature T=0.02",EVAL-R14,1.0,1.0,1.0,1.0,1.0
+"SmartMatch, tuned temperature T=0.02",EVAL-R15,0.0,0.0,1.0,0.9364,0.0
+"SmartMatch, tuned temperature T=0.02",EVAL-R17,1.0,1.0,1.0,0.9717,1.0
+"SmartMatch, tuned temperature T=0.02",EVAL-R18,0.0,0.0,1.0,1.0,0.0
+"SmartMatch, tuned temperature T=0.02",EVAL-R19,0.6667,0.4,1.0,1.0,1.0
+"SmartMatch, tuned temperature T=0.02",EVAL-R20,1.0,1.0,1.0,1.0,1.0
+"SmartMatch, tuned temperature T=0.02",EVAL-R23,1.0,1.0,1.0,0.973,1.0
+"SmartMatch, tuned temperature T=0.02",EVAL-R24,0.6667,0.6,0.7896,0.8794,1.0
+"SmartMatch, tuned temperature T=0.02",EVAL-R25,0.6667,0.6,0.9808,0.9843,1.0
+"SmartMatch, tuned temperature T=0.02",EVAL-R27,0.3333,0.4,0.8025,0.8429,0.5
+"SmartMatch, tuned temperature T=0.02",EVAL-R28,1.0,0.8,0.9891,0.9909,1.0
+"SmartMatch, tuned temperature T=0.02",EVAL-R29,1.0,1.0,1.0,1.0,1.0

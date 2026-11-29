@@ -346,7 +346,14 @@ export default function SeekerDashboard() {
           )}
         </div>
 
-        {/* Stats */}
+        {/* Stats: placeholders with the same size while loading, so nothing jumps (CLS) */}
+        {loadingDash && (
+          <div className="grid grid-cols-2 sm:grid-cols-5 gap-3" aria-hidden="true">
+            {[1, 2, 3, 4, 5].map(i => (
+              <div key={i} className="h-[74px] rounded-xl border border-border bg-muted/40 animate-pulse" />
+            ))}
+          </div>
+        )}
         {!loadingDash && stats && (
           <div className="grid grid-cols-2 sm:grid-cols-5 gap-3">
             <StatCard label="Applied"      value={stats.total_applied}      color="text-blue-600" />
@@ -364,8 +371,21 @@ export default function SeekerDashboard() {
             <h2 className="font-display font-semibold">Your Resume</h2>
           </div>
 
+          {/* Checking for a saved resume: keep a steady placeholder instead of
+              flashing the upload box and then swapping it out (CLS) */}
+          {loadingDash && resumeState === 'none' && (
+            <div className="space-y-3" aria-hidden="true">
+              <div className="h-8 w-48 rounded-lg bg-muted/50 animate-pulse" />
+              <div className="flex flex-wrap gap-1.5">
+                {Array.from({ length: 12 }).map((_, i) => (
+                  <div key={i} className="h-6 w-20 rounded-full bg-muted/50 animate-pulse" />
+                ))}
+              </div>
+            </div>
+          )}
+
           {/* No resume / error */}
-          {(resumeState === 'none' || resumeState === 'error') && (
+          {!loadingDash && (resumeState === 'none' || resumeState === 'error') && (
             <div className="space-y-5">
               {resumeState === 'error' && (
                 <p className="text-sm text-destructive">Upload failed. Please try again.</p>
@@ -632,7 +652,7 @@ export default function SeekerDashboard() {
           )}
 
           {/* Empty — no resume and no skills selected */}
-          {!isLoadingMain && resumeState !== 'ready' && selectedSkills.length === 0 && (
+          {!loadingDash && !isLoadingMain && resumeState !== 'ready' && selectedSkills.length === 0 && (
             <div className="rounded-xl border border-dashed border-border bg-muted/10 p-10 text-center">
               <p className="text-sm text-muted-foreground">
                 Upload your resume above or select skills to see matching jobs.

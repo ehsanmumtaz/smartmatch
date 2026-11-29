@@ -7,31 +7,34 @@ import { PageLoader } from '@/components/common/LoadingSpinner'
 import { AppLayout } from '@/components/common/AppLayout'
 import { RouteProgress } from '@/components/common/RouteProgress'
 
-import React from 'react'
+import React, { lazy, Suspense } from 'react'
 
 import LandingPage        from '@/pages/LandingPage'
 import LoginPage          from '@/pages/LoginPage'
-import RegisterPage       from '@/pages/RegisterPage'
-import VerifyEmailPage    from '@/pages/VerifyEmailPage'
-import ForgotPasswordPage from '@/pages/ForgotPasswordPage'
-import ResetPasswordPage  from '@/pages/ResetPasswordPage'
-import NotFound           from '@/pages/NotFound'
-import SeekerDashboard    from '@/pages/SeekerDashboard'
-import JobDetailPage      from '@/pages/JobDetailPage'
-import EmployerDashboard from '@/pages/EmployerDashboard'
-import CVBuilderPage       from '@/pages/CVBuilderPage'
-import SeekerProfilePage  from '@/pages/SeekerProfilePage'
-import EmployerProfilePage from '@/pages/EmployerProfilePage'
-import CareerRoadmapPage from '@/pages/CareerRoadmapPage'
-import AdminPanel from '@/pages/AdminPanel'
-import MyApplicationsPage    from '@/pages/MyApplicationsPage'
-import EmployerJobsPage       from '@/pages/EmployerJobsPage'
-import EmployerCandidatesPage from '@/pages/EmployerCandidatesPage'
-import AdminUsersPage         from '@/pages/AdminUsersPage'
-import AdminSystemStatsPage from '@/pages/AdminSystemStatsPage'
-import JobsBrowsePage       from '@/pages/JobsBrowsePage'
-import AdminTaxonomyPage from '@/pages/AdminTaxonomyPage'
-import MessagesPage from '@/pages/MessagesPage'
+
+// Every other page is loaded only when it is opened (code splitting).
+// This keeps recharts, chart.js and the dashboards out of the first download.
+const RegisterPage = lazy(() => import('@/pages/RegisterPage'))
+const VerifyEmailPage = lazy(() => import('@/pages/VerifyEmailPage'))
+const ForgotPasswordPage = lazy(() => import('@/pages/ForgotPasswordPage'))
+const ResetPasswordPage = lazy(() => import('@/pages/ResetPasswordPage'))
+const NotFound = lazy(() => import('@/pages/NotFound'))
+const SeekerDashboard = lazy(() => import('@/pages/SeekerDashboard'))
+const JobDetailPage = lazy(() => import('@/pages/JobDetailPage'))
+const EmployerDashboard = lazy(() => import('@/pages/EmployerDashboard'))
+const CVBuilderPage = lazy(() => import('@/pages/CVBuilderPage'))
+const SeekerProfilePage = lazy(() => import('@/pages/SeekerProfilePage'))
+const EmployerProfilePage = lazy(() => import('@/pages/EmployerProfilePage'))
+const CareerRoadmapPage = lazy(() => import('@/pages/CareerRoadmapPage'))
+const AdminPanel = lazy(() => import('@/pages/AdminPanel'))
+const MyApplicationsPage = lazy(() => import('@/pages/MyApplicationsPage'))
+const EmployerJobsPage = lazy(() => import('@/pages/EmployerJobsPage'))
+const EmployerCandidatesPage = lazy(() => import('@/pages/EmployerCandidatesPage'))
+const AdminUsersPage = lazy(() => import('@/pages/AdminUsersPage'))
+const AdminSystemStatsPage = lazy(() => import('@/pages/AdminSystemStatsPage'))
+const JobsBrowsePage = lazy(() => import('@/pages/JobsBrowsePage'))
+const AdminTaxonomyPage = lazy(() => import('@/pages/AdminTaxonomyPage'))
+const MessagesPage = lazy(() => import('@/pages/MessagesPage'))
 
 
 function ComingSoon({ title, phase }: { title: string; phase: string }) {
@@ -114,6 +117,7 @@ function AppRoutes() {
   '/dashboard/seeker'
 
   return (
+    <Suspense fallback={<PageLoader />}>
     <Routes>
       {/* Public */}
       <Route path="/"                element={<LandingPage />} />
@@ -207,6 +211,7 @@ function AppRoutes() {
 
       <Route path="*" element={<NotFound />} />
     </Routes>
+    </Suspense>
   )
 }
 

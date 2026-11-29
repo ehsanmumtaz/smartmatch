@@ -1,0 +1,1643 @@
+[
+ {
+  "code": "EVAL-R01",
+  "family": "python_backend",
+  "variant": "junior",
+  "name": "Ali Raza",
+  "email": "eval.seeker01@evaluation.com",
+  "phone": "+92-300-0000001",
+  "city": "Multan",
+  "headline": "Fresh Computer Science graduate seeking a Python Django Developer role",
+  "summary": "Fresh Computer Science graduate seeking a Python Django Developer role. Internship and project experience. Comfortable with Django, Git, MySQL. Looking for a team where I can grow and deliver real impact.",
+  "skills": [
+   "Django",
+   "Git",
+   "MySQL",
+   "PostgreSQL",
+   "Python",
+   "Celery",
+   "FastAPI"
+  ],
+  "experience": [
+   {
+    "title": "Intern, Python Django Developer",
+    "firm": "Makran Payments",
+    "dates": "Jun 2024 - Aug 2024",
+    "bullets": [
+     "Helped move slow operations to background workers and keep response times low, working mainly with Git and Python.",
+     "Built reporting features with Python and FastAPI that are used by internal and external customers.",
+     "Part of a small team asked to design and build REST APIs that power our web and mobile clients; used FastAPI throughout."
+    ]
+   }
+  ],
+  "education": [
+   "BS Computer Science, FAST-NUCES, Lahore (2021 - 2025), CGPA 3.45"
+  ],
+  "projects": [
+   "Final Year Project: a fraud alert system using Django and Git."
+  ],
+  "certifications": [],
+  "years_experience": 0.5,
+  "ground_truth_skills": [
+   "Celery",
+   "Django",
+   "FastAPI",
+   "Git",
+   "MySQL",
+   "PostgreSQL",
+   "Python"
+  ]
+ },
+ {
+  "code": "EVAL-R02",
+  "family": "python_backend",
+  "variant": "experienced",
+  "name": "Ayesha Siddiqui",
+  "email": "eval.seeker02@evaluation.com",
+  "phone": "+92-300-0000002",
+  "city": "Islamabad",
+  "headline": "Backend Engineer (Python) with 6+ years of experience",
+  "summary": "Backend Engineer (Python) with 6+ years of experience. Around 6 years of practical experience. Comfortable with Django REST Framework, Django, PostgreSQL. Looking for a team where I can grow and deliver real impact.",
+  "skills": [
+   "Django REST Framework",
+   "Django",
+   "PostgreSQL",
+   "REST APIs",
+   "Python",
+   "Celery",
+   "AWS",
+   "Flask"
+  ],
+  "experience": [
+   {
+    "title": "Backend Engineer (Python)",
+    "firm": "Clifton Software House",
+    "dates": "2021 - Present",
+    "bullets": [
+     "Helped design and build REST APIs that power our web and mobile clients, working mainly with Flask and Celery.",
+     "Built reporting features with Celery and Python that are used by internal and external customers.",
+     "Part of a small team asked to work with frontend developers to define API contracts; used Python throughout.",
+     "Introduced REST APIs into the team workflow, which cut manual effort by about 30%."
+    ]
+   },
+   {
+    "title": "Python Django Developer",
+    "firm": "Sialkot Smart Solutions",
+    "dates": "2017 - 2021",
+    "bullets": [
+     "Helped review pull requests and keep the codebase clean and well tested, working mainly with Flask and PostgreSQL.",
+     "Built customer-facing features with PostgreSQL and Python that are used by internal and external customers.",
+     "Part of a small team asked to review pull requests and keep the codebase clean and well tested; used Python throughout."
+    ]
+   }
+  ],
+  "education": [
+   "MS Computer Science, FAST-NUCES, Lahore (2017 - 2019)",
+   "BS Software Engineering, Air University, Islamabad (2012 - 2016)"
+  ],
+  "projects": [
+   "Led migration of a legacy system to Django REST Framework; mentored two junior engineers."
+  ],
+  "certifications": [],
+  "years_experience": 6,
+  "ground_truth_skills": [
+   "AWS",
+   "Celery",
+   "Django",
+   "Django REST Framework",
+   "Flask",
+   "PostgreSQL",
+   "Python",
+   "REST APIs"
+  ]
+ },
+ {
+  "code": "EVAL-R03",
+  "family": "python_backend",
+  "variant": "transition",
+  "name": "Hamza Khan",
+  "email": "eval.seeker03@evaluation.com",
+  "phone": "+92-300-0000003",
+  "city": "Karachi",
+  "headline": "Full Stack Developer (MERN) moving into Python Backend work",
+  "summary": "Full Stack Developer (MERN) moving into Python Backend work. Around 3 years of practical experience. Comfortable with Python, Git, Django. Looking for a team where I can grow and deliver real impact.",
+  "skills": [
+   "Python",
+   "Git",
+   "Django",
+   "REST APIs",
+   "React",
+   "MongoDB",
+   "Node.js"
+  ],
+  "experience": [
+   {
+    "title": "Full Stack Developer (MERN)",
+    "firm": "Mehran Secure",
+    "dates": "2022 - Present",
+    "bullets": [
+     "Helped help the team choose libraries and keep dependencies up to date, working mainly with Git and Python.",
+     "Built onboarding features with Python and Node.js that are used by internal and external customers.",
+     "Part of a small team asked to own features end to end, from database schema to user interface; used Node.js throughout.",
+     "Introduced REST APIs into the team workflow, which cut manual effort by about 25%."
+    ]
+   }
+  ],
+  "education": [
+   "BS Information Technology, Bahria University, Karachi (2018 - 2022)"
+  ],
+  "projects": [
+   "Self-learning project: built a small application with Python and Git."
+  ],
+  "certifications": [],
+  "years_experience": 3,
+  "ground_truth_skills": [
+   "Django",
+   "Git",
+   "MongoDB",
+   "Node.js",
+   "Python",
+   "REST APIs",
+   "React"
+  ]
+ },
+ {
+  "code": "EVAL-R04",
+  "family": "java_backend",
+  "variant": "junior",
+  "name": "Fatima Malik",
+  "email": "eval.seeker04@evaluation.com",
+  "phone": "+92-300-0000004",
+  "city": "Islamabad",
+  "headline": "Fresh Computer Science graduate seeking a Java Developer role",
+  "summary": "Fresh Computer Science graduate seeking a Java Developer role. Internship and project experience. Comfortable with Java, Maven, Hibernate. Looking for a team where I can grow and deliver real impact.",
+  "skills": [
+   "Java",
+   "Maven",
+   "Hibernate",
+   "REST APIs",
+   "Spring Boot",
+   "Oracle",
+   "Jenkins"
+  ],
+  "experience": [
+   {
+    "title": "Intern, Java Developer",
+    "firm": "Thar Analytics",
+    "dates": "Jun 2024 - Aug 2024",
+    "bullets": [
+     "Helped write integration tests and keep build pipelines green, working mainly with Maven and Jenkins.",
+     "Built reporting features with Jenkins and Java that are used by internal and external customers.",
+     "Part of a small team asked to support production releases and resolve incidents quickly; used Java throughout."
+    ]
+   }
+  ],
+  "education": [
+   "BS Computer Science, NED University, Karachi (2021 - 2025), CGPA 3.45"
+  ],
+  "projects": [
+   "Final Year Project: a inventory system using Java and Maven."
+  ],
+  "certifications": [],
+  "years_experience": 0.5,
+  "ground_truth_skills": [
+   "Hibernate",
+   "Java",
+   "Jenkins",
+   "Maven",
+   "Oracle",
+   "REST APIs",
+   "Spring Boot"
+  ]
+ },
+ {
+  "code": "EVAL-R05",
+  "family": "java_backend",
+  "variant": "experienced",
+  "name": "Usman Butt",
+  "email": "eval.seeker05@evaluation.com",
+  "phone": "+92-300-0000005",
+  "city": "Islamabad",
+  "headline": "Spring Boot Engineer with 4+ years of experience",
+  "summary": "Spring Boot Engineer with 4+ years of experience. Around 4 years of practical experience. Comfortable with Java, MySQL, REST APIs. Looking for a team where I can grow and deliver real impact.",
+  "skills": [
+   "Java",
+   "MySQL",
+   "REST APIs",
+   "Maven",
+   "Microservices",
+   "Git",
+   "Kubernetes",
+   "Docker"
+  ],
+  "experience": [
+   {
+    "title": "Spring Boot Engineer",
+    "firm": "Bolan Innovations",
+    "dates": "2021 - Present",
+    "bullets": [
+     "Helped develop and maintain microservices for our core banking platform, working mainly with Git and Kubernetes.",
+     "Built customer-facing features with Kubernetes and Maven that are used by internal and external customers.",
+     "Part of a small team asked to design transactional workflows that stay consistent under heavy load; used Maven throughout.",
+     "Introduced Microservices into the team workflow, which cut manual effort by about 20%."
+    ]
+   },
+   {
+    "title": "Java Developer",
+    "firm": "Saffron Analytics",
+    "dates": "2017 - 2021",
+    "bullets": [
+     "Helped support production releases and resolve incidents quickly, working mainly with Java and Microservices.",
+     "Built onboarding features with Microservices and MySQL that are used by internal and external customers.",
+     "Part of a small team asked to support production releases and resolve incidents quickly; used MySQL throughout."
+    ]
+   }
+  ],
+  "education": [
+   "BS Software Engineering, Air University, Islamabad (2012 - 2016)"
+  ],
+  "projects": [
+   "Led migration of a legacy system to Java; mentored two junior engineers."
+  ],
+  "certifications": [
+   "Microsoft Learn: Azure Fundamentals (2024)"
+  ],
+  "years_experience": 4,
+  "ground_truth_skills": [
+   "Docker",
+   "Git",
+   "Java",
+   "Kubernetes",
+   "Maven",
+   "Microservices",
+   "MySQL",
+   "REST APIs"
+  ]
+ },
+ {
+  "code": "EVAL-R06",
+  "family": "java_backend",
+  "variant": "transition",
+  "name": "Zainab Qureshi",
+  "email": "eval.seeker06@evaluation.com",
+  "phone": "+92-300-0000006",
+  "city": "Faisalabad",
+  "headline": "Python Django Developer moving into Java Backend work",
+  "summary": "Python Django Developer moving into Java Backend work. Around 2 years of practical experience. Comfortable with Java, REST APIs, Spring Boot. Looking for a team where I can grow and deliver real impact.",
+  "skills": [
+   "Java",
+   "REST APIs",
+   "Spring Boot",
+   "MySQL",
+   "PostgreSQL",
+   "Django REST Framework",
+   "Git"
+  ],
+  "experience": [
+   {
+    "title": "Python Django Developer",
+    "firm": "Zarai Tech",
+    "dates": "2022 - Present",
+    "bullets": [
+     "Helped integrate payment gateways and third-party services into the backend, working mainly with Git and REST APIs.",
+     "Built payments features with REST APIs and MySQL that are used by internal and external customers.",
+     "Part of a small team asked to integrate payment gateways and third-party services into the backend; used MySQL throughout.",
+     "Introduced Java into the team workflow, which cut manual effort by about 20%."
+    ]
+   }
+  ],
+  "education": [
+   "BS Information Technology, Bahria University, Karachi (2018 - 2022)"
+  ],
+  "projects": [
+   "Self-learning project: built a small application with Java and REST APIs."
+  ],
+  "certifications": [],
+  "years_experience": 2,
+  "ground_truth_skills": [
+   "Django REST Framework",
+   "Git",
+   "Java",
+   "MySQL",
+   "PostgreSQL",
+   "REST APIs",
+   "Spring Boot"
+  ]
+ },
+ {
+  "code": "EVAL-R07",
+  "family": "frontend",
+  "variant": "junior",
+  "name": "Bilal Chaudhry",
+  "email": "eval.seeker07@evaluation.com",
+  "phone": "+92-300-0000007",
+  "city": "Faisalabad",
+  "headline": "Fresh Computer Science graduate seeking a Frontend Developer (React) role",
+  "summary": "Fresh Computer Science graduate seeking a Frontend Developer (React) role. Internship and project experience. Comfortable with React, JavaScript, HTML. Looking for a team where I can grow and deliver real impact.",
+  "skills": [
+   "React",
+   "JavaScript",
+   "HTML",
+   "CSS",
+   "Redux",
+   "Figma",
+   "Jest"
+  ],
+  "experience": [
+   {
+    "title": "Intern, Frontend Developer (React)",
+    "firm": "Gulberg Apps",
+    "dates": "Jun 2024 - Aug 2024",
+    "bullets": [
+     "Helped turn Figma designs into responsive, accessible web pages, working mainly with JavaScript and Redux.",
+     "Built payments features with Redux and HTML that are used by internal and external customers.",
+     "Part of a small team asked to improve page load times and Lighthouse scores; used HTML throughout."
+    ]
+   }
+  ],
+  "education": [
+   "BS Computer Science, NED University, Karachi (2021 - 2025), CGPA 3.08"
+  ],
+  "projects": [
+   "Final Year Project: a fraud alert system using React and JavaScript."
+  ],
+  "certifications": [],
+  "years_experience": 0.5,
+  "ground_truth_skills": [
+   "CSS",
+   "Figma",
+   "HTML",
+   "JavaScript",
+   "Jest",
+   "React",
+   "Redux"
+  ]
+ },
+ {
+  "code": "EVAL-R08",
+  "family": "frontend",
+  "variant": "experienced",
+  "name": "Maryam Sheikh",
+  "email": "eval.seeker08@evaluation.com",
+  "phone": "+92-300-0000008",
+  "city": "Faisalabad",
+  "headline": "React Engineer with 6+ years of experience",
+  "summary": "React Engineer with 6+ years of experience. Around 6 years of practical experience. Comfortable with React, HTML, CSS. Looking for a team where I can grow and deliver real impact.",
+  "skills": [
+   "React",
+   "HTML",
+   "CSS",
+   "TypeScript",
+   "Redux",
+   "Jest",
+   "Git",
+   "REST APIs"
+  ],
+  "experience": [
+   {
+    "title": "React Engineer",
+    "firm": "Potohar Health Tech",
+    "dates": "2021 - Present",
+    "bullets": [
+     "Helped turn Figma designs into responsive, accessible web pages, working mainly with React and Git.",
+     "Built payments features with Git and Redux that are used by internal and external customers.",
+     "Part of a small team asked to work closely with designers and backend engineers in short sprints; used Redux throughout.",
+     "Introduced Jest into the team workflow, which cut manual effort by about 25%."
+    ]
+   },
+   {
+    "title": "Frontend Developer (React)",
+    "firm": "Potohar Health Tech",
+    "dates": "2017 - 2021",
+    "bullets": [
+     "Helped improve page load times and Lighthouse scores, working mainly with React and TypeScript.",
+     "Built reporting features with TypeScript and Git that are used by internal and external customers.",
+     "Part of a small team asked to build reusable component libraries shared across products; used Git throughout."
+    ]
+   }
+  ],
+  "education": [
+   "MS Computer Science, FAST-NUCES, Lahore (2017 - 2019)",
+   "BS Software Engineering, NUST, Islamabad (2012 - 2016)"
+  ],
+  "projects": [
+   "Led migration of a legacy system to React; mentored two junior engineers."
+  ],
+  "certifications": [],
+  "years_experience": 6,
+  "ground_truth_skills": [
+   "CSS",
+   "Git",
+   "HTML",
+   "Jest",
+   "REST APIs",
+   "React",
+   "Redux",
+   "TypeScript"
+  ]
+ },
+ {
+  "code": "EVAL-R09",
+  "family": "frontend",
+  "variant": "transition",
+  "name": "Hassan Abbasi",
+  "email": "eval.seeker09@evaluation.com",
+  "phone": "+92-300-0000009",
+  "city": "Karachi",
+  "headline": "Full Stack Developer (MERN) moving into Frontend work",
+  "summary": "Full Stack Developer (MERN) moving into Frontend work. Around 1.5 years of practical experience. Comfortable with React, JavaScript, CSS. Looking for a team where I can grow and deliver real impact.",
+  "skills": [
+   "React",
+   "JavaScript",
+   "CSS",
+   "Node.js",
+   "MongoDB",
+   "Express.js",
+   "REST APIs"
+  ],
+  "experience": [
+   {
+    "title": "Full Stack Developer (MERN)",
+    "firm": "Swat Valley Software",
+    "dates": "2022 - Present",
+    "bullets": [
+     "Helped write automated tests for both client and server code, working mainly with Node.js and MongoDB.",
+     "Built customer-facing features with MongoDB and CSS that are used by internal and external customers.",
+     "Part of a small team asked to write automated tests for both client and server code; used CSS throughout.",
+     "Introduced React into the team workflow, which cut manual effort by about 40%."
+    ]
+   }
+  ],
+  "education": [
+   "BS Information Technology, IBA Karachi (2018 - 2022)"
+  ],
+  "projects": [
+   "Self-learning project: built a small application with React and JavaScript."
+  ],
+  "certifications": [
+   "DigiSkills: Freelancing (2022)"
+  ],
+  "years_experience": 1.5,
+  "ground_truth_skills": [
+   "CSS",
+   "Express.js",
+   "JavaScript",
+   "MongoDB",
+   "Node.js",
+   "REST APIs",
+   "React"
+  ]
+ },
+ {
+  "code": "EVAL-R10",
+  "family": "fullstack_js",
+  "variant": "junior",
+  "name": "Sana Mirza",
+  "email": "eval.seeker10@evaluation.com",
+  "phone": "+92-300-0000010",
+  "city": "Lahore",
+  "headline": "Fresh Computer Science graduate seeking a Full Stack Developer (MERN) role",
+  "summary": "Fresh Computer Science graduate seeking a Full Stack Developer (MERN) role. Internship and project experience. Comfortable with React, Express.js, MongoDB. Looking for a team where I can grow and deliver real impact.",
+  "skills": [
+   "React",
+   "Express.js",
+   "MongoDB",
+   "REST APIs",
+   "Node.js",
+   "TypeScript",
+   "AWS"
+  ],
+  "experience": [
+   {
+    "title": "Intern, Full Stack Developer (MERN)",
+    "firm": "Zarai Tech",
+    "dates": "Jun 2024 - Aug 2024",
+    "bullets": [
+     "Helped own features end to end, from database schema to user interface, working mainly with Node.js and Express.js.",
+     "Built onboarding features with Express.js and AWS that are used by internal and external customers.",
+     "Part of a small team asked to build Node.js services and connect them to React front ends; used AWS throughout."
+    ]
+   }
+  ],
+  "education": [
+   "BS Computer Science, NED University, Karachi (2021 - 2025), CGPA 3.08"
+  ],
+  "projects": [
+   "Final Year Project: a clinic management system using React and Express.js."
+  ],
+  "certifications": [
+   "Coursera: Google IT Support (2023)"
+  ],
+  "years_experience": 0.5,
+  "ground_truth_skills": [
+   "AWS",
+   "Express.js",
+   "MongoDB",
+   "Node.js",
+   "REST APIs",
+   "React",
+   "TypeScript"
+  ]
+ },
+ {
+  "code": "EVAL-R11",
+  "family": "fullstack_js",
+  "variant": "experienced",
+  "name": "Omar Hashmi",
+  "email": "eval.seeker11@evaluation.com",
+  "phone": "+92-300-0000011",
+  "city": "Faisalabad",
+  "headline": "Node.js Full Stack Engineer with 3+ years of experience",
+  "summary": "Node.js Full Stack Engineer with 3+ years of experience. Around 3.5 years of practical experience. Comfortable with JavaScript, MongoDB, REST APIs. Looking for a team where I can grow and deliver real impact.",
+  "skills": [
+   "JavaScript",
+   "MongoDB",
+   "REST APIs",
+   "React",
+   "Node.js",
+   "TypeScript",
+   "Git",
+   "AWS"
+  ],
+  "experience": [
+   {
+    "title": "Node.js Full Stack Engineer",
+    "firm": "Margalla Tech Labs",
+    "dates": "2021 - Present",
+    "bullets": [
+     "Helped build Node.js services and connect them to React front ends, working mainly with JavaScript and AWS.",
+     "Built admin features with AWS and Git that are used by internal and external customers.",
+     "Part of a small team asked to build Node.js services and connect them to React front ends; used Git throughout.",
+     "Introduced REST APIs into the team workflow, which cut manual effort by about 40%."
+    ]
+   },
+   {
+    "title": "Full Stack Developer (MERN)",
+    "firm": "Clifton Software House",
+    "dates": "2017 - 2021",
+    "bullets": [
+     "Helped own features end to end, from database schema to user interface, working mainly with React and TypeScript.",
+     "Built admin features with TypeScript and Git that are used by internal and external customers.",
+     "Part of a small team asked to build Node.js services and connect them to React front ends; used Git throughout."
+    ]
+   }
+  ],
+  "education": [
+   "BS Software Engineering, FAST-NUCES, Lahore (2012 - 2016)"
+  ],
+  "projects": [
+   "Led migration of a legacy system to JavaScript; mentored two junior engineers."
+  ],
+  "certifications": [],
+  "years_experience": 3.5,
+  "ground_truth_skills": [
+   "AWS",
+   "Git",
+   "JavaScript",
+   "MongoDB",
+   "Node.js",
+   "REST APIs",
+   "React",
+   "TypeScript"
+  ]
+ },
+ {
+  "code": "EVAL-R12",
+  "family": "fullstack_js",
+  "variant": "transition",
+  "name": "Hira Javed",
+  "email": "eval.seeker12@evaluation.com",
+  "phone": "+92-300-0000012",
+  "city": "Rawalpindi",
+  "headline": "Frontend Developer (React) moving into Full Stack (JavaScript) work",
+  "summary": "Frontend Developer (React) moving into Full Stack (JavaScript) work. Around 1.5 years of practical experience. Comfortable with Node.js, MongoDB, Express.js. Looking for a team where I can grow and deliver real impact.",
+  "skills": [
+   "Node.js",
+   "MongoDB",
+   "Express.js",
+   "React",
+   "Redux",
+   "TypeScript",
+   "CSS"
+  ],
+  "experience": [
+   {
+    "title": "Frontend Developer (React)",
+    "firm": "Indus Byte Solutions",
+    "dates": "2022 - Present",
+    "bullets": [
+     "Helped improve page load times and Lighthouse scores, working mainly with Node.js and MongoDB.",
+     "Built reporting features with MongoDB and CSS that are used by internal and external customers.",
+     "Part of a small team asked to write component tests and fix cross-browser issues; used CSS throughout.",
+     "Introduced Express.js into the team workflow, which cut manual effort by about 25%."
+    ]
+   }
+  ],
+  "education": [
+   "BS Information Technology, PUCIT, University of the Punjab (2018 - 2022)"
+  ],
+  "projects": [
+   "Self-learning project: built a small application with Node.js and MongoDB."
+  ],
+  "certifications": [],
+  "years_experience": 1.5,
+  "ground_truth_skills": [
+   "CSS",
+   "Express.js",
+   "MongoDB",
+   "Node.js",
+   "React",
+   "Redux",
+   "TypeScript"
+  ]
+ },
+ {
+  "code": "EVAL-R13",
+  "family": "data_science",
+  "variant": "junior",
+  "name": "Saad Iqbal",
+  "email": "eval.seeker13@evaluation.com",
+  "phone": "+92-300-0000013",
+  "city": "Multan",
+  "headline": "Fresh Computer Science graduate seeking a Data Scientist role",
+  "summary": "Fresh Computer Science graduate seeking a Data Scientist role. Internship and project experience. Comfortable with Scikit-learn, Python, NumPy. Looking for a team where I can grow and deliver real impact.",
+  "skills": [
+   "Scikit-learn",
+   "Python",
+   "NumPy",
+   "Statistics",
+   "Pandas",
+   "Computer Vision",
+   "MLOps"
+  ],
+  "experience": [
+   {
+    "title": "Intern, Data Scientist",
+    "firm": "Clifton Software House",
+    "dates": "Jun 2024 - Aug 2024",
+    "bullets": [
+     "Helped design experiments and measure model impact with sound statistics, working mainly with Scikit-learn and NumPy.",
+     "Built admin features with NumPy and Statistics that are used by internal and external customers.",
+     "Part of a small team asked to design experiments and measure model impact with sound statistics; used Statistics throughout."
+    ]
+   }
+  ],
+  "education": [
+   "BS Computer Science, NED University, Karachi (2021 - 2025), CGPA 3.21"
+  ],
+  "projects": [
+   "Final Year Project: a inventory system using Scikit-learn and Python."
+  ],
+  "certifications": [
+   "Udemy: Complete Web Development (2024)"
+  ],
+  "years_experience": 0.5,
+  "ground_truth_skills": [
+   "Computer Vision",
+   "MLOps",
+   "NumPy",
+   "Pandas",
+   "Python",
+   "Scikit-learn",
+   "Statistics"
+  ]
+ },
+ {
+  "code": "EVAL-R14",
+  "family": "data_science",
+  "variant": "experienced",
+  "name": "Iqra Rana",
+  "email": "eval.seeker14@evaluation.com",
+  "phone": "+92-300-0000014",
+  "city": "Peshawar",
+  "headline": "Machine Learning Engineer with 6+ years of experience",
+  "summary": "Machine Learning Engineer with 6+ years of experience. Around 6 years of practical experience. Comfortable with Scikit-learn, Statistics, Python. Looking for a team where I can grow and deliver real impact.",
+  "skills": [
+   "Scikit-learn",
+   "Statistics",
+   "Python",
+   "Machine Learning",
+   "Pandas",
+   "TensorFlow",
+   "MLOps",
+   "PyTorch"
+  ],
+  "experience": [
+   {
+    "title": "Machine Learning Engineer",
+    "firm": "Deosai Logistics Tech",
+    "dates": "2021 - Present",
+    "bullets": [
+     "Helped read recent research and prototype promising methods, working mainly with Statistics and Pandas.",
+     "Built onboarding features with Pandas and Scikit-learn that are used by internal and external customers.",
+     "Part of a small team asked to explain findings to business stakeholders in plain language; used Scikit-learn throughout.",
+     "Introduced MLOps into the team workflow, which cut manual effort by about 20%."
+    ]
+   },
+   {
+    "title": "Data Scientist",
+    "firm": "Neelum Fintech",
+    "dates": "2017 - 2021",
+    "bullets": [
+     "Helped explain findings to business stakeholders in plain language, working mainly with Pandas and PyTorch.",
+     "Built reporting features with PyTorch and Python that are used by internal and external customers.",
+     "Part of a small team asked to clean, explore and visualise large datasets to find useful signals; used Python throughout."
+    ]
+   }
+  ],
+  "education": [
+   "MS Computer Science, Bahria University, Karachi (2017 - 2019)",
+   "BS Software Engineering, COMSATS University Islamabad (2012 - 2016)"
+  ],
+  "projects": [
+   "Led migration of a legacy system to Scikit-learn; mentored two junior engineers."
+  ],
+  "certifications": [
+   "Udemy: Complete Web Development (2024)"
+  ],
+  "years_experience": 6,
+  "ground_truth_skills": [
+   "MLOps",
+   "Machine Learning",
+   "Pandas",
+   "PyTorch",
+   "Python",
+   "Scikit-learn",
+   "Statistics",
+   "TensorFlow"
+  ]
+ },
+ {
+  "code": "EVAL-R15",
+  "family": "data_science",
+  "variant": "transition",
+  "name": "Faizan Awan",
+  "email": "eval.seeker15@evaluation.com",
+  "phone": "+92-300-0000015",
+  "city": "Karachi",
+  "headline": "Data Engineer moving into Data Science / ML work",
+  "summary": "Data Engineer moving into Data Science / ML work. Around 2 years of practical experience. Comfortable with Python, Statistics, Pandas. Looking for a team where I can grow and deliver real impact.",
+  "skills": [
+   "Python",
+   "Statistics",
+   "Pandas",
+   "ETL",
+   "SQL",
+   "Apache Spark",
+   "Data Warehousing"
+  ],
+  "experience": [
+   {
+    "title": "Data Engineer",
+    "firm": "Bolan Innovations",
+    "dates": "2022 - Present",
+    "bullets": [
+     "Helped optimise slow queries and control storage costs, working mainly with SQL and Apache Spark.",
+     "Built customer-facing features with Apache Spark and ETL that are used by internal and external customers.",
+     "Part of a small team asked to schedule, monitor and backfill data workflows; used ETL throughout.",
+     "Introduced Python into the team workflow, which cut manual effort by about 30%."
+    ]
+   }
+  ],
+  "education": [
+   "BS Information Technology, GIKI, Topi (2018 - 2022)"
+  ],
+  "projects": [
+   "Self-learning project: built a small application with Python and Statistics."
+  ],
+  "certifications": [
+   "Microsoft Learn: Azure Fundamentals (2024)"
+  ],
+  "years_experience": 2,
+  "ground_truth_skills": [
+   "Apache Spark",
+   "Data Warehousing",
+   "ETL",
+   "Pandas",
+   "Python",
+   "SQL",
+   "Statistics"
+  ]
+ },
+ {
+  "code": "EVAL-R16",
+  "family": "data_engineering",
+  "variant": "junior",
+  "name": "Mahnoor Bhatti",
+  "email": "eval.seeker16@evaluation.com",
+  "phone": "+92-300-0000016",
+  "city": "Islamabad",
+  "headline": "Fresh Computer Science graduate seeking a Data Engineer role",
+  "summary": "Fresh Computer Science graduate seeking a Data Engineer role. Internship and project experience. Comfortable with SQL, ETL, Python. Looking for a team where I can grow and deliver real impact.",
+  "skills": [
+   "SQL",
+   "ETL",
+   "Python",
+   "Airflow",
+   "Apache Spark",
+   "Tableau",
+   "Hadoop"
+  ],
+  "experience": [
+   {
+    "title": "Intern, Data Engineer",
+    "firm": "Ravi Systems",
+    "dates": "Jun 2024 - Aug 2024",
+    "bullets": [
+     "Helped build reliable batch and streaming pipelines that feed our warehouse, working mainly with Hadoop and Airflow.",
+     "Built payments features with Airflow and Python that are used by internal and external customers.",
+     "Part of a small team asked to build dashboards that management uses every day; used Python throughout."
+    ]
+   }
+  ],
+  "education": [
+   "BS Computer Science, NED University, Karachi (2021 - 2025), CGPA 3.21"
+  ],
+  "projects": [
+   "Final Year Project: a fraud alert system using SQL and ETL."
+  ],
+  "certifications": [],
+  "years_experience": 0.5,
+  "ground_truth_skills": [
+   "Airflow",
+   "Apache Spark",
+   "ETL",
+   "Hadoop",
+   "Python",
+   "SQL",
+   "Tableau"
+  ]
+ },
+ {
+  "code": "EVAL-R17",
+  "family": "data_engineering",
+  "variant": "experienced",
+  "name": "Talha Farooq",
+  "email": "eval.seeker17@evaluation.com",
+  "phone": "+92-300-0000017",
+  "city": "Lahore",
+  "headline": "BI Developer with 6+ years of experience",
+  "summary": "BI Developer with 6+ years of experience. Around 6 years of practical experience. Comfortable with Airflow, Python, Data Warehousing. Looking for a team where I can grow and deliver real impact.",
+  "skills": [
+   "Airflow",
+   "Python",
+   "Data Warehousing",
+   "Apache Spark",
+   "SQL",
+   "Power BI",
+   "AWS",
+   "Tableau"
+  ],
+  "experience": [
+   {
+    "title": "BI Developer",
+    "firm": "Zarai Tech",
+    "dates": "2021 - Present",
+    "bullets": [
+     "Helped build reliable batch and streaming pipelines that feed our warehouse, working mainly with Tableau and Apache Spark.",
+     "Built admin features with Apache Spark and Power BI that are used by internal and external customers.",
+     "Part of a small team asked to build dashboards that management uses every day; used Power BI throughout.",
+     "Introduced Python into the team workflow, which cut manual effort by about 30%."
+    ]
+   },
+   {
+    "title": "Data Engineer",
+    "firm": "Neelum Fintech",
+    "dates": "2017 - 2021",
+    "bullets": [
+     "Helped enforce data quality checks and document data lineage, working mainly with Power BI and Apache Spark.",
+     "Built reporting features with Apache Spark and Airflow that are used by internal and external customers.",
+     "Part of a small team asked to optimise slow queries and control storage costs; used Airflow throughout."
+    ]
+   }
+  ],
+  "education": [
+   "MS Computer Science, GIKI, Topi (2017 - 2019)",
+   "BS Software Engineering, GIKI, Topi (2012 - 2016)"
+  ],
+  "projects": [
+   "Led migration of a legacy system to Airflow; mentored two junior engineers."
+  ],
+  "certifications": [],
+  "years_experience": 6,
+  "ground_truth_skills": [
+   "AWS",
+   "Airflow",
+   "Apache Spark",
+   "Data Warehousing",
+   "Power BI",
+   "Python",
+   "SQL",
+   "Tableau"
+  ]
+ },
+ {
+  "code": "EVAL-R18",
+  "family": "data_engineering",
+  "variant": "transition",
+  "name": "Areeba Anwar",
+  "email": "eval.seeker18@evaluation.com",
+  "phone": "+92-300-0000018",
+  "city": "Lahore",
+  "headline": "Data Scientist moving into Data Engineering / BI work",
+  "summary": "Data Scientist moving into Data Engineering / BI work. Around 3 years of practical experience. Comfortable with SQL, Apache Spark, Python. Looking for a team where I can grow and deliver real impact.",
+  "skills": [
+   "SQL",
+   "Apache Spark",
+   "Python",
+   "Machine Learning",
+   "NumPy",
+   "Scikit-learn",
+   "Pandas"
+  ],
+  "experience": [
+   {
+    "title": "Data Scientist",
+    "firm": "Zarai Tech",
+    "dates": "2022 - Present",
+    "bullets": [
+     "Helped build and evaluate predictive models on customer and transaction data, working mainly with Python and Apache Spark.",
+     "Built reporting features with Apache Spark and NumPy that are used by internal and external customers.",
+     "Part of a small team asked to design experiments and measure model impact with sound statistics; used NumPy throughout.",
+     "Introduced Machine Learning into the team workflow, which cut manual effort by about 40%."
+    ]
+   }
+  ],
+  "education": [
+   "BS Information Technology, NED University, Karachi (2018 - 2022)"
+  ],
+  "projects": [
+   "Self-learning project: built a small application with SQL and Apache Spark."
+  ],
+  "certifications": [],
+  "years_experience": 3,
+  "ground_truth_skills": [
+   "Apache Spark",
+   "Machine Learning",
+   "NumPy",
+   "Pandas",
+   "Python",
+   "SQL",
+   "Scikit-learn"
+  ]
+ },
+ {
+  "code": "EVAL-R19",
+  "family": "devops_cloud",
+  "variant": "junior",
+  "name": "Danish Nawaz",
+  "email": "eval.seeker19@evaluation.com",
+  "phone": "+92-300-0000019",
+  "city": "Rawalpindi",
+  "headline": "Fresh Computer Science graduate seeking a DevOps Engineer role",
+  "summary": "Fresh Computer Science graduate seeking a DevOps Engineer role. Internship and project experience. Comfortable with CI/CD, Terraform, Linux. Looking for a team where I can grow and deliver real impact.",
+  "skills": [
+   "CI/CD",
+   "Terraform",
+   "Linux",
+   "AWS",
+   "Kubernetes",
+   "Jenkins",
+   "Git"
+  ],
+  "experience": [
+   {
+    "title": "Intern, DevOps Engineer",
+    "firm": "Makran Payments",
+    "dates": "Jun 2024 - Aug 2024",
+    "bullets": [
+     "Helped automate build, test and deployment pipelines for dozens of services, working mainly with Terraform and CI/CD.",
+     "Built admin features with CI/CD and Jenkins that are used by internal and external customers.",
+     "Part of a small team asked to reduce cloud costs without hurting reliability; used Jenkins throughout."
+    ]
+   }
+  ],
+  "education": [
+   "BS Computer Science, UET Lahore (2021 - 2025), CGPA 3.45"
+  ],
+  "projects": [
+   "Final Year Project: a fraud alert system using CI/CD and Terraform."
+  ],
+  "certifications": [
+   "Microsoft Learn: Azure Fundamentals (2024)"
+  ],
+  "years_experience": 0.5,
+  "ground_truth_skills": [
+   "AWS",
+   "CI/CD",
+   "Git",
+   "Jenkins",
+   "Kubernetes",
+   "Linux",
+   "Terraform"
+  ]
+ },
+ {
+  "code": "EVAL-R20",
+  "family": "devops_cloud",
+  "variant": "experienced",
+  "name": "Noor Aslam",
+  "email": "eval.seeker20@evaluation.com",
+  "phone": "+92-300-0000020",
+  "city": "Islamabad",
+  "headline": "Cloud Engineer (AWS) with 6+ years of experience",
+  "summary": "Cloud Engineer (AWS) with 6+ years of experience. Around 6 years of practical experience. Comfortable with AWS, Kubernetes, CI/CD. Looking for a team where I can grow and deliver real impact.",
+  "skills": [
+   "AWS",
+   "Kubernetes",
+   "CI/CD",
+   "Docker",
+   "Linux",
+   "Bash",
+   "Grafana",
+   "Ansible"
+  ],
+  "experience": [
+   {
+    "title": "Cloud Engineer (AWS)",
+    "firm": "Saffron Analytics",
+    "dates": "2021 - Present",
+    "bullets": [
+     "Helped reduce cloud costs without hurting reliability, working mainly with Bash and Docker.",
+     "Built customer-facing features with Docker and Ansible that are used by internal and external customers.",
+     "Part of a small team asked to reduce cloud costs without hurting reliability; used Ansible throughout.",
+     "Introduced Linux into the team workflow, which cut manual effort by about 30%."
+    ]
+   },
+   {
+    "title": "DevOps Engineer",
+    "firm": "Deosai Logistics Tech",
+    "dates": "2017 - 2021",
+    "bullets": [
+     "Helped support developers with environments and release tooling, working mainly with Kubernetes and AWS.",
+     "Built customer-facing features with AWS and Ansible that are used by internal and external customers.",
+     "Part of a small team asked to reduce cloud costs without hurting reliability; used Ansible throughout."
+    ]
+   }
+  ],
+  "education": [
+   "MS Computer Science, PUCIT, University of the Punjab (2017 - 2019)",
+   "BS Software Engineering, Air University, Islamabad (2012 - 2016)"
+  ],
+  "projects": [
+   "Led migration of a legacy system to AWS; mentored two junior engineers."
+  ],
+  "certifications": [],
+  "years_experience": 6,
+  "ground_truth_skills": [
+   "AWS",
+   "Ansible",
+   "Bash",
+   "CI/CD",
+   "Docker",
+   "Grafana",
+   "Kubernetes",
+   "Linux"
+  ]
+ },
+ {
+  "code": "EVAL-R21",
+  "family": "devops_cloud",
+  "variant": "transition",
+  "name": "Junaid Tariq",
+  "email": "eval.seeker21@evaluation.com",
+  "phone": "+92-300-0000021",
+  "city": "Lahore",
+  "headline": "Cybersecurity Analyst moving into DevOps / Cloud work",
+  "summary": "Cybersecurity Analyst moving into DevOps / Cloud work. Around 2 years of practical experience. Comfortable with Docker, CI/CD, AWS. Looking for a team where I can grow and deliver real impact.",
+  "skills": [
+   "Docker",
+   "CI/CD",
+   "AWS",
+   "Linux",
+   "Firewalls",
+   "Penetration Testing",
+   "Vulnerability Assessment"
+  ],
+  "experience": [
+   {
+    "title": "Cybersecurity Analyst",
+    "firm": "Clifton Software House",
+    "dates": "2022 - Present",
+    "bullets": [
+     "Helped monitor security alerts and investigate suspicious activity, working mainly with Penetration Testing and Linux.",
+     "Built onboarding features with Linux and Firewalls that are used by internal and external customers.",
+     "Part of a small team asked to support audits and security awareness sessions; used Firewalls throughout.",
+     "Introduced Docker into the team workflow, which cut manual effort by about 30%."
+    ]
+   }
+  ],
+  "education": [
+   "BS Information Technology, UET Lahore (2018 - 2022)"
+  ],
+  "projects": [
+   "Self-learning project: built a small application with Docker and CI/CD."
+  ],
+  "certifications": [],
+  "years_experience": 2,
+  "ground_truth_skills": [
+   "AWS",
+   "CI/CD",
+   "Docker",
+   "Firewalls",
+   "Linux",
+   "Penetration Testing",
+   "Vulnerability Assessment"
+  ]
+ },
+ {
+  "code": "EVAL-R22",
+  "family": "mobile",
+  "variant": "junior",
+  "name": "Khadija Gillani",
+  "email": "eval.seeker22@evaluation.com",
+  "phone": "+92-300-0000022",
+  "city": "Lahore",
+  "headline": "Fresh Computer Science graduate seeking a Flutter Developer role",
+  "summary": "Fresh Computer Science graduate seeking a Flutter Developer role. Internship and project experience. Comfortable with Flutter, Kotlin, Firebase. Looking for a team where I can grow and deliver real impact.",
+  "skills": [
+   "Flutter",
+   "Kotlin",
+   "Firebase",
+   "Android",
+   "Dart",
+   "Java",
+   "SQLite"
+  ],
+  "experience": [
+   {
+    "title": "Intern, Flutter Developer",
+    "firm": "Zarai Tech",
+    "dates": "Jun 2024 - Aug 2024",
+    "bullets": [
+     "Helped collaborate with designers on smooth, consistent screens, working mainly with Kotlin and SQLite.",
+     "Built reporting features with SQLite and Dart that are used by internal and external customers.",
+     "Part of a small team asked to profile apps and fix crashes reported from the field; used Dart throughout."
+    ]
+   }
+  ],
+  "education": [
+   "BS Computer Science, NUST, Islamabad (2021 - 2025), CGPA 3.08"
+  ],
+  "projects": [
+   "Final Year Project: a fraud alert system using Flutter and Kotlin."
+  ],
+  "certifications": [],
+  "years_experience": 0.5,
+  "ground_truth_skills": [
+   "Android",
+   "Dart",
+   "Firebase",
+   "Flutter",
+   "Java",
+   "Kotlin",
+   "SQLite"
+  ]
+ },
+ {
+  "code": "EVAL-R23",
+  "family": "mobile",
+  "variant": "experienced",
+  "name": "Arslan Zafar",
+  "email": "eval.seeker23@evaluation.com",
+  "phone": "+92-300-0000023",
+  "city": "Peshawar",
+  "headline": "Flutter Mobile Engineer with 6+ years of experience",
+  "summary": "Flutter Mobile Engineer with 6+ years of experience. Around 6 years of practical experience. Comfortable with Flutter, Firebase, Dart. Looking for a team where I can grow and deliver real impact.",
+  "skills": [
+   "Flutter",
+   "Firebase",
+   "Dart",
+   "Android",
+   "REST APIs",
+   "SQLite",
+   "Java",
+   "React Native"
+  ],
+  "experience": [
+   {
+    "title": "Flutter Mobile Engineer",
+    "firm": "Bolan Innovations",
+    "dates": "2021 - Present",
+    "bullets": [
+     "Helped implement offline storage, push notifications and in-app payments, working mainly with Flutter and Firebase.",
+     "Built onboarding features with Firebase and Java that are used by internal and external customers.",
+     "Part of a small team asked to build and publish mobile apps used by thousands of customers; used Java throughout.",
+     "Introduced React Native into the team workflow, which cut manual effort by about 30%."
+    ]
+   },
+   {
+    "title": "Flutter Developer",
+    "firm": "Rohtas Systems",
+    "dates": "2017 - 2021",
+    "bullets": [
+     "Helped collaborate with designers on smooth, consistent screens, working mainly with React Native and SQLite.",
+     "Built customer-facing features with SQLite and Dart that are used by internal and external customers.",
+     "Part of a small team asked to follow store guidelines and manage release builds; used Dart throughout."
+    ]
+   }
+  ],
+  "education": [
+   "MS Computer Science, IBA Karachi (2017 - 2019)",
+   "BS Software Engineering, GIKI, Topi (2012 - 2016)"
+  ],
+  "projects": [
+   "Led migration of a legacy system to Flutter; mentored two junior engineers."
+  ],
+  "certifications": [],
+  "years_experience": 6,
+  "ground_truth_skills": [
+   "Android",
+   "Dart",
+   "Firebase",
+   "Flutter",
+   "Java",
+   "REST APIs",
+   "React Native",
+   "SQLite"
+  ]
+ },
+ {
+  "code": "EVAL-R24",
+  "family": "mobile",
+  "variant": "transition",
+  "name": "Rabia Saleem",
+  "email": "eval.seeker24@evaluation.com",
+  "phone": "+92-300-0000024",
+  "city": "Lahore",
+  "headline": "Frontend Developer (React) moving into Mobile work",
+  "summary": "Frontend Developer (React) moving into Mobile work. Around 3 years of practical experience. Comfortable with Flutter, Dart, Kotlin. Looking for a team where I can grow and deliver real impact.",
+  "skills": [
+   "Flutter",
+   "Dart",
+   "Kotlin",
+   "Redux",
+   "JavaScript",
+   "React",
+   "TypeScript"
+  ],
+  "experience": [
+   {
+    "title": "Frontend Developer (React)",
+    "firm": "Sialkot Smart Solutions",
+    "dates": "2022 - Present",
+    "bullets": [
+     "Helped manage application state and data fetching for complex dashboards, working mainly with Kotlin and Redux.",
+     "Built reporting features with Redux and Flutter that are used by internal and external customers.",
+     "Part of a small team asked to build reusable component libraries shared across products; used Flutter throughout.",
+     "Introduced React into the team workflow, which cut manual effort by about 40%."
+    ]
+   }
+  ],
+  "education": [
+   "BS Information Technology, Bahria University, Karachi (2018 - 2022)"
+  ],
+  "projects": [
+   "Self-learning project: built a small application with Flutter and Dart."
+  ],
+  "certifications": [
+   "Coursera: Google IT Support (2023)"
+  ],
+  "years_experience": 3,
+  "ground_truth_skills": [
+   "Dart",
+   "Flutter",
+   "JavaScript",
+   "Kotlin",
+   "React",
+   "Redux",
+   "TypeScript"
+  ]
+ },
+ {
+  "code": "EVAL-R25",
+  "family": "qa",
+  "variant": "junior",
+  "name": "Shahzaib Rehman",
+  "email": "eval.seeker25@evaluation.com",
+  "phone": "+92-300-0000025",
+  "city": "Rawalpindi",
+  "headline": "Fresh Computer Science graduate seeking a QA Engineer role",
+  "summary": "Fresh Computer Science graduate seeking a QA Engineer role. Internship and project experience. Comfortable with Selenium, JIRA, Test Automation. Looking for a team where I can grow and deliver real impact.",
+  "skills": [
+   "Selenium",
+   "JIRA",
+   "Test Automation",
+   "API Testing",
+   "Manual Testing",
+   "Cypress",
+   "JMeter"
+  ],
+  "experience": [
+   {
+    "title": "Intern, QA Engineer",
+    "firm": "Thar Analytics",
+    "dates": "Jun 2024 - Aug 2024",
+    "bullets": [
+     "Helped test web services and validate responses and error handling, working mainly with API Testing and Selenium.",
+     "Built onboarding features with Selenium and Cypress that are used by internal and external customers.",
+     "Part of a small team asked to run performance tests before major releases; used Cypress throughout."
+    ]
+   }
+  ],
+  "education": [
+   "BS Computer Science, PUCIT, University of the Punjab (2021 - 2025), CGPA 3.45"
+  ],
+  "projects": [
+   "Final Year Project: a smart attendance system using Selenium and JIRA."
+  ],
+  "certifications": [
+   "DigiSkills: Freelancing (2022)"
+  ],
+  "years_experience": 0.5,
+  "ground_truth_skills": [
+   "API Testing",
+   "Cypress",
+   "JIRA",
+   "JMeter",
+   "Manual Testing",
+   "Selenium",
+   "Test Automation"
+  ]
+ },
+ {
+  "code": "EVAL-R26",
+  "family": "qa",
+  "variant": "experienced",
+  "name": "Amna Ashraf",
+  "email": "eval.seeker26@evaluation.com",
+  "phone": "+92-300-0000026",
+  "city": "Multan",
+  "headline": "Test Automation Engineer with 3+ years of experience",
+  "summary": "Test Automation Engineer with 3+ years of experience. Around 3.5 years of practical experience. Comfortable with JIRA, API Testing, Selenium. Looking for a team where I can grow and deliver real impact.",
+  "skills": [
+   "JIRA",
+   "API Testing",
+   "Selenium",
+   "Software Testing",
+   "Test Automation",
+   "Python",
+   "Postman",
+   "Java"
+  ],
+  "experience": [
+   {
+    "title": "Test Automation Engineer",
+    "firm": "Jhelum Telecom Services",
+    "dates": "2021 - Present",
+    "bullets": [
+     "Helped work with developers to improve testability and quality, working mainly with JIRA and API Testing.",
+     "Built payments features with API Testing and Software Testing that are used by internal and external customers.",
+     "Part of a small team asked to write test plans and test cases from user stories; used Software Testing throughout.",
+     "Introduced Java into the team workflow, which cut manual effort by about 20%."
+    ]
+   },
+   {
+    "title": "QA Engineer",
+    "firm": "Jhelum Telecom Services",
+    "dates": "2017 - 2021",
+    "bullets": [
+     "Helped test web services and validate responses and error handling, working mainly with Software Testing and Postman.",
+     "Built reporting features with Postman and API Testing that are used by internal and external customers.",
+     "Part of a small team asked to work with developers to improve testability and quality; used API Testing throughout."
+    ]
+   }
+  ],
+  "education": [
+   "BS Software Engineering, PUCIT, University of the Punjab (2012 - 2016)"
+  ],
+  "projects": [
+   "Led migration of a legacy system to JIRA; mentored two junior engineers."
+  ],
+  "certifications": [],
+  "years_experience": 3.5,
+  "ground_truth_skills": [
+   "API Testing",
+   "JIRA",
+   "Java",
+   "Postman",
+   "Python",
+   "Selenium",
+   "Software Testing",
+   "Test Automation"
+  ]
+ },
+ {
+  "code": "EVAL-R27",
+  "family": "qa",
+  "variant": "transition",
+  "name": "Waleed Haider",
+  "email": "eval.seeker27@evaluation.com",
+  "phone": "+92-300-0000027",
+  "city": "Lahore",
+  "headline": "Frontend Developer (React) moving into Quality Assurance work",
+  "summary": "Frontend Developer (React) moving into Quality Assurance work. Around 1.5 years of practical experience. Comfortable with Software Testing, Selenium, API Testing. Looking for a team where I can grow and deliver real impact.",
+  "skills": [
+   "Software Testing",
+   "Selenium",
+   "API Testing",
+   "TypeScript",
+   "CSS",
+   "Redux",
+   "React"
+  ],
+  "experience": [
+   {
+    "title": "Frontend Developer (React)",
+    "firm": "Chenab Data Systems",
+    "dates": "2022 - Present",
+    "bullets": [
+     "Helped manage application state and data fetching for complex dashboards, working mainly with Software Testing and CSS.",
+     "Built admin features with CSS and TypeScript that are used by internal and external customers.",
+     "Part of a small team asked to manage application state and data fetching for complex dashboards; used TypeScript throughout.",
+     "Introduced React into the team workflow, which cut manual effort by about 20%."
+    ]
+   }
+  ],
+  "education": [
+   "BS Information Technology, UET Lahore (2018 - 2022)"
+  ],
+  "projects": [
+   "Self-learning project: built a small application with Software Testing and Selenium."
+  ],
+  "certifications": [
+   "Microsoft Learn: Azure Fundamentals (2024)"
+  ],
+  "years_experience": 1.5,
+  "ground_truth_skills": [
+   "API Testing",
+   "CSS",
+   "React",
+   "Redux",
+   "Selenium",
+   "Software Testing",
+   "TypeScript"
+  ]
+ },
+ {
+  "code": "EVAL-R28",
+  "family": "security",
+  "variant": "junior",
+  "name": "Laiba Yousaf",
+  "email": "eval.seeker28@evaluation.com",
+  "phone": "+92-300-0000028",
+  "city": "Lahore",
+  "headline": "Fresh Computer Science graduate seeking a Cybersecurity Analyst role",
+  "summary": "Fresh Computer Science graduate seeking a Cybersecurity Analyst role. Internship and project experience. Comfortable with Penetration Testing, SIEM, Network Security. Looking for a team where I can grow and deliver real impact.",
+  "skills": [
+   "Penetration Testing",
+   "SIEM",
+   "Network Security",
+   "Linux",
+   "Firewalls",
+   "Cloud Security",
+   "Kali Linux"
+  ],
+  "experience": [
+   {
+    "title": "Intern, Cybersecurity Analyst",
+    "firm": "Thar Analytics",
+    "dates": "Jun 2024 - Aug 2024",
+    "bullets": [
+     "Helped perform penetration tests on web applications and internal networks, working mainly with SIEM and Kali Linux.",
+     "Built payments features with Kali Linux and Cloud Security that are used by internal and external customers.",
+     "Part of a small team asked to harden servers, firewalls and network devices; used Cloud Security throughout."
+    ]
+   }
+  ],
+  "education": [
+   "BS Computer Science, NED University, Karachi (2021 - 2025), CGPA 3.62"
+  ],
+  "projects": [
+   "Final Year Project: a inventory system using Penetration Testing and SIEM."
+  ],
+  "certifications": [
+   "Udemy: Complete Web Development (2024)"
+  ],
+  "years_experience": 0.5,
+  "ground_truth_skills": [
+   "Cloud Security",
+   "Firewalls",
+   "Kali Linux",
+   "Linux",
+   "Network Security",
+   "Penetration Testing",
+   "SIEM"
+  ]
+ },
+ {
+  "code": "EVAL-R29",
+  "family": "security",
+  "variant": "experienced",
+  "name": "Taimoor Lodhi",
+  "email": "eval.seeker29@evaluation.com",
+  "phone": "+92-300-0000029",
+  "city": "Multan",
+  "headline": "Security Engineer with 7+ years of experience",
+  "summary": "Security Engineer with 7+ years of experience. Around 7 years of practical experience. Comfortable with Penetration Testing, SIEM, Vulnerability Assessment. Looking for a team where I can grow and deliver real impact.",
+  "skills": [
+   "Penetration Testing",
+   "SIEM",
+   "Vulnerability Assessment",
+   "Firewalls",
+   "Network Security",
+   "Python",
+   "ISO 27001",
+   "Cloud Security"
+  ],
+  "experience": [
+   {
+    "title": "Security Engineer",
+    "firm": "Swat Valley Software",
+    "dates": "2021 - Present",
+    "bullets": [
+     "Helped write incident reports and improve response playbooks, working mainly with Penetration Testing and Python.",
+     "Built reporting features with Python and SIEM that are used by internal and external customers.",
+     "Part of a small team asked to run vulnerability scans and track remediation with system owners; used SIEM throughout.",
+     "Introduced Network Security into the team workflow, which cut manual effort by about 20%."
+    ]
+   },
+   {
+    "title": "Cybersecurity Analyst",
+    "firm": "Zarai Tech",
+    "dates": "2017 - 2021",
+    "bullets": [
+     "Helped perform penetration tests on web applications and internal networks, working mainly with Firewalls and Penetration Testing.",
+     "Built admin features with Penetration Testing and SIEM that are used by internal and external customers.",
+     "Part of a small team asked to perform penetration tests on web applications and internal networks; used SIEM throughout."
+    ]
+   }
+  ],
+  "education": [
+   "MS Computer Science, FAST-NUCES, Lahore (2017 - 2019)",
+   "BS Software Engineering, NUST, Islamabad (2012 - 2016)"
+  ],
+  "projects": [
+   "Led migration of a legacy system to Penetration Testing; mentored two junior engineers."
+  ],
+  "certifications": [],
+  "years_experience": 7,
+  "ground_truth_skills": [
+   "Cloud Security",
+   "Firewalls",
+   "ISO 27001",
+   "Network Security",
+   "Penetration Testing",
+   "Python",
+   "SIEM",
+   "Vulnerability Assessment"
+  ]
+ },
+ {
+  "code": "EVAL-R30",
+  "family": "security",
+  "variant": "transition",
+  "name": "Esha Naqvi",
+  "email": "eval.seeker30@evaluation.com",
+  "phone": "+92-300-0000030",
+  "city": "Islamabad",
+  "headline": "DevOps Engineer moving into Cybersecurity work",
+  "summary": "DevOps Engineer moving into Cybersecurity work. Around 1.5 years of practical experience. Comfortable with Network Security, Vulnerability Assessment, SIEM. Looking for a team where I can grow and deliver real impact.",
+  "skills": [
+   "Network Security",
+   "Vulnerability Assessment",
+   "SIEM",
+   "Kubernetes",
+   "Docker",
+   "Linux",
+   "CI/CD"
+  ],
+  "experience": [
+   {
+    "title": "DevOps Engineer",
+    "firm": "Rohtas Systems",
+    "dates": "2022 - Present",
+    "bullets": [
+     "Helped support developers with environments and release tooling, working mainly with SIEM and Docker.",
+     "Built reporting features with Docker and Linux that are used by internal and external customers.",
+     "Part of a small team asked to reduce cloud costs without hurting reliability; used Linux throughout.",
+     "Introduced Kubernetes into the team workflow, which cut manual effort by about 40%."
+    ]
+   }
+  ],
+  "education": [
+   "BS Information Technology, FAST-NUCES, Lahore (2018 - 2022)"
+  ],
+  "projects": [
+   "Self-learning project: built a small application with Network Security and Vulnerability Assessment."
+  ],
+  "certifications": [
+   "DigiSkills: Freelancing (2022)"
+  ],
+  "years_experience": 1.5,
+  "ground_truth_skills": [
+   "CI/CD",
+   "Docker",
+   "Kubernetes",
+   "Linux",
+   "Network Security",
+   "SIEM",
+   "Vulnerability Assessment"
+  ]
+ }
+]

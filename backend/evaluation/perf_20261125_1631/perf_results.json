@@ -1,0 +1,54 @@
+{
+ "run_at": "2026-11-25 16:28:57",
+ "hardware": {
+  "platform": "Windows-10-10.0.26200-SP0",
+  "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "logical_cpus": 12,
+  "python": "3.11.9",
+  "ram_gb": 15.4
+ },
+ "active_jobs": 188,
+ "PERF-01 match list (no cached results)": {
+  "n": 20,
+  "median_s": 2.262,
+  "p95_s": 2.614,
+  "min_s": 2.018,
+  "max_s": 25.004
+ },
+ "PERF-01 match list (repeat request)": {
+  "n": 20,
+  "median_s": 2.235,
+  "p95_s": 2.486,
+  "min_s": 2.019,
+  "max_s": 2.512
+ },
+ "PERF-02 job embedding after posting": {
+  "n": 10,
+  "median_s": 0.218,
+  "p95_s": 0.452,
+  "min_s": 0.214,
+  "max_s": 0.452
+ },
+ "PERF-03 resume processing (upload to completed)": {
+  "n": 10,
+  "median_s": 3.072,
+  "p95_s": 4.088,
+  "min_s": 0.23,
+  "max_s": 4.088
+ },
+ "PERF-05 CV generation request": {
+  "n": 10,
+  "median_s": 0.075,
+  "p95_s": 0.691,
+  "min_s": 0.064,
+  "max_s": 0.691
+ },
+ "PERF-06 roadmap gap analysis": {
+  "n": 20,
+  "median_s": 0.058,
+  "p95_s": 0.09,
+  "min_s": 0.051,
+  "max_s": 0.116
+ },
+ "PERF-06 role": "Full Stack Developer (13 role skills)"
+}

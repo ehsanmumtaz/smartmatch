@@ -23,6 +23,7 @@ Core AI module implementing:
    - Natural language explanation generation
 """
 
+import hashlib
 import numpy as np
 from sentence_transformers import SentenceTransformer
 from sklearn.metrics.pairwise import cosine_similarity as sklearn_cosine
@@ -80,6 +81,48 @@ _PROTOTYPE_EMBEDDINGS = {
     for section, text in _SECTION_PROTOTYPES.items()
 }
 print("✅ Section prototype embeddings ready.")
+
+# ── Per-process caches (review item T8) ──────────────────────
+# Skill names and job descriptions repeat across requests, so their
+# embeddings / context weights are computed once and reused.
+_SKILL_EMB_CACHE = {}      # skill name -> 384-dim vector
+_WEIGHTS_CACHE = {}        # sha1(job description) -> weights dict
+
+# ── Seniority fit (experience level of resume vs job) ────────
+# Factors chosen on the 10 development seekers of the extended
+# evaluation (never on the 20 test seekers).
+_LEVEL_RANK = {'junior': 0, 'entry': 0, 'mid': 1, 'senior': 2, 'lead': 3}
+SENIORITY_UNDER_ONE = 0.70   # job is one level above the candidate
+SENIORITY_OVER_ONE = 0.90    # job is one level below the candidate
+SENIORITY_FAR = 0.60         # two or more levels apart
+
+
+def compute_seniority_factor(candidate_level, job_level):
+    """Return (factor, relation) for the resume level vs the job level.
+    Unknown levels give factor 1.0 (no adjustment)."""
+    c = _LEVEL_RANK.get((candidate_level or '').lower())
+    j = _LEVEL_RANK.get((job_level or '').lower())
+    if c is None or j is None:
+        return 1.0, 'unknown'
+    d = j - c
+    if d == 0:
+        return 1.0, 'match'
+    if d == 1:
+        return SENIORITY_UNDER_ONE, 'under'
+    if d == -1:
+        return SENIORITY_OVER_ONE, 'over'
+    return SENIORITY_FAR, ('far_under' if d > 0 else 'far_over')
+
+
+def encode_skills_cached(skills: list) -> np.ndarray:
+    """Encode skill names, reusing cached vectors (one batch for new names)."""
+    if not skills:
+        return np.zeros((0, 384))
+    missing = [s for s in dict.fromkeys(skills) if s not in _SKILL_EMB_CACHE]
+    if missing:
+        for name, vec in zip(missing, encode_texts_batch(missing)):
+            _SKILL_EMB_CACHE[name] = vec
+    return np.vstack([_SKILL_EMB_CACHE[s] for s in skills])
 
 
 # ─────────────────────────────────────────────────────────────
@@ -176,30 +219,28 @@ def compute_context_weights(job_description: str) -> dict:
             'method':     'default_fallback',
         }
 
-    # Step 1: Encode job description
-    jd_embed = encode_text(job_description)
+    key = hashlib.sha1(job_description.strip().encode('utf-8')).hexdigest()
+    cached = _WEIGHTS_CACHE.get(key)
+    if cached is None:
+        cached = _weights_from_embedding(encode_text(job_description))
+        _WEIGHTS_CACHE[key] = cached
+    return dict(cached)
 
-    # Step 2: Similarity against each section prototype
+
+def _weights_from_embedding(jd_embed: np.ndarray) -> dict:
+    """Softmax of the job description's similarity to the three prototypes."""
     raw_similarities = {}
     for section, proto_embed in _PROTOTYPE_EMBEDDINGS.items():
-        sim = cosine_sim(jd_embed, proto_embed)
         # Clip to [0, 1] — cosine can be slightly negative for unrelated texts
-        raw_similarities[section] = max(0.0, sim)
-
-    # Step 3: Softmax normalization
-    # softmax(x_i) = exp(x_i) / sum(exp(x_j))
+        raw_similarities[section] = max(0.0, cosine_sim(jd_embed, proto_embed))
     values = np.array([
         raw_similarities['skills'],
         raw_similarities['experience'],
         raw_similarities['education'],
     ])
-
-    # Temperature scaling — higher temperature = more uniform weights
-    # We use temperature=1.0 (standard softmax)
-    exp_values = np.exp(values)
+    exp_values = np.exp(values)  # temperature 1.0 (standard softmax)
     softmax_weights = exp_values / np.sum(exp_values)
-
-    weights = {
+    return {
         'skills':              float(softmax_weights[0]),
         'experience':          float(softmax_weights[1]),
         'education':           float(softmax_weights[2]),
@@ -207,7 +248,18 @@ def compute_context_weights(job_description: str) -> dict:
         'method':              'context_based_softmax',
     }
 
-    return weights
+
+def warm_context_weights(descriptions: list) -> None:
+    """Compute context weights for many job descriptions in one SBERT batch."""
+    todo = {}
+    for d in descriptions:
+        if d and len(d.strip()) >= 20:
+            k = hashlib.sha1(d.strip().encode('utf-8')).hexdigest()
+            if k not in _WEIGHTS_CACHE:
+                todo[k] = d.strip()
+    if todo:
+        for k, emb in zip(todo, encode_texts_batch(list(todo.values()))):
+            _WEIGHTS_CACHE[k] = _weights_from_embedding(emb)
 
 
 # ─────────────────────────────────────────────────────────────
@@ -347,9 +399,9 @@ def compute_skill_coverage(user_skills: list, job_skills: list) -> float:
     if not user_skills:
         return 0.0  # No user skills = zero coverage
 
-    # Encode all skills in batch
-    user_embeds = encode_texts_batch(user_skills)  # shape: (n_user, 384)
-    job_embeds  = encode_texts_batch(job_skills)   # shape: (n_job, 384)
+    # Encode all skills (cached across requests)
+    user_embeds = encode_skills_cached(user_skills)  # shape: (n_user, 384)
+    job_embeds  = encode_skills_cached(job_skills)   # shape: (n_job, 384)
 
     matched = 0
     for job_embed in job_embeds:
@@ -375,6 +427,7 @@ def compute_skill_coverage(user_skills: list, job_skills: list) -> float:
 def compute_blended_score(
     semantic_score: float,
     skill_coverage: float,
+    seniority_factor: float = 1.0,
 ) -> float:
     """
     Final match score blending semantic and skill coverage.
@@ -396,7 +449,7 @@ def compute_blended_score(
         float in [0.0, 100.0]
     """
     blended = (0.40 * semantic_score) + (0.60 * skill_coverage * 100)
-    return round(min(blended, 100.0), 2)
+    return round(min(blended, 100.0) * seniority_factor, 2)
 
 
 # ─────────────────────────────────────────────────────────────
@@ -440,9 +493,9 @@ def compute_shap_explanations(
             f"profile similarity. Upload your resume for skill-level insights."
         )
 
-    # Encode all skills
-    user_embeds = encode_texts_batch(user_skills)  # (n_user, 384)
-    job_embeds  = encode_texts_batch(job_skills)   # (n_job, 384)
+    # Encode all skills (cached across requests)
+    user_embeds = encode_skills_cached(user_skills)  # (n_user, 384)
+    job_embeds  = encode_skills_cached(job_skills)   # (n_job, 384)
 
     shap_values = []
 
@@ -557,8 +610,12 @@ def run_full_match(resume_profile, job) -> dict:
     job_skills     = job.required_skills if job.required_skills else []
     skill_coverage = compute_skill_coverage(user_skills, job_skills)
 
-    # Step 7: Blended score
-    final_score = compute_blended_score(semantic_score, skill_coverage)
+    # Step 7: Blended score, adjusted for seniority fit
+    factor, relation = compute_seniority_factor(
+        getattr(resume_profile, 'experience_level', None),
+        getattr(job, 'experience_level', None),
+    )
+    final_score = compute_blended_score(semantic_score, skill_coverage, factor)
 
     # Step 8: SHAP
     shap_values, explanation = compute_shap_explanations(
@@ -566,28 +623,129 @@ def run_full_match(resume_profile, job) -> dict:
         job_skills,
         final_score,
     )
+    _add_points(shap_values, len(job_skills), factor)
+    explanation += _seniority_note(relation, factor, resume_profile, job)
 
-    # Score color for frontend
-    if final_score >= 70:
-        score_color = 'green'
-    elif final_score >= 40:
-        score_color = 'amber'
-    else:
-        score_color = 'red'
+    return _result_dict(final_score, semantic_score, skill_coverage, weights,
+                        factor, relation, shap_values, explanation, user_skills, job_skills)
 
+
+def _score_color(score):
+    return 'green' if score >= 70 else ('amber' if score >= 40 else 'red')
+
+
+def _add_points(shap_values, n_required, factor):
+    """Exact score points per required skill (Shapley value of the coverage term)."""
+    if not n_required:
+        return
+    per_skill = 60.0 / n_required * factor
+    for sv in shap_values:
+        sv['points'] = round(per_skill, 1) if sv.get('has_skill') else 0.0
+        sv['potential_points'] = 0.0 if sv.get('has_skill') else round(per_skill, 1)
+
+
+_LEVEL_LABEL = {'junior': 'junior', 'entry': 'entry', 'mid': 'mid-level', 'senior': 'senior', 'lead': 'lead'}
+
+
+def _seniority_note(relation, factor, resume_profile, job):
+    if factor >= 1.0:
+        return ''
+    cl = _LEVEL_LABEL.get(getattr(resume_profile, 'experience_level', ''), 'your')
+    jl = _LEVEL_LABEL.get(getattr(job, 'experience_level', ''), 'a different')
+    why = 'asks for more experience than' if relation in ('under', 'far_under') else 'is more junior than'
+    return (f" This {jl} job {why} your resume suggests ({cl} level), "
+            f"so the score is reduced by {round((1 - factor) * 100)}%.")
+
+
+def _result_dict(final_score, semantic_score, skill_coverage, weights, factor, relation,
+                 shap_values, explanation, user_skills, job_skills):
     return {
         'match_score':    final_score,
         'semantic_score': round(semantic_score, 2),
         'skill_coverage': round(skill_coverage * 100, 2),
-        'score_color':    score_color,
+        'score_color':    _score_color(final_score),
         'weights_used':   {
             'skills':     round(weights['skills'], 3),
             'experience': round(weights['experience'], 3),
             'education':  round(weights['education'], 3),
             'method':     weights.get('method', 'context_based_softmax'),
+            'seniority_factor': factor,
+            'seniority_relation': relation,
         },
         'shap_values':   shap_values,
         'explanation':   explanation,
         'user_skills':   user_skills,
         'job_skills':    job_skills,
     }
+
+
+# ─────────────────────────────────────────────────────────────
+# BATCH RANKING (review item T8)
+# ─────────────────────────────────────────────────────────────
+
+def rank_jobs_for_profile(resume_profile, jobs, explain_top: int = 20) -> list:
+    """
+    Score many jobs for one resume in a single pass.
+
+    Same scores as run_full_match(), but the resume sections and the
+    user's skills are encoded once, job descriptions and skill names are
+    encoded in batches (and cached), and SHAP explanations are built
+    only for the best `explain_top` jobs.
+
+    Returns a list of result dicts (with 'job' added), best first.
+    """
+    if not jobs:
+        return []
+    user_skills = list(resume_profile.skills.values_list('canonical_name', flat=True))
+    sec_skills = encode_text(resume_profile.skills_text or ' '.join(user_skills))
+    sec_exp = encode_text(resume_profile.experience_text or '')
+    sec_edu = encode_text(resume_profile.education_text or '')
+
+    warm_context_weights([j.description for j in jobs])
+    encode_skills_cached(list(user_skills) + [s for j in jobs for s in (j.required_skills or [])])
+    user_embeds = encode_skills_cached(user_skills)
+    level = getattr(resume_profile, 'experience_level', None)
+
+    out = []
+    for job in jobs:
+        try:
+            job_embedding = get_or_compute_job_embedding(job)
+            weights = compute_context_weights(job.description)
+            composite = (weights.get('skills', 0.50) * sec_skills
+                         + weights.get('experience', 0.30) * sec_exp
+                         + weights.get('education', 0.20) * sec_edu)
+            semantic_score = cosine_sim(composite, job_embedding) * 100
+            job_skills = job.required_skills if job.required_skills else []
+            if not job_skills:
+                coverage = 1.0
+            elif not user_skills:
+                coverage = 0.0
+            else:
+                sims = sklearn_cosine(encode_skills_cached(job_skills), user_embeds)
+                coverage = float(np.sum(sims.max(axis=1) >= 0.70)) / len(job_skills)
+            factor, relation = compute_seniority_factor(level, job.experience_level)
+            score = compute_blended_score(semantic_score, coverage, factor)
+            r = _result_dict(score, semantic_score, coverage, weights, factor, relation,
+                             [], None, user_skills, job_skills)
+            r['job'] = job
+            out.append(r)
+        except Exception as e:
+            print(f"Match error for job {job.pk}: {e}")
+
+    out.sort(key=lambda r: r['match_score'], reverse=True)
+    for r in out[:explain_top]:
+        add_explanation(r, resume_profile)
+    return out
+
+
+def add_explanation(result: dict, resume_profile) -> dict:
+    """Fill shap_values and explanation for one result from rank_jobs_for_profile()."""
+    job = result['job']
+    shap_values, explanation = compute_shap_explanations(
+        result['user_skills'], result['job_skills'], result['match_score'])
+    factor = result['weights_used'].get('seniority_factor', 1.0)
+    _add_points(shap_values, len(result['job_skills']), factor)
+    result['shap_values'] = shap_values
+    result['explanation'] = explanation + _seniority_note(
+        result['weights_used'].get('seniority_relation'), factor, resume_profile, job)
+    return result

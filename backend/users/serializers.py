@@ -121,6 +121,7 @@ class UserSerializer(serializers.ModelSerializer):
             'summary',
             'profile_photo',
             'is_email_verified',
+            'is_active',
             'created_at',
         ]
         read_only_fields = [
@@ -128,6 +129,7 @@ class UserSerializer(serializers.ModelSerializer):
             'email',
             'role',
             'is_email_verified',
+            'is_active',
             'created_at',
         ]
 

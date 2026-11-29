@@ -10,6 +10,9 @@ from .sbert_engine import (
     run_full_match,
     get_or_compute_job_embedding,
     compute_context_weights,
+    rank_jobs_for_profile,
+    add_explanation,
+    compute_shap_explanations,
 )
 from django.db.models import Q
 
@@ -78,7 +81,7 @@ def get_match_results(request):
         .exclude(required_skills=[])
         .exclude(required_skills__isnull=True)
         .select_related('employer')
-        .order_by('-created_at')[:150]
+        .order_by('-created_at')[:300]
     )
 
     if not active_jobs:
@@ -109,95 +112,75 @@ def get_match_results(request):
         )
     }
 
+    def card(job, score, sem, cov, weights, shap, expl):
+        return {
+            'job_id':          job.pk,
+            'title':           job.title,
+            'company':         job.company,
+            'location':        job.location,
+            'job_type':        job.job_type,
+            'experience_level':job.experience_level,
+            'salary_range':    job.salary_range or 'Competitive',
+            'required_skills': job.required_skills,
+            'description':     job.description[:300],
+            'posted_at':       job.created_at.strftime('%Y-%m-%d'),
+            'is_applied':      job.pk in applied_job_ids,
+            'is_saved':        job.pk in saved_job_ids,
+            'match_score':     score,
+            'semantic_score':  sem,
+            'skill_coverage':  cov,
+            'score_color':     'green' if score >= 70 else 'amber' if score >= 40 else 'red',
+            'weights_used':    weights,
+            'shap_values':     shap,
+            'explanation':     expl,
+        }
+
+    # ── Score every job without a cached result, in one batch (T8) ──
+    to_compute = [job for job in active_jobs if job.pk not in cached_map]
+    fresh = rank_jobs_for_profile(resume_profile, to_compute, explain_top=20)
+    new_computations = len(fresh)
+    if fresh:
+        MatchResult.objects.bulk_create(
+            [MatchResult(user=request.user, job=r['job'],
+                         match_score=r['match_score'], semantic_score=r['semantic_score'],
+                         skill_coverage=r['skill_coverage'], weights_used=r['weights_used'],
+                         shap_values=r['shap_values'], explanation=r['explanation'] or '')
+             for r in fresh],
+            ignore_conflicts=True,
+        )
+        cached_map.update({
+            mr.job_id: mr for mr in MatchResult.objects.filter(
+                user=request.user, job__in=[r['job'] for r in fresh])
+        })
+
+    jobs_by_id = {job.pk: job for job in active_jobs}
+    ranked = sorted(cached_map.values(), key=lambda mr: mr.match_score, reverse=True)[:20]
+
+    # Explanations are built lazily, only for jobs that reach the top 20
     match_results = []
-    new_computations = 0
-    MAX_NEW_PER_REQUEST = 15  # compute max 15 new ones per load
-
-    for job in active_jobs:
-        try:
-            if job.pk in cached_map:
-                # ── Use cached result — instant, no SBERT needed ──
-                mr = cached_map[job.pk]
-                score_color = (
-                    'green' if mr.match_score >= 70 else
-                    'amber' if mr.match_score >= 40 else
-                    'red'
-                )
-                match_results.append({
-                    'job_id':          job.pk,
-                    'title':           job.title,
-                    'company':         job.company,
-                    'location':        job.location,
-                    'job_type':        job.job_type,
-                    'experience_level':job.experience_level,
-                    'salary_range':    job.salary_range or 'Competitive',
-                    'required_skills': job.required_skills,
-                    'description':     job.description[:300],
-                    'posted_at':       job.created_at.strftime('%Y-%m-%d'),
-                    'is_applied':      job.pk in applied_job_ids,
-                    'is_saved':        job.pk in saved_job_ids,
-                    'match_score':     mr.match_score,
-                    'semantic_score':  mr.semantic_score,
-                    'skill_coverage':  mr.skill_coverage,
-                    'score_color':     score_color,
-                    'weights_used':    mr.weights_used,
-                    'shap_values':     mr.shap_values,
-                    'explanation':     mr.explanation,
-                })
-
-            elif new_computations < MAX_NEW_PER_REQUEST:
-                # ── Compute fresh result ──────────────────────────
-                result = run_full_match(resume_profile, job)
-                new_computations += 1
-
-                # Cache it
-                MatchResult.objects.update_or_create(
-                    user=request.user,
-                    job=job,
-                    defaults={
-                        'match_score':    result['match_score'],
-                        'semantic_score': result['semantic_score'],
-                        'skill_coverage': result['skill_coverage'],
-                        'weights_used':   result['weights_used'],
-                        'shap_values':    result['shap_values'],
-                        'explanation':    result['explanation'],
-                    },
-                )
-
-                match_results.append({
-                    'job_id':          job.pk,
-                    'title':           job.title,
-                    'company':         job.company,
-                    'location':        job.location,
-                    'job_type':        job.job_type,
-                    'experience_level':job.experience_level,
-                    'salary_range':    job.salary_range or 'Competitive',
-                    'required_skills': job.required_skills,
-                    'description':     job.description[:300],
-                    'posted_at':       job.created_at.strftime('%Y-%m-%d'),
-                    'is_applied':      job.pk in applied_job_ids,
-                    'is_saved':        job.pk in saved_job_ids,
-                    'match_score':     result['match_score'],
-                    'semantic_score':  result['semantic_score'],
-                    'skill_coverage':  result['skill_coverage'],
-                    'score_color':     result['score_color'],
-                    'weights_used':    result['weights_used'],
-                    'shap_values':     result['shap_values'],
-                    'explanation':     result['explanation'],
-                })
-
-        except Exception as e:
-            print(f"Match error for job {job.pk}: {e}")
+    for mr in ranked:
+        job = jobs_by_id.get(mr.job_id)
+        if job is None:
             continue
+        if not mr.shap_values and job.required_skills:
+            r = add_explanation({
+                'job': job, 'match_score': mr.match_score,
+                'user_skills': user_skills, 'job_skills': job.required_skills,
+                'weights_used': mr.weights_used or {},
+            }, resume_profile)
+            mr.shap_values, mr.explanation = r['shap_values'], r['explanation']
+            mr.save(update_fields=['shap_values', 'explanation'])
+        match_results.append(card(job, mr.match_score, mr.semantic_score, mr.skill_coverage,
+                                  mr.weights_used, mr.shap_values, mr.explanation))
 
     # Sort by score descending, return top 20
     match_results.sort(key=lambda x: x['match_score'], reverse=True)
 
     return Response(
         {
-            'total_jobs_scanned':  len(match_results),
+            'total_jobs_scanned':  len(cached_map),
             'new_computed':        new_computations,
-            'cached_used':         len(match_results) - new_computations,
+            'cached_used':         len(cached_map) - new_computations,
             'matches_returned':    len(match_results[:20]),
             'user_skills':         user_skills,
             'user_skills_count':   len(user_skills),
